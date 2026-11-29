@@ -4,7 +4,7 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 37</b> . 2 build(s)</summary>
+<details><summary><b>Applied patches: 37</b> . 3 build(s)</summary>
 <ul>
 <li>Choose startup tab</li>
 <li>Copy direct link</li>
@@ -48,6 +48,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260645](https://github.com/nullcpy/archive/releases/tag/260645) | 2026-11-29 | `14.45.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260645/pinterest-browzomje-v14.45.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260645/pinterest-browzomje-v14.45.0-arm-v7a.apk) |
 | [260643](https://github.com/nullcpy/archive/releases/tag/260643) | 2026-11-29 | `14.45.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260643/pinterest-browzomje-v14.45.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260643/pinterest-browzomje-v14.45.0-arm-v7a.apk) |
 | [260613](https://github.com/nullcpy/archive/releases/tag/260613) | 2026-11-25 | `14.45.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260613/pinterest-browzomje-v14.45.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260613/pinterest-browzomje-v14.45.0-arm-v7a.apk) |
 
