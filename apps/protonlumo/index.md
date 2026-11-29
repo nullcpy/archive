@@ -8,6 +8,20 @@ title: Proton Lumo
 
 ### Standard
 
+<details><summary><b>Applied patches: 5</b> . 1 build(s)</summary>
+<ul>
+<li>Fix input spacing</li>
+<li>Material 3 switches</li>
+<li>Remove tap highlight</li>
+<li>Store encryption key in TEE</li>
+<li>Unlock premium</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260638](https://github.com/nullcpy/archive/releases/tag/260638) | 2026-11-29 | `2.2.0-nogms` | APK: [all](https://github.com/nullcpy/archive/releases/download/260638/proton-lumo-hxreborn-v2.2.0-nogms-all.apk) |
+
 <details><summary><b>Applied patches: 4</b> . 21 build(s)</summary>
 <ul>
 <li>Material 3 switches</li>

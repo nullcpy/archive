@@ -8,6 +8,18 @@ title: Showly
 
 ### Standard
 
+<details><summary><b>Applied patches: 3</b> . 1 build(s)</summary>
+<ul>
+<li>AMOLED dark theme</li>
+<li>Glass navigation bar</li>
+<li>Unlock premium</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260638](https://github.com/nullcpy/archive/releases/tag/260638) | 2026-11-29 | `3.72.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260638/showly-hxreborn-v3.72.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260638/showly-hxreborn-v3.72.0-arm-v7a.apk) |
+
 <details><summary><b>Applied patches: 2</b> . 28 build(s)</summary>
 <ul>
 <li>AMOLED dark theme</li>
