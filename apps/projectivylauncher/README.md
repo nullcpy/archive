@@ -4,6 +4,17 @@
 
 ### Android TV
 
+<details><summary><b>Applied patches: 2</b> . 1 build(s)</summary>
+<ul>
+<li>Disable tracking</li>
+<li>Unlock Premium</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260643](https://github.com/nullcpy/archive/releases/tag/260643) | 2026-11-29 | `4.74` | APK: [all](https://github.com/nullcpy/archive/releases/download/260643/projectivy-launcher-hyzor-android-tv-v4.74-all.apk) |
+
 <details><summary><b>Applied patches: 1</b> . 1 build(s)</summary>
 <ul>
 <li>Unlock Premium</li>

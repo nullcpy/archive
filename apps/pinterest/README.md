@@ -1,5 +1,194 @@
 # Pinterest
 
+## browzomje
+
+### Standard
+
+<details><summary><b>Applied patches: 37</b> . 2 build(s)</summary>
+<ul>
+<li>Choose startup tab</li>
+<li>Copy direct link</li>
+<li>Disable ads</li>
+<li>Disable AppsFlyer tracking</li>
+<li>Disable email confirmation dialog</li>
+<li>Disable Google Engage</li>
+<li>Disable Google Engage worker</li>
+<li>Disable third-party trackers</li>
+<li>Download board</li>
+<li>Download images in highest available quality</li>
+<li>Download pin from long press</li>
+<li>Download video</li>
+<li>Filter pin menu actions</li>
+<li>GmsCore support for Pinterest</li>
+<li>Hide ad views</li>
+<li>Hide comments</li>
+<li>Hide Create nav button</li>
+<li>Hide greeting header buttons</li>
+<li>Hide Notifications nav button</li>
+<li>Hide repeat Save in saved pin menus</li>
+<li>Hide save for later tooltip</li>
+<li>Hide screenshot share menu</li>
+<li>Hide search history</li>
+<li>Hide Search nav button</li>
+<li>Keep Home feed</li>
+<li>Morphe runtime names</li>
+<li>Morphe settings entry</li>
+<li>Morphe settings screen (label)</li>
+<li>Morphe settings screen (manifest)</li>
+<li>Neutralize advertising ID</li>
+<li>Open links in the default browser</li>
+<li>Repair Firebase registration</li>
+<li>Sanitize copied links</li>
+<li>Sanitize shared links</li>
+<li>Set pin as wallpaper</li>
+<li>Show pin image information</li>
+<li>Use the system share sheet</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260643](https://github.com/nullcpy/archive/releases/tag/260643) | 2026-11-29 | `14.45.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260643/pinterest-browzomje-v14.45.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260643/pinterest-browzomje-v14.45.0-arm-v7a.apk) |
+| [260613](https://github.com/nullcpy/archive/releases/tag/260613) | 2026-11-25 | `14.45.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260613/pinterest-browzomje-v14.45.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260613/pinterest-browzomje-v14.45.0-arm-v7a.apk) |
+
+<details><summary><b>Applied patches: 36</b> . 5 build(s)</summary>
+<ul>
+<li>Choose startup tab</li>
+<li>Copy direct link</li>
+<li>Disable ads</li>
+<li>Disable AppsFlyer tracking</li>
+<li>Disable email confirmation dialog</li>
+<li>Disable Google Engage</li>
+<li>Disable Google Engage worker</li>
+<li>Disable third-party trackers</li>
+<li>Download board</li>
+<li>Download images in highest available quality</li>
+<li>Download pin from long press</li>
+<li>Download video</li>
+<li>Filter pin menu actions</li>
+<li>GmsCore support for Pinterest</li>
+<li>Hide ad views</li>
+<li>Hide comments</li>
+<li>Hide Create nav button</li>
+<li>Hide greeting header buttons</li>
+<li>Hide Notifications nav button</li>
+<li>Hide save for later tooltip</li>
+<li>Hide screenshot share menu</li>
+<li>Hide search history</li>
+<li>Hide Search nav button</li>
+<li>Keep Home feed</li>
+<li>Morphe runtime names</li>
+<li>Morphe settings entry</li>
+<li>Morphe settings screen (label)</li>
+<li>Morphe settings screen (manifest)</li>
+<li>Neutralize advertising ID</li>
+<li>Open links in the default browser</li>
+<li>Repair Firebase registration</li>
+<li>Sanitize copied links</li>
+<li>Sanitize shared links</li>
+<li>Set pin as wallpaper</li>
+<li>Show pin image information</li>
+<li>Use the system share sheet</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260581](https://github.com/nullcpy/archive/releases/tag/260581) | 2026-11-20 | `14.44.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260581/pinterest-browzomje-v14.44.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260581/pinterest-browzomje-v14.44.0-arm-v7a.apk) |
+| [260574](https://github.com/nullcpy/archive/releases/tag/260574) | 2026-11-19 | `14.44.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260574/pinterest-browzomje-v14.44.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260574/pinterest-browzomje-v14.44.0-arm-v7a.apk) |
+| [260571](https://github.com/nullcpy/archive/releases/tag/260571) | 2026-11-19 | `14.44.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260571/pinterest-browzomje-v14.44.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260571/pinterest-browzomje-v14.44.0-arm-v7a.apk) |
+| [260562](https://github.com/nullcpy/archive/releases/tag/260562) | 2026-11-18 | `14.44.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260562/pinterest-browzomje-v14.44.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260562/pinterest-browzomje-v14.44.0-arm-v7a.apk) |
+| [260527](https://github.com/nullcpy/archive/releases/tag/260527) | 2026-11-14 | `14.44.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260527/pinterest-browzomje-v14.44.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260527/pinterest-browzomje-v14.44.0-arm-v7a.apk) |
+
+<details><summary><b>Applied patches: 35</b> . 2 build(s)</summary>
+<ul>
+<li>Choose startup tab</li>
+<li>Copy direct link</li>
+<li>Disable ads</li>
+<li>Disable AppsFlyer tracking</li>
+<li>Disable email confirmation dialog</li>
+<li>Disable Google Engage</li>
+<li>Disable Google Engage worker</li>
+<li>Disable third-party trackers</li>
+<li>Download board</li>
+<li>Download images in highest available quality</li>
+<li>Download pin from long press</li>
+<li>Download video</li>
+<li>Filter pin menu actions</li>
+<li>Hide ad views</li>
+<li>Hide comments</li>
+<li>Hide Create nav button</li>
+<li>Hide greeting header buttons</li>
+<li>Hide Notifications nav button</li>
+<li>Hide save for later tooltip</li>
+<li>Hide screenshot share menu</li>
+<li>Hide search history</li>
+<li>Hide Search nav button</li>
+<li>Keep Home feed</li>
+<li>Morphe runtime names</li>
+<li>Morphe settings entry</li>
+<li>Morphe settings screen (label)</li>
+<li>Morphe settings screen (manifest)</li>
+<li>Neutralize advertising ID</li>
+<li>Open links in the default browser</li>
+<li>Repair Firebase registration</li>
+<li>Sanitize copied links</li>
+<li>Sanitize shared links</li>
+<li>Set pin as wallpaper</li>
+<li>Show pin image information</li>
+<li>Use the system share sheet</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260473](https://github.com/nullcpy/archive/releases/tag/260473) | 2026-11-06 | `14.43.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260473/pinterest-browzomje-v14.43.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260473/pinterest-browzomje-v14.43.0-arm-v7a.apk) |
+| [260472](https://github.com/nullcpy/archive/releases/tag/260472) | 2026-11-05 | `14.43.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260472/pinterest-browzomje-v14.43.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260472/pinterest-browzomje-v14.43.0-arm-v7a.apk) |
+
+<details><summary><b>Applied patches: 34</b> . 2 build(s)</summary>
+<ul>
+<li>Choose startup tab</li>
+<li>Copy direct link</li>
+<li>Disable ads</li>
+<li>Disable AppsFlyer tracking</li>
+<li>Disable email confirmation dialog</li>
+<li>Disable Google Engage</li>
+<li>Disable Google Engage worker</li>
+<li>Disable third-party trackers</li>
+<li>Download board</li>
+<li>Download images in highest available quality</li>
+<li>Download pin from long press</li>
+<li>Download video</li>
+<li>Filter pin menu actions</li>
+<li>Hide ad views</li>
+<li>Hide comments</li>
+<li>Hide Create nav button</li>
+<li>Hide greeting header buttons</li>
+<li>Hide Notifications nav button</li>
+<li>Hide save for later tooltip</li>
+<li>Hide screenshot share menu</li>
+<li>Hide search history</li>
+<li>Hide Search nav button</li>
+<li>Keep Home feed</li>
+<li>Morphe runtime names</li>
+<li>Morphe settings entry</li>
+<li>Morphe settings screen (label)</li>
+<li>Morphe settings screen (manifest)</li>
+<li>Neutralize advertising ID</li>
+<li>Open links in the default browser</li>
+<li>Sanitize copied links</li>
+<li>Sanitize shared links</li>
+<li>Set pin as wallpaper</li>
+<li>Show pin image information</li>
+<li>Use the system share sheet</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260471](https://github.com/nullcpy/archive/releases/tag/260471) | 2026-11-05 | `14.43.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260471/pinterest-browzomje-v14.43.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260471/pinterest-browzomje-v14.43.0-arm-v7a.apk) |
+| [260381](https://github.com/nullcpy/archive/releases/tag/260381) | 2026-10-26 | `14.39.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260381/pinterest-browzomje-v14.39.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260381/pinterest-browzomje-v14.39.0-arm-v7a.apk) |
+
 ## HushPinterest
 
 ### Standard
@@ -156,192 +345,4 @@
 | Build | Date | Version | Download |
 |---|---|---|---|
 | [260435](https://github.com/nullcpy/archive/releases/tag/260435) | 2026-11-01 | `14.41.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260435/pinterest-hushpinterest-v14.41.0-arm64-v8a.apk) |
-
-## browzomje
-
-### Standard
-
-<details><summary><b>Applied patches: 37</b> . 1 build(s)</summary>
-<ul>
-<li>Choose startup tab</li>
-<li>Copy direct link</li>
-<li>Disable ads</li>
-<li>Disable AppsFlyer tracking</li>
-<li>Disable email confirmation dialog</li>
-<li>Disable Google Engage</li>
-<li>Disable Google Engage worker</li>
-<li>Disable third-party trackers</li>
-<li>Download board</li>
-<li>Download images in highest available quality</li>
-<li>Download pin from long press</li>
-<li>Download video</li>
-<li>Filter pin menu actions</li>
-<li>GmsCore support for Pinterest</li>
-<li>Hide ad views</li>
-<li>Hide comments</li>
-<li>Hide Create nav button</li>
-<li>Hide greeting header buttons</li>
-<li>Hide Notifications nav button</li>
-<li>Hide repeat Save in saved pin menus</li>
-<li>Hide save for later tooltip</li>
-<li>Hide screenshot share menu</li>
-<li>Hide search history</li>
-<li>Hide Search nav button</li>
-<li>Keep Home feed</li>
-<li>Morphe runtime names</li>
-<li>Morphe settings entry</li>
-<li>Morphe settings screen (label)</li>
-<li>Morphe settings screen (manifest)</li>
-<li>Neutralize advertising ID</li>
-<li>Open links in the default browser</li>
-<li>Repair Firebase registration</li>
-<li>Sanitize copied links</li>
-<li>Sanitize shared links</li>
-<li>Set pin as wallpaper</li>
-<li>Show pin image information</li>
-<li>Use the system share sheet</li>
-</ul>
-</details>
-
-| Build | Date | Version | Download |
-|---|---|---|---|
-| [260613](https://github.com/nullcpy/archive/releases/tag/260613) | 2026-11-25 | `14.45.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260613/pinterest-browzomje-v14.45.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260613/pinterest-browzomje-v14.45.0-arm-v7a.apk) |
-
-<details><summary><b>Applied patches: 36</b> . 5 build(s)</summary>
-<ul>
-<li>Choose startup tab</li>
-<li>Copy direct link</li>
-<li>Disable ads</li>
-<li>Disable AppsFlyer tracking</li>
-<li>Disable email confirmation dialog</li>
-<li>Disable Google Engage</li>
-<li>Disable Google Engage worker</li>
-<li>Disable third-party trackers</li>
-<li>Download board</li>
-<li>Download images in highest available quality</li>
-<li>Download pin from long press</li>
-<li>Download video</li>
-<li>Filter pin menu actions</li>
-<li>GmsCore support for Pinterest</li>
-<li>Hide ad views</li>
-<li>Hide comments</li>
-<li>Hide Create nav button</li>
-<li>Hide greeting header buttons</li>
-<li>Hide Notifications nav button</li>
-<li>Hide save for later tooltip</li>
-<li>Hide screenshot share menu</li>
-<li>Hide search history</li>
-<li>Hide Search nav button</li>
-<li>Keep Home feed</li>
-<li>Morphe runtime names</li>
-<li>Morphe settings entry</li>
-<li>Morphe settings screen (label)</li>
-<li>Morphe settings screen (manifest)</li>
-<li>Neutralize advertising ID</li>
-<li>Open links in the default browser</li>
-<li>Repair Firebase registration</li>
-<li>Sanitize copied links</li>
-<li>Sanitize shared links</li>
-<li>Set pin as wallpaper</li>
-<li>Show pin image information</li>
-<li>Use the system share sheet</li>
-</ul>
-</details>
-
-| Build | Date | Version | Download |
-|---|---|---|---|
-| [260581](https://github.com/nullcpy/archive/releases/tag/260581) | 2026-11-20 | `14.44.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260581/pinterest-browzomje-v14.44.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260581/pinterest-browzomje-v14.44.0-arm-v7a.apk) |
-| [260574](https://github.com/nullcpy/archive/releases/tag/260574) | 2026-11-19 | `14.44.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260574/pinterest-browzomje-v14.44.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260574/pinterest-browzomje-v14.44.0-arm-v7a.apk) |
-| [260571](https://github.com/nullcpy/archive/releases/tag/260571) | 2026-11-19 | `14.44.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260571/pinterest-browzomje-v14.44.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260571/pinterest-browzomje-v14.44.0-arm-v7a.apk) |
-| [260562](https://github.com/nullcpy/archive/releases/tag/260562) | 2026-11-18 | `14.44.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260562/pinterest-browzomje-v14.44.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260562/pinterest-browzomje-v14.44.0-arm-v7a.apk) |
-| [260527](https://github.com/nullcpy/archive/releases/tag/260527) | 2026-11-14 | `14.44.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260527/pinterest-browzomje-v14.44.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260527/pinterest-browzomje-v14.44.0-arm-v7a.apk) |
-
-<details><summary><b>Applied patches: 35</b> . 2 build(s)</summary>
-<ul>
-<li>Choose startup tab</li>
-<li>Copy direct link</li>
-<li>Disable ads</li>
-<li>Disable AppsFlyer tracking</li>
-<li>Disable email confirmation dialog</li>
-<li>Disable Google Engage</li>
-<li>Disable Google Engage worker</li>
-<li>Disable third-party trackers</li>
-<li>Download board</li>
-<li>Download images in highest available quality</li>
-<li>Download pin from long press</li>
-<li>Download video</li>
-<li>Filter pin menu actions</li>
-<li>Hide ad views</li>
-<li>Hide comments</li>
-<li>Hide Create nav button</li>
-<li>Hide greeting header buttons</li>
-<li>Hide Notifications nav button</li>
-<li>Hide save for later tooltip</li>
-<li>Hide screenshot share menu</li>
-<li>Hide search history</li>
-<li>Hide Search nav button</li>
-<li>Keep Home feed</li>
-<li>Morphe runtime names</li>
-<li>Morphe settings entry</li>
-<li>Morphe settings screen (label)</li>
-<li>Morphe settings screen (manifest)</li>
-<li>Neutralize advertising ID</li>
-<li>Open links in the default browser</li>
-<li>Repair Firebase registration</li>
-<li>Sanitize copied links</li>
-<li>Sanitize shared links</li>
-<li>Set pin as wallpaper</li>
-<li>Show pin image information</li>
-<li>Use the system share sheet</li>
-</ul>
-</details>
-
-| Build | Date | Version | Download |
-|---|---|---|---|
-| [260473](https://github.com/nullcpy/archive/releases/tag/260473) | 2026-11-06 | `14.43.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260473/pinterest-browzomje-v14.43.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260473/pinterest-browzomje-v14.43.0-arm-v7a.apk) |
-| [260472](https://github.com/nullcpy/archive/releases/tag/260472) | 2026-11-05 | `14.43.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260472/pinterest-browzomje-v14.43.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260472/pinterest-browzomje-v14.43.0-arm-v7a.apk) |
-
-<details><summary><b>Applied patches: 34</b> . 2 build(s)</summary>
-<ul>
-<li>Choose startup tab</li>
-<li>Copy direct link</li>
-<li>Disable ads</li>
-<li>Disable AppsFlyer tracking</li>
-<li>Disable email confirmation dialog</li>
-<li>Disable Google Engage</li>
-<li>Disable Google Engage worker</li>
-<li>Disable third-party trackers</li>
-<li>Download board</li>
-<li>Download images in highest available quality</li>
-<li>Download pin from long press</li>
-<li>Download video</li>
-<li>Filter pin menu actions</li>
-<li>Hide ad views</li>
-<li>Hide comments</li>
-<li>Hide Create nav button</li>
-<li>Hide greeting header buttons</li>
-<li>Hide Notifications nav button</li>
-<li>Hide save for later tooltip</li>
-<li>Hide screenshot share menu</li>
-<li>Hide search history</li>
-<li>Hide Search nav button</li>
-<li>Keep Home feed</li>
-<li>Morphe runtime names</li>
-<li>Morphe settings entry</li>
-<li>Morphe settings screen (label)</li>
-<li>Morphe settings screen (manifest)</li>
-<li>Neutralize advertising ID</li>
-<li>Open links in the default browser</li>
-<li>Sanitize copied links</li>
-<li>Sanitize shared links</li>
-<li>Set pin as wallpaper</li>
-<li>Show pin image information</li>
-<li>Use the system share sheet</li>
-</ul>
-</details>
-
-| Build | Date | Version | Download |
-|---|---|---|---|
-| [260471](https://github.com/nullcpy/archive/releases/tag/260471) | 2026-11-05 | `14.43.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260471/pinterest-browzomje-v14.43.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260471/pinterest-browzomje-v14.43.0-arm-v7a.apk) |
-| [260381](https://github.com/nullcpy/archive/releases/tag/260381) | 2026-10-26 | `14.39.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260381/pinterest-browzomje-v14.39.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260381/pinterest-browzomje-v14.39.0-arm-v7a.apk) |
 
