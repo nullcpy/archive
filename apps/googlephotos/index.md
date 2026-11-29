@@ -8,7 +8,7 @@ title: Google Photos
 
 ### Standard
 
-<details><summary><b>Applied patches: 3</b> . 8 build(s)</summary>
+<details><summary><b>Applied patches: 3</b> . 9 build(s)</summary>
 <ul>
 <li>Fix selected account persistence</li>
 <li>GmsCore support <code>module omit</code></li>
@@ -18,6 +18,7 @@ title: Google Photos
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260641](https://github.com/nullcpy/archive/releases/tag/260641) | 2026-11-29 | `7.92.0.977185651` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260641/google-photos-devanced-v7.92.0.977185651-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260641/google-photos-devanced-v7.92.0.977185651-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260641/google-photos-devanced-module-v7.92.0.977185651-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260641/google-photos-devanced-module-v7.92.0.977185651-arm-v7a.zip) |
 | [260636](https://github.com/nullcpy/archive/releases/tag/260636) 🧪 | 2026-11-28 | `7.92.0.977185651` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260636/google-photos-devanced-v7.92.0.977185651-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260636/google-photos-devanced-v7.92.0.977185651-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260636/google-photos-devanced-module-v7.92.0.977185651-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260636/google-photos-devanced-module-v7.92.0.977185651-arm-v7a.zip) |
 | [260465](https://github.com/nullcpy/archive/releases/tag/260465) | 2026-11-04 | `7.92.0.977185651` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260465/google-photos-devanced-v7.92.0.977185651-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260465/google-photos-devanced-v7.92.0.977185651-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260465/google-photos-devanced-module-v7.92.0.977185651-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260465/google-photos-devanced-module-v7.92.0.977185651-arm-v7a.zip) |
 | [260454](https://github.com/nullcpy/archive/releases/tag/260454) 🧪 | 2026-11-03 | `7.92.0.977185651` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260454/google-photos-devanced-v7.92.0.977185651-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260454/google-photos-devanced-v7.92.0.977185651-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260454/google-photos-devanced-module-v7.92.0.977185651-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260454/google-photos-devanced-module-v7.92.0.977185651-arm-v7a.zip) |
@@ -31,7 +32,7 @@ title: Google Photos
 
 ### Standard
 
-<details><summary><b>Applied patches: 3</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 3</b> . 2 build(s)</summary>
 <ul>
 <li>AMOLED dark theme</li>
 <li>GmsCore support <code>module omit</code></li>
@@ -41,6 +42,7 @@ title: Google Photos
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260640](https://github.com/nullcpy/archive/releases/tag/260640) 🧪 | 2026-11-29 | `8.2.1.1030128190` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260640/google-photos-akashsriram-v8.2.1.1030128190-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260640/google-photos-akashsriram-v8.2.1.1030128190-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260640/google-photos-akashsriram-module-v8.2.1.1030128190-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260640/google-photos-akashsriram-module-v8.2.1.1030128190-arm-v7a.zip) |
 | [260629](https://github.com/nullcpy/archive/releases/tag/260629) 🧪 | 2026-11-27 | `8.2.1.1030128190` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260629/google-photos-akashsriram-v8.2.1.1030128190-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260629/google-photos-akashsriram-v8.2.1.1030128190-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260629/google-photos-akashsriram-module-v8.2.1.1030128190-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260629/google-photos-akashsriram-module-v8.2.1.1030128190-arm-v7a.zip) |
 
 <details><summary><b>Applied patches: 6</b> . 22 build(s)</summary>
@@ -96,7 +98,7 @@ title: Google Photos
 
 ### Unclone
 
-<details><summary><b>Applied patches: 3</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 3</b> . 2 build(s)</summary>
 <ul>
 <li>AMOLED dark theme</li>
 <li>GmsCore support</li>
@@ -106,6 +108,7 @@ title: Google Photos
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260640](https://github.com/nullcpy/archive/releases/tag/260640) 🧪 | 2026-11-29 | `8.0.0.1011730683` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260640/google-photos-akashsriram-unclone-v8.0.0.1011730683-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260640/google-photos-akashsriram-unclone-v8.0.0.1011730683-arm-v7a.apk) |
 | [260629](https://github.com/nullcpy/archive/releases/tag/260629) 🧪 | 2026-11-27 | `8.0.0.1011730683` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260629/google-photos-akashsriram-unclone-v8.0.0.1011730683-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260629/google-photos-akashsriram-unclone-v8.0.0.1011730683-arm-v7a.apk) |
 
 <details><summary><b>Applied patches: 6</b> . 9 build(s)</summary>
