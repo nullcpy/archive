@@ -6,6 +6,57 @@
 
 <details><summary><b>Applied patches: 42</b> . 1 build(s)</summary>
 <ul>
+<li>Audio interruptions</li>
+<li>Background audio</li>
+<li>Black theme</li>
+<li>Block ads</li>
+<li>Block update prompts</li>
+<li>Chat filters</li>
+<li>Chat timestamps</li>
+<li>Clean share links</li>
+<li>Default playback speed</li>
+<li>Default video quality</li>
+<li>Disable analytics</li>
+<li>Disable autoplay</li>
+<li>Disable tracking SDKs</li>
+<li>Don't save searches</li>
+<li>Fill screen</li>
+<li>Guest chat</li>
+<li>Hide chat clutter</li>
+<li>Hide comments and related videos</li>
+<li>Hide cookie notice</li>
+<li>Hide Create tab</li>
+<li>Hide Home sections</li>
+<li>Hide Join and Shop buttons</li>
+<li>Hide Premium upsells</li>
+<li>Hide premium-only videos</li>
+<li>Hide Shorts</li>
+<li>Hide tipping and Rants</li>
+<li>Keep screen on while paused</li>
+<li>Local Premium features</li>
+<li>Lurk icon</li>
+<li>Player gestures</li>
+<li>Refresh stream</li>
+<li>Remember playback speed</li>
+<li>Remote control</li>
+<li>Remove tracking permissions</li>
+<li>Resume videos when signed out</li>
+<li>Show deleted messages</li>
+<li>Show exact counts</li>
+<li>Show video stats</li>
+<li>Skip interval</li>
+<li>Sleep timer</li>
+<li>Startup tab</li>
+<li>Video info while paused</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260652](https://github.com/nullcpy/archive/releases/tag/260652) | 2026-11-30 | `3.24.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260652/rumble-lurk-v3.24.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260652/rumble-lurk-v3.24.0-arm-v7a.apk) |
+
+<details><summary><b>Applied patches: 42</b> . 1 build(s)</summary>
+<ul>
 <li>AMOLED black</li>
 <li>Anonymous chat</li>
 <li>Background audio by default</li>
