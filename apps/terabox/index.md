@@ -8,7 +8,7 @@ title: TeraBox
 
 ### Standard
 
-<details><summary><b>Applied patches: 12</b> . 6 build(s)</summary>
+<details><summary><b>Applied patches: 12</b> . 7 build(s)</summary>
 <ul>
 <li>Download generated files</li>
 <li>Fix transfers over VPN</li>
@@ -27,6 +27,7 @@ title: TeraBox
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260648](https://github.com/nullcpy/archive/releases/tag/260648) | 2026-11-30 | `4.29.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260648/terabox-hxreborn-v4.29.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260648/terabox-hxreborn-v4.29.0-arm-v7a.apk) |
 | [260643](https://github.com/nullcpy/archive/releases/tag/260643) | 2026-11-29 | `4.29.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260643/terabox-hxreborn-v4.29.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260643/terabox-hxreborn-v4.29.0-arm-v7a.apk) |
 | [260638](https://github.com/nullcpy/archive/releases/tag/260638) | 2026-11-29 | `4.29.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260638/terabox-hxreborn-v4.29.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260638/terabox-hxreborn-v4.29.0-arm-v7a.apk) |
 | [260625](https://github.com/nullcpy/archive/releases/tag/260625) | 2026-11-27 | `4.29.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260625/terabox-hxreborn-v4.29.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260625/terabox-hxreborn-v4.29.0-arm-v7a.apk) |
