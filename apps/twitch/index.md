@@ -10,6 +10,66 @@ title: Twitch
 
 <details><summary><b>Applied patches: 51</b> . 1 build(s)</summary>
 <ul>
+<li>Auto-claim channel points</li>
+<li>Auto-claim Drops</li>
+<li>Avoid stitched ads</li>
+<li>Background audio</li>
+<li>Black theme</li>
+<li>Block client ads</li>
+<li>Block display ads</li>
+<li>Block update prompts</li>
+<li>Chat appearance</li>
+<li>Chat filters</li>
+<li>Chat overlay</li>
+<li>Chat timestamps</li>
+<li>Clean share links</li>
+<li>Compact chat</li>
+<li>Compact stream info</li>
+<li>Disable analytics</li>
+<li>Disable autoplay</li>
+<li>Disable low latency</li>
+<li>Don't save searches</li>
+<li>Download clips</li>
+<li>Emote and badge info</li>
+<li>Fill screen</li>
+<li>Fix notifications</li>
+<li>Fix startup hangs</li>
+<li>Fix web page errors</li>
+<li>Force ExoPlayer</li>
+<li>Force landscape</li>
+<li>Guest chat</li>
+<li>Hide chat header and input</li>
+<li>Hide content label</li>
+<li>Hide cookie notice</li>
+<li>Highlight first-time chatters</li>
+<li>Hold backspace</li>
+<li>Keep Drops banner</li>
+<li>Latency badge</li>
+<li>Lurk icon</li>
+<li>Mute live ads</li>
+<li>Navigation bar</li>
+<li>Player gestures</li>
+<li>Refresh stream</li>
+<li>Remove tracking permissions</li>
+<li>Show deleted messages</li>
+<li>Show exact counts</li>
+<li>Sleep timer</li>
+<li>Startup tab</li>
+<li>Tablet layout</li>
+<li>Third-party badges</li>
+<li>Third-party emotes</li>
+<li>Use native player</li>
+<li>VOD chapters</li>
+<li>Watch without signing in</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260652](https://github.com/nullcpy/archive/releases/tag/260652) | 2026-11-30 | `32.2.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260652/twitch-lurk-v32.2.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260652/twitch-lurk-v32.2.0-arm-v7a.apk) |
+
+<details><summary><b>Applied patches: 51</b> . 1 build(s)</summary>
+<ul>
 <li>AMOLED black</li>
 <li>Anonymous chat</li>
 <li>Auto-claim channel points</li>

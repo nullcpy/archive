@@ -4,6 +4,23 @@ title: Brave Browser
 
 # Brave Browser
 
+## heval99
+
+### Standard
+
+<details><summary><b>Applied patches: 4</b> . 1 build(s)</summary>
+<ul>
+<li>Brave Origin</li>
+<li>Disable ads</li>
+<li>Disable telemetry</li>
+<li>Hide promotional prompts</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260652](https://github.com/nullcpy/archive/releases/tag/260652) | 2026-11-30 | `1.100.58` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260652/brave-browser-heval99-v1.100.58-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260652/brave-browser-heval99-v1.100.58-arm-v7a.apk) |
+
 ## kveld9
 
 ### Standard

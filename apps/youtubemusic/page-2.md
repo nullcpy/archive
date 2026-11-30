@@ -708,5 +708,5 @@ title: YouTube Music
 |---|---|---|---|
 | [260507](https://github.com/nullcpy/archive/releases/tag/260507) 🧪 | 2026-11-11 | `9.45.51` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260507/youtube-music-morphe-experimental-v9.45.51-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260507/youtube-music-morphe-experimental-v9.45.51-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260507/youtube-music-morphe-experimental-module-v9.45.51-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260507/youtube-music-morphe-experimental-module-v9.45.51-arm-v7a.zip) |
 
-[newer builds →](https://nullcpy.github.io/archive/apps/youtubemusic/) . [← older builds](https://nullcpy.github.io/archive/apps/youtubemusic/page-3.html)
+[← older builds](https://nullcpy.github.io/archive/apps/youtubemusic/page-3.html) . [newer builds →](https://nullcpy.github.io/archive/apps/youtubemusic/)
 
