@@ -8,6 +8,94 @@ title: "Reddit"
 
 ### Standard
 
+<details><summary><b>Applied patches: 79</b> . 1 build(s)</summary>
+<ul>
+<li>Always show Hide</li>
+<li>App icon</li>
+<li>AutoModerator comments</li>
+<li>Collapse all comments</li>
+<li>Colorize comment indent lines</li>
+<li>Comment emoji reply</li>
+<li>Content-type filter</li>
+<li>Copy text</li>
+<li>Custom Feeds sidebar row</li>
+<li>Custom font</li>
+<li>Customize navigation bar</li>
+<li>Customize post layout</li>
+<li>Default video quality</li>
+<li>Disable bottom bar auto-hide</li>
+<li>Disable home feed auto-refresh</li>
+<li>Disable modern home</li>
+<li>Disable post detail swipe</li>
+<li>Disable refresh on back to exit</li>
+<li>Disable screenshot popup</li>
+<li>Disable trackers</li>
+<li>Double-tap to upvote</li>
+<li>Download all from gallery</li>
+<li>Download location</li>
+<li>Enable debugging</li>
+<li>Feed auto-scroll</li>
+<li>Feed media max height</li>
+<li>Finer text size</li>
+<li>Flair filters</li>
+<li>Force system font</li>
+<li>Full width feed media</li>
+<li>Full-screen reply</li>
+<li>Hide ads</li>
+<li>Hide Answers preview</li>
+<li>Hide Ask button</li>
+<li>Hide comment flairs and badges</li>
+<li>Hide communities shelf</li>
+<li>Hide community highlights</li>
+<li>Hide community menu badge</li>
+<li>Hide home tabs</li>
+<li>Hide interactive posts</li>
+<li>Hide media viewer components</li>
+<li>Hide navigation buttons</li>
+<li>Hide People also search for section</li>
+<li>Hide post buttons</li>
+<li>Hide Related Posts section</li>
+<li>Hide sidebar components</li>
+<li>Hide suspension banner</li>
+<li>Hide Trending shelves</li>
+<li>Hide Videos for you shelf</li>
+<li>High quality avatars</li>
+<li>High-contrast navigation buttons</li>
+<li>Home feed tabs</li>
+<li>Immersive mode</li>
+<li>Keep feed position</li>
+<li>Keep media viewer in subreddit</li>
+<li>Keyword filters</li>
+<li>Media viewer black background</li>
+<li>Media viewer fade</li>
+<li>Open links directly</li>
+<li>Open links externally</li>
+<li>Open system share sheet</li>
+<li>Post side panel</li>
+<li>Private browsing mode</li>
+<li>Redgifs audio</li>
+<li>Remember collapsed comments</li>
+<li>Remove subreddit dialog</li>
+<li>Repost button downloads</li>
+<li>Sanitize sharing links</li>
+<li>Search hidden profiles</li>
+<li>See-through status bar</li>
+<li>Settings in sidebar</li>
+<li>Share post content</li>
+<li>Show flairs in home feed</li>
+<li>Spoof signature</li>
+<li>Start as guest</li>
+<li>Swipe up for comments</li>
+<li>Tablet grid feed</li>
+<li>Theme</li>
+<li>Video playback speed</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260655](https://github.com/nullcpy/archive/releases/tag/260655) 🧪 | 2026-12-01 | `2026.40.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260655/reddit-morphe-v2026.40.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260655/reddit-morphe-v2026.40.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260655/reddit-morphe-module-v2026.40.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260655/reddit-morphe-module-v2026.40.0-arm-v7a.zip) |
+
 <details><summary><b>Applied patches: 76</b> . 1 build(s)</summary>
 <ul>
 <li>Always show Hide</li>
@@ -724,64 +812,6 @@ title: "Reddit"
 | [260495](https://github.com/nullcpy/archive/releases/tag/260495) 🧪 | 2026-11-09 | `2026.40.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260495/reddit-morphe-v2026.40.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260495/reddit-morphe-v2026.40.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260495/reddit-morphe-module-v2026.40.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260495/reddit-morphe-module-v2026.40.0-arm-v7a.zip) |
 | [260489](https://github.com/nullcpy/archive/releases/tag/260489) 🧪 | 2026-11-08 | `2026.40.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260489/reddit-morphe-v2026.40.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260489/reddit-morphe-v2026.40.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260489/reddit-morphe-module-v2026.40.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260489/reddit-morphe-module-v2026.40.0-arm-v7a.zip) |
 | [260480](https://github.com/nullcpy/archive/releases/tag/260480) 🧪 | 2026-11-07 | `2026.40.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260480/reddit-morphe-v2026.40.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260480/reddit-morphe-v2026.40.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260480/reddit-morphe-module-v2026.40.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260480/reddit-morphe-module-v2026.40.0-arm-v7a.zip) |
-
-<details><summary><b>Applied patches: 29</b> . 21 build(s)</summary>
-<ul>
-<li>App icon</li>
-<li>Copy text</li>
-<li>Custom font</li>
-<li>Customize post layout</li>
-<li>Disable modern home</li>
-<li>Disable screenshot popup</li>
-<li>Download location</li>
-<li>Feed media max height</li>
-<li>Force system font</li>
-<li>Full width feed media</li>
-<li>Hide ads</li>
-<li>Hide Ask button</li>
-<li>Hide communities shelf</li>
-<li>Hide media viewer components</li>
-<li>Hide navigation buttons</li>
-<li>Hide sidebar components</li>
-<li>Hide Trending shelves</li>
-<li>Keep feed position</li>
-<li>Media viewer black background</li>
-<li>Media viewer fade</li>
-<li>Open links directly</li>
-<li>Open links externally</li>
-<li>Redgifs audio</li>
-<li>Remember collapsed comments</li>
-<li>Remove subreddit dialog</li>
-<li>Sanitize sharing links</li>
-<li>Show flairs in home feed</li>
-<li>Spoof signature</li>
-<li>Start as guest</li>
-</ul>
-</details>
-
-| Build | Date | Version | Download |
-|---|---|---|---|
-| [260475](https://github.com/nullcpy/archive/releases/tag/260475) | 2026-11-06 | `2026.40.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260475/reddit-morphe-v2026.40.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260475/reddit-morphe-v2026.40.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260475/reddit-morphe-module-v2026.40.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260475/reddit-morphe-module-v2026.40.0-arm-v7a.zip) |
-| [260468](https://github.com/nullcpy/archive/releases/tag/260468) 🧪 | 2026-11-05 | `2026.40.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260468/reddit-morphe-v2026.40.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260468/reddit-morphe-v2026.40.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260468/reddit-morphe-module-v2026.40.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260468/reddit-morphe-module-v2026.40.0-arm-v7a.zip) |
-| [260463](https://github.com/nullcpy/archive/releases/tag/260463) 🧪 | 2026-11-04 | `2026.40.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260463/reddit-morphe-v2026.40.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260463/reddit-morphe-v2026.40.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260463/reddit-morphe-module-v2026.40.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260463/reddit-morphe-module-v2026.40.0-arm-v7a.zip) |
-| [260459](https://github.com/nullcpy/archive/releases/tag/260459) 🧪 | 2026-11-04 | `2026.40.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260459/reddit-morphe-v2026.40.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260459/reddit-morphe-v2026.40.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260459/reddit-morphe-module-v2026.40.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260459/reddit-morphe-module-v2026.40.0-arm-v7a.zip) |
-| [260454](https://github.com/nullcpy/archive/releases/tag/260454) 🧪 | 2026-11-03 | `2026.40.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260454/reddit-morphe-v2026.40.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260454/reddit-morphe-v2026.40.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260454/reddit-morphe-module-v2026.40.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260454/reddit-morphe-module-v2026.40.0-arm-v7a.zip) |
-| [260443](https://github.com/nullcpy/archive/releases/tag/260443) 🧪 | 2026-11-02 | `2026.40.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260443/reddit-morphe-v2026.40.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260443/reddit-morphe-v2026.40.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260443/reddit-morphe-module-v2026.40.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260443/reddit-morphe-module-v2026.40.0-arm-v7a.zip) |
-| [260432](https://github.com/nullcpy/archive/releases/tag/260432) 🧪 | 2026-11-01 | `2026.40.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260432/reddit-morphe-v2026.40.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260432/reddit-morphe-v2026.40.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260432/reddit-morphe-module-v2026.40.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260432/reddit-morphe-module-v2026.40.0-arm-v7a.zip) |
-| [260426](https://github.com/nullcpy/archive/releases/tag/260426) 🧪 | 2026-10-31 | `2026.40.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260426/reddit-morphe-v2026.40.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260426/reddit-morphe-v2026.40.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260426/reddit-morphe-module-v2026.40.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260426/reddit-morphe-module-v2026.40.0-arm-v7a.zip) |
-| [260423](https://github.com/nullcpy/archive/releases/tag/260423) 🧪 | 2026-10-31 | `2026.40.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260423/reddit-morphe-v2026.40.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260423/reddit-morphe-v2026.40.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260423/reddit-morphe-module-v2026.40.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260423/reddit-morphe-module-v2026.40.0-arm-v7a.zip) |
-| [260417](https://github.com/nullcpy/archive/releases/tag/260417) | 2026-10-30 | `2026.40.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260417/reddit-morphe-v2026.40.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260417/reddit-morphe-v2026.40.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260417/reddit-morphe-module-v2026.40.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260417/reddit-morphe-module-v2026.40.0-arm-v7a.zip) |
-| [260415](https://github.com/nullcpy/archive/releases/tag/260415) 🧪 | 2026-10-30 | `2026.40.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260415/reddit-morphe-v2026.40.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260415/reddit-morphe-v2026.40.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260415/reddit-morphe-module-v2026.40.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260415/reddit-morphe-module-v2026.40.0-arm-v7a.zip) |
-| [260412](https://github.com/nullcpy/archive/releases/tag/260412) 🧪 | 2026-10-29 | `2026.40.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260412/reddit-morphe-v2026.40.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260412/reddit-morphe-v2026.40.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260412/reddit-morphe-module-v2026.40.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260412/reddit-morphe-module-v2026.40.0-arm-v7a.zip) |
-| [260407](https://github.com/nullcpy/archive/releases/tag/260407) 🧪 | 2026-10-29 | `2026.40.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260407/reddit-morphe-v2026.40.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260407/reddit-morphe-v2026.40.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260407/reddit-morphe-module-v2026.40.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260407/reddit-morphe-module-v2026.40.0-arm-v7a.zip) |
-| [260398](https://github.com/nullcpy/archive/releases/tag/260398) 🧪 | 2026-10-28 | `2026.40.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260398/reddit-morphe-v2026.40.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260398/reddit-morphe-v2026.40.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260398/reddit-morphe-module-v2026.40.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260398/reddit-morphe-module-v2026.40.0-arm-v7a.zip) |
-| [260395](https://github.com/nullcpy/archive/releases/tag/260395) 🧪 | 2026-10-27 | `2026.40.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260395/reddit-morphe-v2026.40.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260395/reddit-morphe-v2026.40.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260395/reddit-morphe-module-v2026.40.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260395/reddit-morphe-module-v2026.40.0-arm-v7a.zip) |
-| [260392](https://github.com/nullcpy/archive/releases/tag/260392) 🧪 | 2026-10-27 | `2026.40.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260392/reddit-morphe-v2026.40.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260392/reddit-morphe-v2026.40.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260392/reddit-morphe-module-v2026.40.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260392/reddit-morphe-module-v2026.40.0-arm-v7a.zip) |
-| [260380](https://github.com/nullcpy/archive/releases/tag/260380) 🧪 | 2026-10-26 | `2026.40.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260380/reddit-morphe-v2026.40.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260380/reddit-morphe-v2026.40.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260380/reddit-morphe-module-v2026.40.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260380/reddit-morphe-module-v2026.40.0-arm-v7a.zip) |
-| [260373](https://github.com/nullcpy/archive/releases/tag/260373) 🧪 | 2026-10-25 | `2026.40.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260373/reddit-morphe-v2026.40.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260373/reddit-morphe-v2026.40.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260373/reddit-morphe-module-v2026.40.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260373/reddit-morphe-module-v2026.40.0-arm-v7a.zip) |
-| [260362](https://github.com/nullcpy/archive/releases/tag/260362) 🧪 | 2026-10-24 | `2026.24.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260362/reddit-morphe-v2026.24.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260362/reddit-morphe-v2026.24.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260362/reddit-morphe-module-v2026.24.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260362/reddit-morphe-module-v2026.24.0-arm-v7a.zip) |
-| [260360](https://github.com/nullcpy/archive/releases/tag/260360) 🧪 | 2026-10-24 | `2026.24.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260360/reddit-morphe-v2026.24.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260360/reddit-morphe-v2026.24.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260360/reddit-morphe-module-v2026.24.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260360/reddit-morphe-module-v2026.24.0-arm-v7a.zip) |
-| [260350](https://github.com/nullcpy/archive/releases/tag/260350) 🧪 | 2026-10-23 | `2026.24.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260350/reddit-morphe-v2026.24.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260350/reddit-morphe-v2026.24.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260350/reddit-morphe-module-v2026.24.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260350/reddit-morphe-module-v2026.24.0-arm-v7a.zip) |
 
 [older builds →](https://nullcpy.github.io/archive/apps/reddit/page-2.html)
 
