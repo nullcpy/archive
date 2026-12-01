@@ -2432,5 +2432,5 @@
 |---|---|---|---|
 | [260380](https://github.com/nullcpy/archive/releases/tag/260380) 🧪 | 2026-10-26 | `21.23.492` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260380/youtube-morphe-v21.23.492-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260380/youtube-morphe-v21.23.492-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260380/youtube-morphe-module-v21.23.492-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260380/youtube-morphe-module-v21.23.492-arm-v7a.zip) |
 
-[← older builds](https://github.com/nullcpy/archive/blob/main/apps/youtube/2.md)
+[older builds →](https://github.com/nullcpy/archive/blob/main/apps/youtube/2.md)
 

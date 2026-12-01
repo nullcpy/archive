@@ -467,5 +467,5 @@
 | [260583](https://github.com/nullcpy/archive/releases/tag/260583) 🧪 | 2026-11-21 | `18.5.4.993608717-release-arm64-v8a` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260583/google-keyboard-jasonwu1994-clone-v18.5.4.993608717-release-arm64-v8a-arm64-v8a.apk) |
 | [260573](https://github.com/nullcpy/archive/releases/tag/260573) 🧪 | 2026-11-19 | `18.5.4.993608717-release-arm64-v8a` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260573/google-keyboard-jasonwu1994-clone-v18.5.4.993608717-release-arm64-v8a-arm64-v8a.apk) |
 
-[← older builds](https://github.com/nullcpy/archive/blob/main/apps/googlekeyboard/2.md)
+[older builds →](https://github.com/nullcpy/archive/blob/main/apps/googlekeyboard/2.md)
 

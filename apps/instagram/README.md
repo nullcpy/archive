@@ -4369,5 +4369,5 @@
 |---|---|---|---|
 | [260368](https://github.com/nullcpy/archive/releases/tag/260368) 🧪 | 2026-10-25 | `452.1.0.53.64` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260368/instagram-piko-clone-v452.1.0.53.64-arm64-v8a.apk) |
 
-[← older builds](https://github.com/nullcpy/archive/blob/main/apps/instagram/2.md)
+[older builds →](https://github.com/nullcpy/archive/blob/main/apps/instagram/2.md)
 
