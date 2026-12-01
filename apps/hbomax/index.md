@@ -8,7 +8,7 @@ title: HBO Max
 
 ### Android TV
 
-<details><summary><b>Applied patches: 2</b> . 12 build(s)</summary>
+<details><summary><b>Applied patches: 2</b> . 13 build(s)</summary>
 <ul>
 <li>HBO Max - Disable Ads</li>
 <li>HBO Max - Prefer Ad-Free Stream</li>
@@ -17,6 +17,7 @@ title: HBO Max
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260654](https://github.com/nullcpy/archive/releases/tag/260654) | 2026-12-01 | `7.9.0.61` | APK: [all](https://github.com/nullcpy/archive/releases/download/260654/hbo-max-ajstrick81-android-tv-v7.9.0.61-all.apk) |
 | [260619](https://github.com/nullcpy/archive/releases/tag/260619) | 2026-11-26 | `7.9.0.61` | APK: [all](https://github.com/nullcpy/archive/releases/download/260619/hbo-max-ajstrick81-android-tv-v7.9.0.61-all.apk) |
 | [260604](https://github.com/nullcpy/archive/releases/tag/260604) | 2026-11-24 | `7.9.0.61` | APK: [all](https://github.com/nullcpy/archive/releases/download/260604/hbo-max-ajstrick81-android-tv-v7.9.0.61-all.apk) |
 | [260582](https://github.com/nullcpy/archive/releases/tag/260582) | 2026-11-20 | `7.9.0.61` | APK: [all](https://github.com/nullcpy/archive/releases/download/260582/hbo-max-ajstrick81-android-tv-v7.9.0.61-all.apk) |
