@@ -4,7 +4,7 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 20</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 20</b> . 2 build(s)</summary>
 <ul>
 <li>Anonymous profile viewing</li>
 <li>Block tracking</li>
@@ -31,6 +31,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260654](https://github.com/nullcpy/archive/releases/tag/260654) | 2026-12-01 | `4.1.1276` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260654/linkedin-lokesh-v4.1.1276-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260654/linkedin-lokesh-v4.1.1276-arm-v7a.apk) |
 | [260635](https://github.com/nullcpy/archive/releases/tag/260635) | 2026-11-28 | `4.1.1276` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260635/linkedin-lokesh-v4.1.1276-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260635/linkedin-lokesh-v4.1.1276-arm-v7a.apk) |
 
 ## michii
