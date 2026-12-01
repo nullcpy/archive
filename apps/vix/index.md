@@ -8,7 +8,7 @@ title: "ViX"
 
 ### Android TV
 
-<details><summary><b>Applied patches: 2</b> . 9 build(s)</summary>
+<details><summary><b>Applied patches: 2</b> . 10 build(s)</summary>
 <ul>
 <li>Override certificate pinning</li>
 <li>Skip ads</li>
@@ -17,6 +17,7 @@ title: "ViX"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260658](https://github.com/nullcpy/archive/releases/tag/260658) | 2026-12-01 | `4.52.0_tv` | APK: [all](https://github.com/nullcpy/archive/releases/download/260658/vix-ajstrick81-android-tv-v4.52.0_tv-all.apk) |
 | [260654](https://github.com/nullcpy/archive/releases/tag/260654) | 2026-12-01 | `4.52.0_tv` | APK: [all](https://github.com/nullcpy/archive/releases/download/260654/vix-ajstrick81-android-tv-v4.52.0_tv-all.apk) |
 | [260619](https://github.com/nullcpy/archive/releases/tag/260619) | 2026-11-26 | `4.52.0_tv` | APK: [all](https://github.com/nullcpy/archive/releases/download/260619/vix-ajstrick81-android-tv-v4.52.0_tv-all.apk) |
 | [260604](https://github.com/nullcpy/archive/releases/tag/260604) | 2026-11-24 | `4.52.0_tv` | APK: [all](https://github.com/nullcpy/archive/releases/download/260604/vix-ajstrick81-android-tv-v4.52.0_tv-all.apk) |
