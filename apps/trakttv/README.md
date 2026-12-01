@@ -4,6 +4,18 @@
 
 ### Standard
 
+<details><summary><b>Applied patches: 3</b> . 1 build(s)</summary>
+<ul>
+<li>Disable tracking</li>
+<li>Fix sign-in</li>
+<li>Unlock VIP</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260658](https://github.com/nullcpy/archive/releases/tag/260658) | 2026-12-01 | `3.31.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260658/trakt-tv-hyzor-v3.31.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260658/trakt-tv-hyzor-v3.31.0-arm-v7a.apk) |
+
 <details><summary><b>Applied patches: 2</b> . 2 build(s)</summary>
 <ul>
 <li>Fix sign-in</li>
