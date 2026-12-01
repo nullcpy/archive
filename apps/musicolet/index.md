@@ -1,5 +1,5 @@
 ---
-title: Musicolet
+title: "Musicolet"
 ---
 
 # Musicolet

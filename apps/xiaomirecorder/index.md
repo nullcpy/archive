@@ -1,5 +1,5 @@
 ---
-title: Xiaomi Recorder
+title: "Xiaomi Recorder"
 ---
 
 # Xiaomi Recorder

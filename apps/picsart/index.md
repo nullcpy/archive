@@ -1,5 +1,5 @@
 ---
-title: PicsArt
+title: "PicsArt"
 ---
 
 # PicsArt

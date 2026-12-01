@@ -1,5 +1,5 @@
 ---
-title: Brave Browser
+title: "Brave Browser"
 ---
 
 # Brave Browser

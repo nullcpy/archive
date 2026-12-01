@@ -1,5 +1,5 @@
 ---
-title: Samsung Browser
+title: "Samsung Browser"
 ---
 
 # Samsung Browser

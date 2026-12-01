@@ -1,5 +1,5 @@
 ---
-title: Xiaomi Screen Recorder
+title: "Xiaomi Screen Recorder"
 ---
 
 # Xiaomi Screen Recorder

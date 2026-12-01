@@ -1,5 +1,5 @@
 ---
-title: Microsoft Edge
+title: "Microsoft Edge"
 ---
 
 # Microsoft Edge

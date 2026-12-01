@@ -1,5 +1,5 @@
 ---
-title: MyFitnessPal
+title: "MyFitnessPal"
 ---
 
 # MyFitnessPal

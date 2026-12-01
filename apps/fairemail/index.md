@@ -1,5 +1,5 @@
 ---
-title: FairEmail
+title: "FairEmail"
 ---
 
 # FairEmail

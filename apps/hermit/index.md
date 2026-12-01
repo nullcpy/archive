@@ -1,5 +1,5 @@
 ---
-title: Hermit
+title: "Hermit"
 ---
 
 # Hermit

@@ -1,5 +1,5 @@
 ---
-title: Adobe Scan
+title: "Adobe Scan"
 ---
 
 # Adobe Scan

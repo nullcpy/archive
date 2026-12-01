@@ -1,5 +1,5 @@
 ---
-title: Inshorts
+title: "Inshorts"
 ---
 
 # Inshorts

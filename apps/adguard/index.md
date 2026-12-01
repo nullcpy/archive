@@ -1,5 +1,5 @@
 ---
-title: AdGuard
+title: "AdGuard"
 ---
 
 # AdGuard

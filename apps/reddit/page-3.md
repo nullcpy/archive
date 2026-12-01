@@ -1,5 +1,5 @@
 ---
-title: Reddit
+title: "Reddit"
 ---
 
 # Reddit

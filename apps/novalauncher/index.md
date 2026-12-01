@@ -1,5 +1,5 @@
 ---
-title: Nova Launcher
+title: "Nova Launcher"
 ---
 
 # Nova Launcher

@@ -1,5 +1,5 @@
 ---
-title: HBO Max
+title: "HBO Max"
 ---
 
 # HBO Max

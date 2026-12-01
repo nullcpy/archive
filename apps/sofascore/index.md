@@ -1,5 +1,5 @@
 ---
-title: Sofascore
+title: "Sofascore"
 ---
 
 # Sofascore

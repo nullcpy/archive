@@ -1,5 +1,5 @@
 ---
-title: Boost For Reddit
+title: "Boost For Reddit"
 ---
 
 # Boost For Reddit

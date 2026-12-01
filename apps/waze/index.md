@@ -1,5 +1,5 @@
 ---
-title: Waze
+title: "Waze"
 ---
 
 # Waze

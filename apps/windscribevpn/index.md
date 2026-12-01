@@ -1,5 +1,5 @@
 ---
-title: Windscribe VPN
+title: "Windscribe VPN"
 ---
 
 # Windscribe VPN

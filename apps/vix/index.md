@@ -1,5 +1,5 @@
 ---
-title: ViX
+title: "ViX"
 ---
 
 # ViX

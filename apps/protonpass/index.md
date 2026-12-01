@@ -1,5 +1,5 @@
 ---
-title: Proton Pass
+title: "Proton Pass"
 ---
 
 # Proton Pass

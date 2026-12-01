@@ -1,5 +1,5 @@
 ---
-title: The Weather Channel
+title: "The Weather Channel"
 ---
 
 # The Weather Channel

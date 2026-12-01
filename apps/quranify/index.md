@@ -1,5 +1,5 @@
 ---
-title: Quranify
+title: "Quranify"
 ---
 
 # Quranify

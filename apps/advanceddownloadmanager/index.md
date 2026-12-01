@@ -1,5 +1,5 @@
 ---
-title: Advanced Download Manager
+title: "Advanced Download Manager"
 ---
 
 # Advanced Download Manager

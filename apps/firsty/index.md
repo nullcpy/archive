@@ -1,5 +1,5 @@
 ---
-title: Firsty
+title: "Firsty"
 ---
 
 # Firsty

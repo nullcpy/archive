@@ -1,5 +1,5 @@
 ---
-title: Block Blast
+title: "Block Blast"
 ---
 
 # Block Blast

@@ -1,5 +1,5 @@
 ---
-title: Proton VPN
+title: "Proton VPN"
 ---
 
 # Proton VPN

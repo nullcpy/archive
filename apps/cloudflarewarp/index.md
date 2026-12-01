@@ -1,5 +1,5 @@
 ---
-title: Cloudflare WARP
+title: "Cloudflare WARP"
 ---
 
 # Cloudflare WARP

@@ -1,5 +1,5 @@
 ---
-title: Spotify
+title: "Spotify"
 ---
 
 # Spotify

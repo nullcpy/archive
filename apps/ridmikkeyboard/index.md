@@ -1,5 +1,5 @@
 ---
-title: Ridmik Keyboard
+title: "Ridmik Keyboard"
 ---
 
 # Ridmik Keyboard

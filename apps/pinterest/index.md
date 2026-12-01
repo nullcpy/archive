@@ -1,5 +1,5 @@
 ---
-title: Pinterest
+title: "Pinterest"
 ---
 
 # Pinterest

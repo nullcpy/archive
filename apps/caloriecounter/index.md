@@ -1,5 +1,5 @@
 ---
-title: Calorie Counter
+title: "Calorie Counter"
 ---
 
 # Calorie Counter

@@ -1,5 +1,5 @@
 ---
-title: LinkedIn
+title: "LinkedIn"
 ---
 
 # LinkedIn

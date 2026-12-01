@@ -1,5 +1,5 @@
 ---
-title: Proton Mail
+title: "Proton Mail"
 ---
 
 # Proton Mail

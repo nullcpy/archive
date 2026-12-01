@@ -1,5 +1,5 @@
 ---
-title: Ninja VPN
+title: "Ninja VPN"
 ---
 
 # Ninja VPN

@@ -1,5 +1,5 @@
 ---
-title: Musicolet Cast Plugin
+title: "Musicolet Cast Plugin"
 ---
 
 # Musicolet Cast Plugin

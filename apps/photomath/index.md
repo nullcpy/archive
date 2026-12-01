@@ -1,5 +1,5 @@
 ---
-title: Photomath
+title: "Photomath"
 ---
 
 # Photomath

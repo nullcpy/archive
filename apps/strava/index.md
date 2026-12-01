@@ -1,5 +1,5 @@
 ---
-title: Strava
+title: "Strava"
 ---
 
 # Strava

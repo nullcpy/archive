@@ -1,5 +1,5 @@
 ---
-title: trakt.TV
+title: "trakt.TV"
 ---
 
 # trakt.TV

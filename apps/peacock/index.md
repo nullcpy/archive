@@ -1,5 +1,5 @@
 ---
-title: Peacock
+title: "Peacock"
 ---
 
 # Peacock

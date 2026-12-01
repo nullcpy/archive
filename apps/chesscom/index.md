@@ -1,5 +1,5 @@
 ---
-title: Chess.com
+title: "Chess.com"
 ---
 
 # Chess.com

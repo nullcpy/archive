@@ -1,5 +1,5 @@
 ---
-title: Duolingo
+title: "Duolingo"
 ---
 
 # Duolingo

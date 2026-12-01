@@ -1,5 +1,5 @@
 ---
-title: Automate
+title: "Automate"
 ---
 
 # Automate

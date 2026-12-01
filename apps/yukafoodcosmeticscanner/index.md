@@ -1,5 +1,5 @@
 ---
-title: Yuka - Food & Cosmetic Scanner
+title: "Yuka - Food & Cosmetic Scanner"
 ---
 
 # Yuka - Food & Cosmetic Scanner

@@ -1,5 +1,5 @@
 ---
-title: VPNify
+title: "VPNify"
 ---
 
 # VPNify

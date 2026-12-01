@@ -1,5 +1,5 @@
 ---
-title: Discord
+title: "Discord"
 ---
 
 # Discord

@@ -1,5 +1,5 @@
 ---
-title: Letterboxd
+title: "Letterboxd"
 ---
 
 # Letterboxd

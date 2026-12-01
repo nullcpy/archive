@@ -1,5 +1,5 @@
 ---
-title: Projectivy Launcher
+title: "Projectivy Launcher"
 ---
 
 # Projectivy Launcher

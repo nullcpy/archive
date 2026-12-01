@@ -1,5 +1,5 @@
 ---
-title: CapCut
+title: "CapCut"
 ---
 
 # CapCut

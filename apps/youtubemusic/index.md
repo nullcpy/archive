@@ -1,5 +1,5 @@
 ---
-title: YouTube Music
+title: "YouTube Music"
 ---
 
 # YouTube Music

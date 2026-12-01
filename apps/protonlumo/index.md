@@ -1,5 +1,5 @@
 ---
-title: Proton Lumo
+title: "Proton Lumo"
 ---
 
 # Proton Lumo

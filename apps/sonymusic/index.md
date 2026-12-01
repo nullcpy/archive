@@ -1,5 +1,5 @@
 ---
-title: Sony Music
+title: "Sony Music"
 ---
 
 # Sony Music

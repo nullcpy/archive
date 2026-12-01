@@ -1,5 +1,5 @@
 ---
-title: Albo: Save & Organize
+title: "Albo: Save & Organize"
 ---
 
 # Albo: Save & Organize

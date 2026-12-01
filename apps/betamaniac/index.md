@@ -1,5 +1,5 @@
 ---
-title: Beta Maniac
+title: "Beta Maniac"
 ---
 
 # Beta Maniac

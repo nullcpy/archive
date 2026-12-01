@@ -1,5 +1,5 @@
 ---
-title: Pocket Whip
+title: "Pocket Whip"
 ---
 
 # Pocket Whip

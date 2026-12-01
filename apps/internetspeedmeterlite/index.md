@@ -1,5 +1,5 @@
 ---
-title: Internet Speed Meter Lite
+title: "Internet Speed Meter Lite"
 ---
 
 # Internet Speed Meter Lite

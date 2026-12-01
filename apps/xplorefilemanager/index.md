@@ -1,5 +1,5 @@
 ---
-title: X-plore File Manager
+title: "X-plore File Manager"
 ---
 
 # X-plore File Manager

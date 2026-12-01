@@ -1,5 +1,5 @@
 ---
-title: Bluetooth Keyboard & Mouse
+title: "Bluetooth Keyboard & Mouse"
 ---
 
 # Bluetooth Keyboard & Mouse

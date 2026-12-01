@@ -1,5 +1,5 @@
 ---
-title: Prime Video
+title: "Prime Video"
 ---
 
 # Prime Video

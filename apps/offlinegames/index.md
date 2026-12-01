@@ -1,5 +1,5 @@
 ---
-title: Offline Games
+title: "Offline Games"
 ---
 
 # Offline Games
