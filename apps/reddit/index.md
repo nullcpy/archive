@@ -783,5 +783,5 @@ title: Reddit
 | [260360](https://github.com/nullcpy/archive/releases/tag/260360) 🧪 | 2026-10-24 | `2026.24.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260360/reddit-morphe-v2026.24.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260360/reddit-morphe-v2026.24.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260360/reddit-morphe-module-v2026.24.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260360/reddit-morphe-module-v2026.24.0-arm-v7a.zip) |
 | [260350](https://github.com/nullcpy/archive/releases/tag/260350) 🧪 | 2026-10-23 | `2026.24.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260350/reddit-morphe-v2026.24.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260350/reddit-morphe-v2026.24.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260350/reddit-morphe-module-v2026.24.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260350/reddit-morphe-module-v2026.24.0-arm-v7a.zip) |
 
-[← older builds](https://nullcpy.github.io/archive/apps/reddit/page-2.html)
+[older builds →](https://nullcpy.github.io/archive/apps/reddit/page-2.html)
 

@@ -536,5 +536,5 @@ title: Google Maps
 | [260537](https://github.com/nullcpy/archive/releases/tag/260537) | 2026-11-15 | `26.36.04.973607363` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260537/google-maps-bearinmindcat-ungoogled-microg-v26.36.04.973607363-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260537/google-maps-bearinmindcat-ungoogled-microg-v26.36.04.973607363-arm-v7a.apk) |
 | [260529](https://github.com/nullcpy/archive/releases/tag/260529) | 2026-11-14 | `26.36.04.973607363` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260529/google-maps-bearinmindcat-ungoogled-microg-v26.36.04.973607363-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260529/google-maps-bearinmindcat-ungoogled-microg-v26.36.04.973607363-arm-v7a.apk) |
 
-[← older builds](https://nullcpy.github.io/archive/apps/googlemaps/page-2.html)
+[older builds →](https://nullcpy.github.io/archive/apps/googlemaps/page-2.html)
 

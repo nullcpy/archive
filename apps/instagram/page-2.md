@@ -106,5 +106,5 @@ title: Instagram
 | [260403](https://github.com/nullcpy/archive/releases/tag/260403) | 2026-10-29 | `453.0.0.57.79` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260403/instagram-instafel-clone-v453.0.0.57.79-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260403/instagram-instafel-clone-v453.0.0.57.79-arm-v7a.apk) |
 | [260388](https://github.com/nullcpy/archive/releases/tag/260388) | 2026-10-27 | `453.0.0.55.79` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260388/instagram-instafel-clone-v453.0.0.55.79-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260388/instagram-instafel-clone-v453.0.0.55.79-arm-v7a.apk) |
 
-[newer builds →](https://nullcpy.github.io/archive/apps/instagram/)
+[← newer builds](https://nullcpy.github.io/archive/apps/instagram/)
 

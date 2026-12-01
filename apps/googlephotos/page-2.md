@@ -55,5 +55,5 @@ title: Google Photos
 |---|---|---|---|
 | [260401](https://github.com/nullcpy/archive/releases/tag/260401) | 2026-10-28 | `7.98.0.1001971222` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260401/google-photos-rushiranpise-v7.98.0.1001971222-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260401/google-photos-rushiranpise-v7.98.0.1001971222-arm-v7a.apk) |
 
-[newer builds →](https://nullcpy.github.io/archive/apps/googlephotos/)
+[← newer builds](https://nullcpy.github.io/archive/apps/googlephotos/)
 

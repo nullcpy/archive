@@ -165,5 +165,5 @@ title: Google Photos
 | [260546](https://github.com/nullcpy/archive/releases/tag/260546) | 2026-11-16 | `8.0.0.1011730683` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260546/google-photos-akashsriram-unclone-v8.0.0.1011730683-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260546/google-photos-akashsriram-unclone-v8.0.0.1011730683-arm-v7a.apk) |
 | [260542](https://github.com/nullcpy/archive/releases/tag/260542) 🧪 | 2026-11-15 | `8.0.0.1011730683` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260542/google-photos-akashsriram-unclone-v8.0.0.1011730683-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260542/google-photos-akashsriram-unclone-v8.0.0.1011730683-arm-v7a.apk) |
 
-[← older builds](https://nullcpy.github.io/archive/apps/googlephotos/page-2.html)
+[older builds →](https://nullcpy.github.io/archive/apps/googlephotos/page-2.html)
 

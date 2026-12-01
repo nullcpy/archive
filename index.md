@@ -118,7 +118,7 @@ Every build NullForge has published, kept permanently. For the newest versions a
 | [Truecaller](https://nullcpy.github.io/archive/apps/truecaller/) | <time datetime="2026-11-30T16:34:25Z" data-relative>2026-11-30</time> | 242 |
 | [Tubi](https://nullcpy.github.io/archive/apps/tubi/) | <time datetime="2026-12-01T03:29:52Z" data-relative>2026-12-01</time> | 4 |
 | [Twitch](https://nullcpy.github.io/archive/apps/twitch/) | <time datetime="2026-12-01T03:29:52Z" data-relative>2026-12-01</time> | 53 |
-| [Twitter](https://nullcpy.github.io/archive/apps/twitter/) | <time datetime="2026-11-30T21:20:27Z" data-relative>2026-11-30</time> | 357 |
+| [Twitter](https://nullcpy.github.io/archive/apps/twitter/) | <time datetime="2026-11-30T21:20:27Z" data-relative>2026-11-30</time> | 359 |
 | [Viber](https://nullcpy.github.io/archive/apps/viber/) | <time datetime="2026-10-24T09:35:38Z" data-relative>2026-10-24</time> | 2 |
 | [ViX](https://nullcpy.github.io/archive/apps/vix/) | <time datetime="2026-12-01T03:29:52Z" data-relative>2026-12-01</time> | 13 |
 | [VPNify](https://nullcpy.github.io/archive/apps/vpnify/) | <time datetime="2026-11-30T16:54:11Z" data-relative>2026-11-30</time> | 15 |
