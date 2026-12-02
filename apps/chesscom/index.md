@@ -8,6 +8,39 @@ title: "Chess.com"
 
 ### Standard
 
+<details><summary><b>Applied patches: 24</b> . 1 build(s)</summary>
+<ul>
+<li>Accent color</li>
+<li>All-square coordinates</li>
+<li>AMOLED black</li>
+<li>Arcade animations</li>
+<li>Arrows in games</li>
+<li>Blindfold mode</li>
+<li>Board colors</li>
+<li>Custom titles</li>
+<li>Customize bottom bar</li>
+<li>Customize Home screen</li>
+<li>Global crash handler</li>
+<li>Hide Premium-only content</li>
+<li>Keep screen on</li>
+<li>Lichess Puzzles</li>
+<li>Limits as toasts</li>
+<li>No ads</li>
+<li>No rating prompts</li>
+<li>Prathxm Patches Settings</li>
+<li>Stockfish analysis</li>
+<li>Time controls under a minute</li>
+<li>Unlimited Game Review</li>
+<li>Unlimited Play Coach</li>
+<li>Unlock all bots</li>
+<li>Unlock Premium content</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260664](https://github.com/nullcpy/archive/releases/tag/260664) | 2026-12-02 | `4.10.29-googleplay` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260664/chess-com-prathxm-v4.10.29-googleplay-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260664/chess-com-prathxm-v4.10.29-googleplay-arm-v7a.apk) |
+
 <details><summary><b>Applied patches: 21</b> . 2 build(s)</summary>
 <ul>
 <li>Accent color</li>
