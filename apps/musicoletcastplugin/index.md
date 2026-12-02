@@ -8,6 +8,16 @@ title: "Musicolet Cast Plugin"
 
 ### Standard
 
+<details><summary><b>Applied patches: 1</b> . 1 build(s)</summary>
+<ul>
+<li>Remove app protection</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260662](https://github.com/nullcpy/archive/releases/tag/260662) | 2026-12-02 | `1.9` | APK: [all](https://github.com/nullcpy/archive/releases/download/260662/musicolet-cast-plugin-hxreborn-v1.9-all.apk) |
+
 <details><summary><b>Applied patches: 1</b> . 25 build(s)</summary>
 <ul>
 <li>Remove app protection</li>

@@ -8,7 +8,7 @@ title: "Internet Speed Meter Lite"
 
 ### Standard
 
-<details><summary><b>Applied patches: 3</b> . 23 build(s)</summary>
+<details><summary><b>Applied patches: 3</b> . 24 build(s)</summary>
 <ul>
 <li>Disable tracking</li>
 <li>Remove ads</li>
@@ -18,6 +18,7 @@ title: "Internet Speed Meter Lite"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260662](https://github.com/nullcpy/archive/releases/tag/260662) | 2026-12-02 | `1.7.0-lite` | APK: [all](https://github.com/nullcpy/archive/releases/download/260662/internet-speed-meter-lite-hxreborn-v1.7.0-lite-all.apk) |
 | [260650](https://github.com/nullcpy/archive/releases/tag/260650) | 2026-11-30 | `1.7.0-lite` | APK: [all](https://github.com/nullcpy/archive/releases/download/260650/internet-speed-meter-lite-hxreborn-v1.7.0-lite-all.apk) |
 | [260648](https://github.com/nullcpy/archive/releases/tag/260648) | 2026-11-30 | `1.7.0-lite` | APK: [all](https://github.com/nullcpy/archive/releases/download/260648/internet-speed-meter-lite-hxreborn-v1.7.0-lite-all.apk) |
 | [260625](https://github.com/nullcpy/archive/releases/tag/260625) | 2026-11-27 | `1.7.0-lite` | APK: [all](https://github.com/nullcpy/archive/releases/download/260625/internet-speed-meter-lite-hxreborn-v1.7.0-lite-all.apk) |
