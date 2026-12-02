@@ -4,13 +4,14 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 0</b> . 11 build(s)</summary>
+<details><summary><b>Applied patches: 0</b> . 12 build(s)</summary>
 <ul>
 </ul>
 </details>
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260663](https://github.com/nullcpy/archive/releases/tag/260663) | 2026-12-02 | `356.11-Stable` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260663/discord-revenge-v356.11-Stable-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260663/discord-revenge-v356.11-Stable-arm-v7a.apk) |
 | [260602](https://github.com/nullcpy/archive/releases/tag/260602) | 2026-11-24 | `355.10-Stable` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260602/discord-revenge-v355.10-Stable-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260602/discord-revenge-v355.10-Stable-arm-v7a.apk) |
 | [260544](https://github.com/nullcpy/archive/releases/tag/260544) | 2026-11-15 | `354.12-Stable` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260544/discord-revenge-v354.12-Stable-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260544/discord-revenge-v354.12-Stable-arm-v7a.apk) |
 | [260504](https://github.com/nullcpy/archive/releases/tag/260504) | 2026-11-10 | `353.11-Stable` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260504/discord-revenge-v353.11-Stable-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260504/discord-revenge-v353.11-Stable-arm-v7a.apk) |
@@ -27,13 +28,14 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 0</b> . 11 build(s)</summary>
+<details><summary><b>Applied patches: 0</b> . 12 build(s)</summary>
 <ul>
 </ul>
 </details>
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260663](https://github.com/nullcpy/archive/releases/tag/260663) | 2026-12-02 | `356.11-Stable` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260663/discord-rain-v356.11-Stable-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260663/discord-rain-v356.11-Stable-arm-v7a.apk) |
 | [260602](https://github.com/nullcpy/archive/releases/tag/260602) | 2026-11-24 | `355.10-Stable` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260602/discord-rain-v355.10-Stable-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260602/discord-rain-v355.10-Stable-arm-v7a.apk) |
 | [260544](https://github.com/nullcpy/archive/releases/tag/260544) | 2026-11-15 | `354.12-Stable` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260544/discord-rain-v354.12-Stable-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260544/discord-rain-v354.12-Stable-arm-v7a.apk) |
 | [260504](https://github.com/nullcpy/archive/releases/tag/260504) | 2026-11-10 | `353.11-Stable` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260504/discord-rain-v353.11-Stable-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260504/discord-rain-v353.11-Stable-arm-v7a.apk) |
