@@ -8,7 +8,7 @@ title: "Proton Pass"
 
 ### Standard
 
-<details><summary><b>Applied patches: 10</b> . 8 build(s)</summary>
+<details><summary><b>Applied patches: 10</b> . 9 build(s)</summary>
 <ul>
 <li>AMOLED dark theme</li>
 <li>Custom accent color</li>
@@ -25,6 +25,7 @@ title: "Proton Pass"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260666](https://github.com/nullcpy/archive/releases/tag/260666) | 2026-12-03 | `1.43.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260666/proton-pass-hxreborn-v1.43.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260666/proton-pass-hxreborn-v1.43.0-arm-v7a.apk) |
 | [260662](https://github.com/nullcpy/archive/releases/tag/260662) | 2026-12-02 | `1.43.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260662/proton-pass-hxreborn-v1.43.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260662/proton-pass-hxreborn-v1.43.0-arm-v7a.apk) |
 | [260658](https://github.com/nullcpy/archive/releases/tag/260658) | 2026-12-01 | `1.43.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260658/proton-pass-hxreborn-v1.43.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260658/proton-pass-hxreborn-v1.43.0-arm-v7a.apk) |
 | [260650](https://github.com/nullcpy/archive/releases/tag/260650) | 2026-11-30 | `1.43.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260650/proton-pass-hxreborn-v1.43.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260650/proton-pass-hxreborn-v1.43.0-arm-v7a.apk) |

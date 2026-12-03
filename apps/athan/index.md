@@ -8,7 +8,7 @@ title: "Athan"
 
 ### Standard
 
-<details><summary><b>Applied patches: 6</b> . 3 build(s)</summary>
+<details><summary><b>Applied patches: 6</b> . 4 build(s)</summary>
 <ul>
 <li>Dark theme</li>
 <li>Disable tracking</li>
@@ -21,6 +21,7 @@ title: "Athan"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260666](https://github.com/nullcpy/archive/releases/tag/260666) | 2026-12-03 | `11.0.8` | APK: [all](https://github.com/nullcpy/archive/releases/download/260666/athan-hxreborn-v11.0.8-all.apk) |
 | [260662](https://github.com/nullcpy/archive/releases/tag/260662) | 2026-12-02 | `11.0.8` | APK: [all](https://github.com/nullcpy/archive/releases/download/260662/athan-hxreborn-v11.0.8-all.apk) |
 | [260650](https://github.com/nullcpy/archive/releases/tag/260650) | 2026-11-30 | `11.0.8` | APK: [all](https://github.com/nullcpy/archive/releases/download/260650/athan-hxreborn-v11.0.8-all.apk) |
 | [260635](https://github.com/nullcpy/archive/releases/tag/260635) | 2026-11-28 | `11.0.8` | APK: [all](https://github.com/nullcpy/archive/releases/download/260635/athan-hxreborn-v11.0.8-all.apk) |

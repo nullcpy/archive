@@ -8,7 +8,7 @@ title: "Chess.com"
 
 ### Standard
 
-<details><summary><b>Applied patches: 24</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 24</b> . 2 build(s)</summary>
 <ul>
 <li>Accent color</li>
 <li>All-square coordinates</li>
@@ -39,6 +39,7 @@ title: "Chess.com"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260666](https://github.com/nullcpy/archive/releases/tag/260666) | 2026-12-03 | `4.10.29-googleplay` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260666/chess-com-prathxm-v4.10.29-googleplay-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260666/chess-com-prathxm-v4.10.29-googleplay-arm-v7a.apk) |
 | [260664](https://github.com/nullcpy/archive/releases/tag/260664) | 2026-12-02 | `4.10.29-googleplay` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260664/chess-com-prathxm-v4.10.29-googleplay-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260664/chess-com-prathxm-v4.10.29-googleplay-arm-v7a.apk) |
 
 <details><summary><b>Applied patches: 21</b> . 2 build(s)</summary>
