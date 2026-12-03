@@ -8,7 +8,7 @@ title: "Samsung Browser"
 
 ### Standard
 
-<details><summary><b>Applied patches: 15</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 15</b> . 2 build(s)</summary>
 <ul>
 <li>AMOLED Black &amp; Bottom Bar Transparency</li>
 <li>Auto-close unused tabs: After 1 day</li>
@@ -30,6 +30,7 @@ title: "Samsung Browser"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260669](https://github.com/nullcpy/archive/releases/tag/260669) | 2026-12-03 | `31.0.2.41` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260669/samsung-browser-sbrowserx-v31.0.2.41-arm64-v8a.apk) |
 | [260660](https://github.com/nullcpy/archive/releases/tag/260660) | 2026-12-02 | `31.0.2.41` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260660/samsung-browser-sbrowserx-v31.0.2.41-arm64-v8a.apk) |
 
 <details><summary><b>Applied patches: 16</b> . 2 build(s)</summary>
