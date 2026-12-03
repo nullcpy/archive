@@ -8,7 +8,7 @@ title: "Block Blast"
 
 ### Standard
 
-<details><summary><b>Applied patches: 15</b> . 5 build(s)</summary>
+<details><summary><b>Applied patches: 15</b> . 6 build(s)</summary>
 <ul>
 <li>Animation theme</li>
 <li>Block ads</li>
@@ -30,6 +30,7 @@ title: "Block Blast"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260668](https://github.com/nullcpy/archive/releases/tag/260668) | 2026-12-03 | `11.0.8` | APK: [all](https://github.com/nullcpy/archive/releases/download/260668/block-blast-imnoammm-v11.0.8-all.apk) |
 | [260626](https://github.com/nullcpy/archive/releases/tag/260626) | 2026-11-27 | `10.8.1` | APK: [all](https://github.com/nullcpy/archive/releases/download/260626/block-blast-imnoammm-v10.8.1-all.apk) |
 | [260483](https://github.com/nullcpy/archive/releases/tag/260483) | 2026-11-07 | `10.8.1` | APK: [all](https://github.com/nullcpy/archive/releases/download/260483/block-blast-imnoammm-v10.8.1-all.apk) |
 | [260414](https://github.com/nullcpy/archive/releases/tag/260414) | 2026-10-30 | `10.8.1` | APK: [all](https://github.com/nullcpy/archive/releases/download/260414/block-blast-imnoammm-v10.8.1-all.apk) |
