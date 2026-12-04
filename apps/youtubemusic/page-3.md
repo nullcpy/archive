@@ -165,7 +165,7 @@ title: "YouTube Music"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
-| [260671](https://github.com/nullcpy/archive/releases/tag/260671) 🧪 | 2026-12-04 | `9.40.51` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260671/youtube-music-anddea-v9.40.51-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260671/youtube-music-anddea-v9.40.51-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260671/youtube-music-anddea-module-v9.40.51-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260671/youtube-music-anddea-module-v9.40.51-arm-v7a.zip) |
+| [260671](https://github.com/nullcpy/archive/releases/tag/260671) 🧪 | 2026-12-04 | `9.40.51` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260671/youtube-music-anddea-v9.40.51-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260671/youtube-music-anddea-v9.40.51-arm-v7a.apk) |
 
 <details><summary><b>Applied patches: 44</b> . 7 build(s)</summary>
 <ul>
