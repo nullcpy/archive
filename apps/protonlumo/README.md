@@ -4,7 +4,7 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 5</b> . 5 build(s)</summary>
+<details><summary><b>Applied patches: 5</b> . 6 build(s)</summary>
 <ul>
 <li>Fix input spacing</li>
 <li>Material 3 switches</li>
@@ -16,6 +16,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260672](https://github.com/nullcpy/archive/releases/tag/260672) | 2026-12-04 | `2.2.0-nogms` | APK: [all](https://github.com/nullcpy/archive/releases/download/260672/proton-lumo-hxreborn-v2.2.0-nogms-all.apk) |
 | [260666](https://github.com/nullcpy/archive/releases/tag/260666) | 2026-12-03 | `2.2.0-nogms` | APK: [all](https://github.com/nullcpy/archive/releases/download/260666/proton-lumo-hxreborn-v2.2.0-nogms-all.apk) |
 | [260662](https://github.com/nullcpy/archive/releases/tag/260662) | 2026-12-02 | `2.2.0-nogms` | APK: [all](https://github.com/nullcpy/archive/releases/download/260662/proton-lumo-hxreborn-v2.2.0-nogms-all.apk) |
 | [260658](https://github.com/nullcpy/archive/releases/tag/260658) | 2026-12-01 | `2.2.0-nogms` | APK: [all](https://github.com/nullcpy/archive/releases/download/260658/proton-lumo-hxreborn-v2.2.0-nogms-all.apk) |

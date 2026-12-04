@@ -4,7 +4,7 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 1</b> . 3 build(s)</summary>
+<details><summary><b>Applied patches: 1</b> . 4 build(s)</summary>
 <ul>
 <li>Unlock premium</li>
 </ul>
@@ -12,6 +12,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260672](https://github.com/nullcpy/archive/releases/tag/260672) | 2026-12-04 | `1.3.2` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260672/atvtools-hxreborn-v1.3.2-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260672/atvtools-hxreborn-v1.3.2-arm-v7a.apk) |
 | [260650](https://github.com/nullcpy/archive/releases/tag/260650) | 2026-11-30 | `1.3.2` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260650/atvtools-hxreborn-v1.3.2-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260650/atvtools-hxreborn-v1.3.2-arm-v7a.apk) |
 | [260625](https://github.com/nullcpy/archive/releases/tag/260625) | 2026-11-27 | `1.3.2` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260625/atvtools-hxreborn-v1.3.2-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260625/atvtools-hxreborn-v1.3.2-arm-v7a.apk) |
 | [260548](https://github.com/nullcpy/archive/releases/tag/260548) | 2026-11-16 | `1.3.2` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260548/atvtools-hxreborn-v1.3.2-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260548/atvtools-hxreborn-v1.3.2-arm-v7a.apk) |
