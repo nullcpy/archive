@@ -158,14 +158,6 @@ title: "YouTube Music"
 
 ### Standard
 
-<details><summary><b>Applied patches: 0</b> . 1 build(s)</summary>
-<ul>
-</ul>
-</details>
-
-| Build | Date | Version | Download |
-|---|---|---|---|
-
 <details><summary><b>Applied patches: 44</b> . 7 build(s)</summary>
 <ul>
 <li>App refresh rate</li>
