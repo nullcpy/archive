@@ -4,6 +4,54 @@
 
 ### Standard
 
+<details><summary><b>Applied patches: 39</b> . 1 build(s)</summary>
+<ul>
+<li>Background audio</li>
+<li>Black theme</li>
+<li>Block update prompts</li>
+<li>Chat filters</li>
+<li>Chat search</li>
+<li>Chat text size</li>
+<li>Chat timestamps</li>
+<li>Clean share links</li>
+<li>Disable analytics</li>
+<li>Disable autoplay</li>
+<li>Disable low latency</li>
+<li>Don't save searches</li>
+<li>Fill screen</li>
+<li>Fix chat replay</li>
+<li>Guest chat</li>
+<li>Hide chat highlights</li>
+<li>Hide Clips</li>
+<li>Hide Home sections</li>
+<li>Hide KICKs tipping</li>
+<li>Hide mature content warning</li>
+<li>Hide rating prompt</li>
+<li>Hide subscription upsells</li>
+<li>Lurk icon</li>
+<li>Lurk in account menu</li>
+<li>Mute live ads</li>
+<li>Player gestures</li>
+<li>Refresh stream</li>
+<li>Remove tracking permissions</li>
+<li>Show deleted messages</li>
+<li>Show exact counts</li>
+<li>Show video stats</li>
+<li>Skip interval</li>
+<li>Sleep timer</li>
+<li>Startup tab</li>
+<li>Stop host redirects</li>
+<li>System navigation bar</li>
+<li>Tabletop mode</li>
+<li>Third-party badges</li>
+<li>Third-party emotes</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260673](https://github.com/nullcpy/archive/releases/tag/260673) | 2026-12-04 | `40.35.8` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260673/kick-lurk-v40.35.8-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260673/kick-lurk-v40.35.8-arm-v7a.apk) |
+
 <details><summary><b>Applied patches: 36</b> . 1 build(s)</summary>
 <ul>
 <li>Background audio</li>

@@ -4,6 +4,18 @@
 
 ### Standard
 
+<details><summary><b>Applied patches: 3</b> . 1 build(s)</summary>
+<ul>
+<li>Disable ads</li>
+<li>Disable telemetry</li>
+<li>Enable Premium+</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260673](https://github.com/nullcpy/archive/releases/tag/260673) | 2026-12-04 | `26.47.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260673/myfitnesspal-heval99-v26.47.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260673/myfitnesspal-heval99-v26.47.0-arm-v7a.apk) |
+
 <details><summary><b>Applied patches: 2</b> . 7 build(s)</summary>
 <ul>
 <li>Disable Datadog telemetry</li>
