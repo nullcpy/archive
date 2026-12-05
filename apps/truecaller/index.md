@@ -8,6 +8,53 @@ title: "Truecaller"
 
 ### Standard
 
+<details><summary><b>Applied patches: 37</b> . 2 build(s)</summary>
+<ul>
+<li>Disable ads</li>
+<li>Disable auto-launch</li>
+<li>Disable call button haptics</li>
+<li>Disable contact upload</li>
+<li>Disable nags</li>
+<li>Disable telemetry</li>
+<li>Disable update prompts</li>
+<li>Disable Who viewed me</li>
+<li>Enable Premium</li>
+<li>Fix T9 contact search</li>
+<li>GmsCore support <code>module omit</code></li>
+<li>Hide after-call screen for contacts</li>
+<li>Hide Assistant tab</li>
+<li>Hide Blocking tab</li>
+<li>Hide business media</li>
+<li>Hide call log filters</li>
+<li>Hide family button</li>
+<li>Hide frequently called contacts</li>
+<li>Hide important senders</li>
+<li>Hide inbox cards</li>
+<li>Hide Messages tab</li>
+<li>Hide poor network warning</li>
+<li>Hide Premium tab</li>
+<li>Hide profile menu items</li>
+<li>Hide promotions</li>
+<li>Hide Scam feed</li>
+<li>Hide subscription offers</li>
+<li>Hide surveys</li>
+<li>Hide Wear OS settings</li>
+<li>Patch settings</li>
+<li>Privacy defaults</li>
+<li>Show caller number in call log</li>
+<li>Spoof signature</li>
+<li>Swap call answer and decline buttons</li>
+<li>Tap call history to call</li>
+<li>Turn off Ad Campaign Analytics</li>
+<li>Use SMS for verification codes</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260679](https://github.com/nullcpy/archive/releases/tag/260679) | 2026-12-05 | `26.46.7` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260679/truecaller-heval99-v26.46.7-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260679/truecaller-heval99-v26.46.7-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260679/truecaller-heval99-module-v26.46.7-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260679/truecaller-heval99-module-v26.46.7-arm-v7a.zip) |
+| [260678](https://github.com/nullcpy/archive/releases/tag/260678) 🧪 | 2026-12-05 | `26.46.7` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260678/truecaller-heval99-v26.46.7-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260678/truecaller-heval99-v26.46.7-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260678/truecaller-heval99-module-v26.46.7-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260678/truecaller-heval99-module-v26.46.7-arm-v7a.zip) |
+
 <details><summary><b>Applied patches: 23</b> . 14 build(s)</summary>
 <ul>
 <li>Disable ads</li>

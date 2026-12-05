@@ -8,7 +8,7 @@ title: "YouTube"
 
 ### Standard
 
-<details><summary><b>Applied patches: 131</b> . 3 build(s)</summary>
+<details><summary><b>Applied patches: 131</b> . 4 build(s)</summary>
 <ul>
 <li>Add to queue</li>
 <li>AI channel filter</li>
@@ -146,6 +146,7 @@ title: "YouTube"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260678](https://github.com/nullcpy/archive/releases/tag/260678) 🧪 | 2026-12-05 | `21.35.448` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260678/youtube-morphe-v21.35.448-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260678/youtube-morphe-v21.35.448-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260678/youtube-morphe-module-v21.35.448-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260678/youtube-morphe-module-v21.35.448-arm-v7a.zip) |
 | [260673](https://github.com/nullcpy/archive/releases/tag/260673) | 2026-12-04 | `21.35.448` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260673/youtube-morphe-v21.35.448-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260673/youtube-morphe-v21.35.448-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260673/youtube-morphe-module-v21.35.448-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260673/youtube-morphe-module-v21.35.448-arm-v7a.zip) |
 | [260671](https://github.com/nullcpy/archive/releases/tag/260671) 🧪 | 2026-12-04 | `21.35.448` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260671/youtube-morphe-v21.35.448-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260671/youtube-morphe-v21.35.448-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260671/youtube-morphe-module-v21.35.448-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260671/youtube-morphe-module-v21.35.448-arm-v7a.zip) |
 | [260667](https://github.com/nullcpy/archive/releases/tag/260667) 🧪 | 2026-12-03 | `21.35.448` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260667/youtube-morphe-v21.35.448-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260667/youtube-morphe-v21.35.448-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260667/youtube-morphe-module-v21.35.448-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260667/youtube-morphe-module-v21.35.448-arm-v7a.zip) |
