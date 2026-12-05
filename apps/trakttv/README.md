@@ -1,5 +1,19 @@
 # trakt.TV
 
+## IMXEren
+
+### Standard
+
+<details><summary><b>Applied patches: 1</b> . 1 build(s)</summary>
+<ul>
+<li>Unlock pro</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260679](https://github.com/nullcpy/archive/releases/tag/260679) | 2026-12-05 | `3.19.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260679/trakt-tv-imxeren-v3.19.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260679/trakt-tv-imxeren-v3.19.0-arm-v7a.apk) |
+
 ## hyzor
 
 ### Standard
