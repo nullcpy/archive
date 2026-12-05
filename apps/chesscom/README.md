@@ -4,7 +4,7 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 24</b> . 3 build(s)</summary>
+<details><summary><b>Applied patches: 24</b> . 4 build(s)</summary>
 <ul>
 <li>Accent color</li>
 <li>All-square coordinates</li>
@@ -35,6 +35,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260682](https://github.com/nullcpy/archive/releases/tag/260682) | 2026-12-05 | `4.10.29-googleplay` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260682/chess-com-prathxm-v4.10.29-googleplay-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260682/chess-com-prathxm-v4.10.29-googleplay-arm-v7a.apk) |
 | [260668](https://github.com/nullcpy/archive/releases/tag/260668) | 2026-12-03 | `4.10.29-googleplay` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260668/chess-com-prathxm-v4.10.29-googleplay-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260668/chess-com-prathxm-v4.10.29-googleplay-arm-v7a.apk) |
 | [260666](https://github.com/nullcpy/archive/releases/tag/260666) | 2026-12-03 | `4.10.29-googleplay` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260666/chess-com-prathxm-v4.10.29-googleplay-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260666/chess-com-prathxm-v4.10.29-googleplay-arm-v7a.apk) |
 | [260664](https://github.com/nullcpy/archive/releases/tag/260664) | 2026-12-02 | `4.10.29-googleplay` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260664/chess-com-prathxm-v4.10.29-googleplay-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260664/chess-com-prathxm-v4.10.29-googleplay-arm-v7a.apk) |
