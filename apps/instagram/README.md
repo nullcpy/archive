@@ -4,7 +4,7 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 71</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 71</b> . 2 build(s)</summary>
 <ul>
 <li>Add settings</li>
 <li>Change app icon</li>
@@ -82,6 +82,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260684](https://github.com/nullcpy/archive/releases/tag/260684) 🧪 | 2026-12-06 | `456.0.0.53.78` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260684/instagram-piko-v456.0.0.53.78-arm64-v8a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260684/instagram-piko-module-v456.0.0.53.78-arm64-v8a.zip) |
 | [260678](https://github.com/nullcpy/archive/releases/tag/260678) 🧪 | 2026-12-05 | `456.0.0.53.78` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260678/instagram-piko-v456.0.0.53.78-arm64-v8a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260678/instagram-piko-module-v456.0.0.53.78-arm64-v8a.zip) |
 
 <details><summary><b>Applied patches: 68</b> . 1 build(s)</summary>
@@ -757,7 +758,7 @@
 
 ### Clone
 
-<details><summary><b>Applied patches: 72</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 72</b> . 2 build(s)</summary>
 <ul>
 <li>Add settings</li>
 <li>Change app icon</li>
@@ -836,6 +837,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260684](https://github.com/nullcpy/archive/releases/tag/260684) 🧪 | 2026-12-06 | `456.0.0.53.78` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260684/instagram-piko-clone-v456.0.0.53.78-arm64-v8a.apk) |
 | [260678](https://github.com/nullcpy/archive/releases/tag/260678) 🧪 | 2026-12-05 | `456.0.0.53.78` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260678/instagram-piko-clone-v456.0.0.53.78-arm64-v8a.apk) |
 
 <details><summary><b>Applied patches: 69</b> . 1 build(s)</summary>
@@ -1571,32 +1573,6 @@
 | [260605](https://github.com/nullcpy/archive/releases/tag/260605) | 2026-11-24 | `457.0.0.55.73` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260605/instagram-instafel-v457.0.0.55.73-arm64-v8a.apk) |
 | [260387](https://github.com/nullcpy/archive/releases/tag/260387) | 2026-10-27 | `453.0.0.55.79` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260387/instagram-instafel-v453.0.0.55.79-arm64-v8a.apk) |
 | [260386](https://github.com/nullcpy/archive/releases/tag/260386) | 2026-10-27 | `453.0.0.55.79` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260386/instagram-instafel-v453.0.0.55.79-arm64-v8a.apk) |
-
-### Clone
-
-<details><summary><b>Applied patches: 11</b> . 5 build(s)</summary>
-<ul>
-<li>Add App Trigger</li>
-<li>Add Initialize Instafel</li>
-<li>AMOLED Theme</li>
-<li>Change Home Long Click</li>
-<li>Clone General</li>
-<li>Copy Instafel Sources</li>
-<li>Get Generation Info</li>
-<li>Remove Ads</li>
-<li>Remove Snooze Warning</li>
-<li>Replace Instagram Strings</li>
-<li>Unlock Developer Options</li>
-</ul>
-</details>
-
-| Build | Date | Version | Download |
-|---|---|---|---|
-| [260669](https://github.com/nullcpy/archive/releases/tag/260669) | 2026-12-03 | `457.0.0.55.73` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260669/instagram-instafel-clone-v457.0.0.55.73-arm64-v8a.apk) |
-| [260637](https://github.com/nullcpy/archive/releases/tag/260637) | 2026-11-28 | `457.0.0.55.73` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260637/instagram-instafel-clone-v457.0.0.55.73-arm64-v8a.apk) |
-| [260605](https://github.com/nullcpy/archive/releases/tag/260605) | 2026-11-24 | `457.0.0.55.73` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260605/instagram-instafel-clone-v457.0.0.55.73-arm64-v8a.apk) |
-| [260387](https://github.com/nullcpy/archive/releases/tag/260387) | 2026-10-27 | `453.0.0.55.79` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260387/instagram-instafel-clone-v453.0.0.55.79-arm64-v8a.apk) |
-| [260386](https://github.com/nullcpy/archive/releases/tag/260386) | 2026-10-27 | `453.0.0.55.79` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260386/instagram-instafel-clone-v453.0.0.55.79-arm64-v8a.apk) |
 
 [older builds →](https://github.com/nullcpy/archive/blob/main/apps/instagram/2.md)
 
