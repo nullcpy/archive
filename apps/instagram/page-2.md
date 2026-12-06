@@ -8,7 +8,7 @@ title: "Instagram"
 
 ### Clone
 
-<details><summary><b>Applied patches: 11</b> . 5 build(s)</summary>
+<details><summary><b>Applied patches: 11</b> . 6 build(s)</summary>
 <ul>
 <li>Add App Trigger</li>
 <li>Add Initialize Instafel</li>
@@ -26,6 +26,7 @@ title: "Instagram"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260689](https://github.com/nullcpy/archive/releases/tag/260689) | 2026-12-06 | `457.0.0.55.73` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260689/instagram-instafel-clone-v457.0.0.55.73-arm64-v8a.apk) |
 | [260669](https://github.com/nullcpy/archive/releases/tag/260669) | 2026-12-03 | `457.0.0.55.73` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260669/instagram-instafel-clone-v457.0.0.55.73-arm64-v8a.apk) |
 | [260637](https://github.com/nullcpy/archive/releases/tag/260637) | 2026-11-28 | `457.0.0.55.73` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260637/instagram-instafel-clone-v457.0.0.55.73-arm64-v8a.apk) |
 | [260605](https://github.com/nullcpy/archive/releases/tag/260605) | 2026-11-24 | `457.0.0.55.73` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260605/instagram-instafel-clone-v457.0.0.55.73-arm64-v8a.apk) |
@@ -60,6 +61,230 @@ title: "Instagram"
 ## HushGram
 
 ### Standard
+
+<details><summary><b>Applied patches: 215</b> . 1 build(s)</summary>
+<ul>
+<li>Accent color</li>
+<li>Allow screenshots</li>
+<li>Ambient light</li>
+<li>App-only proxy</li>
+<li>Ask before a call</li>
+<li>Ask before a follow</li>
+<li>Ask before a like</li>
+<li>Ask before a refresh</li>
+<li>Ask for VP9 instead of AV1</li>
+<li>Auto scroll in Home</li>
+<li>Back closes the comment photo</li>
+<li>Back leaves Home</li>
+<li>Block likes, replies and posts in Ghost mode</li>
+<li>Blur the bars around Reels</li>
+<li>Call blocker</li>
+<li>Carousel arrows</li>
+<li>Center names in chats</li>
+<li>Change the like animation</li>
+<li>Change version code</li>
+<li>Chat bubbles</li>
+<li>Chat history tools</li>
+<li>Chat plus menu</li>
+<li>Clean up Reels</li>
+<li>Clear the media cache</li>
+<li>Control taps and volume on Reels</li>
+<li>Control the reel above comments</li>
+<li>Copy comment</li>
+<li>Copy links from chat buttons</li>
+<li>Data saver</li>
+<li>Default playback quality</li>
+<li>Don't reply on comment tap</li>
+<li>Don't report Blend visits</li>
+<li>Don't report screenshots</li>
+<li>Don't save recent searches</li>
+<li>Don't send feed view history</li>
+<li>Don't send reel watch history</li>
+<li>Double tap to skip on Reels</li>
+<li>Download any reel</li>
+<li>Download any story</li>
+<li>Download any video</li>
+<li>Download voice messages</li>
+<li>Emoji style</li>
+<li>Expand captions</li>
+<li>Explore without personalization</li>
+<li>Find the reel you came from</li>
+<li>Font</li>
+<li>Full resolution photos</li>
+<li>Full screen Reels and Home</li>
+<li>Glass in chats</li>
+<li>Glass tab bar</li>
+<li>GmsCore support</li>
+<li>Group Instagram's notifications</li>
+<li>Hide activity bubbles</li>
+<li>Hide ads</li>
+<li>Hide AI-labeled reels</li>
+<li>Hide captions</li>
+<li>Hide comments</li>
+<li>Hide Follow on feed posts</li>
+<li>Hide Follow on stories</li>
+<li>Hide Followers and Following on profiles</li>
+<li>Hide GIFs in comments</li>
+<li>Hide group buttons on the share sheet</li>
+<li>Hide highlights</li>
+<li>Hide Instagram Plus prompts</li>
+<li>Hide Instants</li>
+<li>Hide lives in Reels</li>
+<li>Hide Made with Edits</li>
+<li>Hide Meta AI</li>
+<li>Hide New message button and suggestions</li>
+<li>Hide Notes on profile pictures</li>
+<li>Hide paid partnership Reels</li>
+<li>Hide posts when you block someone</li>
+<li>Hide profile banners</li>
+<li>Hide profile tabs</li>
+<li>Hide reels by caption words</li>
+<li>Hide Reels in the feed</li>
+<li>Hide reels with few views</li>
+<li>Hide reels you've seen</li>
+<li>Hide rows in Instagram's settings</li>
+<li>Hide suggested accounts in DMs</li>
+<li>Hide suggested accounts in Reels</li>
+<li>Hide suggested people on profiles</li>
+<li>Hide suggested posts</li>
+<li>Hide suggested stories</li>
+<li>Hide that you're typing</li>
+<li>Hide the 2x popup on Reels</li>
+<li>Hide the audio icon on posts</li>
+<li>Hide the comment emoji row</li>
+<li>Hide the Community Standards reminder</li>
+<li>Hide the Explore grid</li>
+<li>Hide the home feed</li>
+<li>Hide the line under names</li>
+<li>Hide the notes row</li>
+<li>Hide the Reels tab</li>
+<li>Hide the reply box on stories</li>
+<li>Hide the Repost button</li>
+<li>Hide the search bar in Messages</li>
+<li>Hide the Share button</li>
+<li>Hide the Threads button</li>
+<li>Hide your active status</li>
+<li>Hold for 2x on feed videos</li>
+<li>Home header text</li>
+<li>HushGram launch screen</li>
+<li>HushGram settings</li>
+<li>iOS look for shared posts</li>
+<li>Jump a profile's posts to a date</li>
+<li>Keep a seek bar on Reels</li>
+<li>Keep HDR on photo uploads</li>
+<li>Keep HDR on video uploads</li>
+<li>Keep Home's top bar</li>
+<li>Keep in chat</li>
+<li>Keep online history</li>
+<li>Keep photo locations from Instagram</li>
+<li>Keep playing in the background</li>
+<li>Keep Reels auto scroll on</li>
+<li>Keep stories playing while zooming</li>
+<li>Keep story buttons below the story</li>
+<li>Keep story viewers</li>
+<li>Keep the reel speed</li>
+<li>Keep the Reels top bar</li>
+<li>Keep the tab bar on a reel's profile</li>
+<li>Keep the tab bar on reel links</li>
+<li>Keep your place in Home</li>
+<li>Let the screen sleep when a reel stops</li>
+<li>Lock your messages</li>
+<li>Long press to zoom</li>
+<li>Loop a story</li>
+<li>Map button on Search</li>
+<li>Mark one-time photos and videos</li>
+<li>Message box buttons</li>
+<li>Open comment GIFs full screen</li>
+<li>Open comments without the keyboard</li>
+<li>Open links in external browser</li>
+<li>Open reel links on that reel</li>
+<li>Phone layout on big screens</li>
+<li>Pick the app icon</li>
+<li>Pinch to zoom on Reels</li>
+<li>Preview chats</li>
+<li>Primary and General tabs</li>
+<li>Profile posts as a list</li>
+<li>Pure black dark mode</li>
+<li>Read messages without the seen receipt</li>
+<li>Record calls</li>
+<li>Reels on Home below the name</li>
+<li>Remove build expired popup</li>
+<li>Remove the advertising ID</li>
+<li>Remove the empty space at the bottom</li>
+<li>Restore trust on re-signed builds</li>
+<li>Resume long videos</li>
+<li>Rounded post corners</li>
+<li>Run without Play services</li>
+<li>Sanitize sharing links</li>
+<li>Save chat photos and videos</li>
+<li>Save comment photo</li>
+<li>Save in the post menu</li>
+<li>Save profile picture</li>
+<li>Saved on your profile</li>
+<li>Search blocked accounts</li>
+<li>Search comments</li>
+<li>See who a story mentions</li>
+<li>Seek bar on feed videos</li>
+<li>Seek bar on stories</li>
+<li>Select all in Your activity</li>
+<li>Sent follow requests</li>
+<li>Shorter Active now</li>
+<li>Show a post's exact time</li>
+<li>Show a reel's exact time</li>
+<li>Show a story's exact time</li>
+<li>Show all recent searches</li>
+<li>Show hidden like counts</li>
+<li>Show if a profile follows you</li>
+<li>Show when someone was last active</li>
+<li>Skip the ad data reminder</li>
+<li>Skip the collections tray</li>
+<li>Skip the contacts and location popups</li>
+<li>Smooth story opening</li>
+<li>Sort reels on profiles</li>
+<li>Speed button on stories</li>
+<li>Split the notes row</li>
+<li>Spoof location</li>
+<li>Start feed videos with sound</li>
+<li>Start Home on Following</li>
+<li>Start on x86 devices</li>
+<li>Start reels with sound</li>
+<li>Start stories with sound</li>
+<li>Stop background wake-ups</li>
+<li>Stop Reels scrolling</li>
+<li>Stop Story auto-advance</li>
+<li>Stop swipe to create</li>
+<li>Stop swipe up to reply</li>
+<li>Stop swiping between tabs</li>
+<li>Stop videos looping</li>
+<li>Stories priority</li>
+<li>Story ring size</li>
+<li>Story rings on saved posts</li>
+<li>Story text fonts</li>
+<li>Swipe left to open the profile</li>
+<li>Swipe through a chat's photos and posts</li>
+<li>Swipe through a chat's reels</li>
+<li>Swipe through saved reels</li>
+<li>Tab bar layout</li>
+<li>Tap a feed video to pause it</li>
+<li>Tap to play</li>
+<li>Thicker story progress bar</li>
+<li>Three-dot menu items</li>
+<li>Translate comments automatically</li>
+<li>Turn off double tap to like</li>
+<li>Turn off HDR brightness boosts</li>
+<li>Upload stories at full quality</li>
+<li>Use the highest refresh rate</li>
+<li>View DM photos and videos anonymously</li>
+<li>View live anonymously</li>
+<li>View stories anonymously</li>
+<li>Watch again in the feed</li>
+<li>Zoom comment photos</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260689](https://github.com/nullcpy/archive/releases/tag/260689) | 2026-12-06 | `457.0.0.55.73` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260689/instagram-hushgram-v457.0.0.55.73-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260689/instagram-hushgram-v457.0.0.55.73-arm-v7a.apk) |
 
 <details><summary><b>Applied patches: 211</b> . 1 build(s)</summary>
 <ul>
@@ -1560,6 +1785,231 @@ title: "Instagram"
 | [260365](https://github.com/nullcpy/archive/releases/tag/260365) | 2026-10-24 | `452.1.0.53.64` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260365/instagram-hushgram-v452.1.0.53.64-arm64-v8a.apk) |
 
 ### Clone
+
+<details><summary><b>Applied patches: 216</b> . 1 build(s)</summary>
+<ul>
+<li>Accent color</li>
+<li>Allow screenshots</li>
+<li>Ambient light</li>
+<li>App-only proxy</li>
+<li>Ask before a call</li>
+<li>Ask before a follow</li>
+<li>Ask before a like</li>
+<li>Ask before a refresh</li>
+<li>Ask for VP9 instead of AV1</li>
+<li>Auto scroll in Home</li>
+<li>Back closes the comment photo</li>
+<li>Back leaves Home</li>
+<li>Block likes, replies and posts in Ghost mode</li>
+<li>Blur the bars around Reels</li>
+<li>Call blocker</li>
+<li>Carousel arrows</li>
+<li>Center names in chats</li>
+<li>Change the like animation</li>
+<li>Change version code</li>
+<li>Chat bubbles</li>
+<li>Chat history tools</li>
+<li>Chat plus menu</li>
+<li>Clean up Reels</li>
+<li>Clear the media cache</li>
+<li>Control taps and volume on Reels</li>
+<li>Control the reel above comments</li>
+<li>Copy comment</li>
+<li>Copy links from chat buttons</li>
+<li>Data saver</li>
+<li>Default playback quality</li>
+<li>Don't reply on comment tap</li>
+<li>Don't report Blend visits</li>
+<li>Don't report screenshots</li>
+<li>Don't save recent searches</li>
+<li>Don't send feed view history</li>
+<li>Don't send reel watch history</li>
+<li>Double tap to skip on Reels</li>
+<li>Download any reel</li>
+<li>Download any story</li>
+<li>Download any video</li>
+<li>Download voice messages</li>
+<li>Emoji style</li>
+<li>Expand captions</li>
+<li>Explore without personalization</li>
+<li>Find the reel you came from</li>
+<li>Font</li>
+<li>Full resolution photos</li>
+<li>Full screen Reels and Home</li>
+<li>Glass in chats</li>
+<li>Glass tab bar</li>
+<li>GmsCore support</li>
+<li>Group Instagram's notifications</li>
+<li>Hide activity bubbles</li>
+<li>Hide ads</li>
+<li>Hide AI-labeled reels</li>
+<li>Hide captions</li>
+<li>Hide comments</li>
+<li>Hide Follow on feed posts</li>
+<li>Hide Follow on stories</li>
+<li>Hide Followers and Following on profiles</li>
+<li>Hide GIFs in comments</li>
+<li>Hide group buttons on the share sheet</li>
+<li>Hide highlights</li>
+<li>Hide Instagram Plus prompts</li>
+<li>Hide Instants</li>
+<li>Hide lives in Reels</li>
+<li>Hide Made with Edits</li>
+<li>Hide Meta AI</li>
+<li>Hide New message button and suggestions</li>
+<li>Hide Notes on profile pictures</li>
+<li>Hide paid partnership Reels</li>
+<li>Hide posts when you block someone</li>
+<li>Hide profile banners</li>
+<li>Hide profile tabs</li>
+<li>Hide reels by caption words</li>
+<li>Hide Reels in the feed</li>
+<li>Hide reels with few views</li>
+<li>Hide reels you've seen</li>
+<li>Hide rows in Instagram's settings</li>
+<li>Hide suggested accounts in DMs</li>
+<li>Hide suggested accounts in Reels</li>
+<li>Hide suggested people on profiles</li>
+<li>Hide suggested posts</li>
+<li>Hide suggested stories</li>
+<li>Hide that you're typing</li>
+<li>Hide the 2x popup on Reels</li>
+<li>Hide the audio icon on posts</li>
+<li>Hide the comment emoji row</li>
+<li>Hide the Community Standards reminder</li>
+<li>Hide the Explore grid</li>
+<li>Hide the home feed</li>
+<li>Hide the line under names</li>
+<li>Hide the notes row</li>
+<li>Hide the Reels tab</li>
+<li>Hide the reply box on stories</li>
+<li>Hide the Repost button</li>
+<li>Hide the search bar in Messages</li>
+<li>Hide the Share button</li>
+<li>Hide the Threads button</li>
+<li>Hide your active status</li>
+<li>Hold for 2x on feed videos</li>
+<li>Home header text</li>
+<li>HushGram launch screen</li>
+<li>HushGram settings</li>
+<li>Install next to Instagram</li>
+<li>iOS look for shared posts</li>
+<li>Jump a profile's posts to a date</li>
+<li>Keep a seek bar on Reels</li>
+<li>Keep HDR on photo uploads</li>
+<li>Keep HDR on video uploads</li>
+<li>Keep Home's top bar</li>
+<li>Keep in chat</li>
+<li>Keep online history</li>
+<li>Keep photo locations from Instagram</li>
+<li>Keep playing in the background</li>
+<li>Keep Reels auto scroll on</li>
+<li>Keep stories playing while zooming</li>
+<li>Keep story buttons below the story</li>
+<li>Keep story viewers</li>
+<li>Keep the reel speed</li>
+<li>Keep the Reels top bar</li>
+<li>Keep the tab bar on a reel's profile</li>
+<li>Keep the tab bar on reel links</li>
+<li>Keep your place in Home</li>
+<li>Let the screen sleep when a reel stops</li>
+<li>Lock your messages</li>
+<li>Long press to zoom</li>
+<li>Loop a story</li>
+<li>Map button on Search</li>
+<li>Mark one-time photos and videos</li>
+<li>Message box buttons</li>
+<li>Open comment GIFs full screen</li>
+<li>Open comments without the keyboard</li>
+<li>Open links in external browser</li>
+<li>Open reel links on that reel</li>
+<li>Phone layout on big screens</li>
+<li>Pick the app icon</li>
+<li>Pinch to zoom on Reels</li>
+<li>Preview chats</li>
+<li>Primary and General tabs</li>
+<li>Profile posts as a list</li>
+<li>Pure black dark mode</li>
+<li>Read messages without the seen receipt</li>
+<li>Record calls</li>
+<li>Reels on Home below the name</li>
+<li>Remove build expired popup</li>
+<li>Remove the advertising ID</li>
+<li>Remove the empty space at the bottom</li>
+<li>Restore trust on re-signed builds</li>
+<li>Resume long videos</li>
+<li>Rounded post corners</li>
+<li>Run without Play services</li>
+<li>Sanitize sharing links</li>
+<li>Save chat photos and videos</li>
+<li>Save comment photo</li>
+<li>Save in the post menu</li>
+<li>Save profile picture</li>
+<li>Saved on your profile</li>
+<li>Search blocked accounts</li>
+<li>Search comments</li>
+<li>See who a story mentions</li>
+<li>Seek bar on feed videos</li>
+<li>Seek bar on stories</li>
+<li>Select all in Your activity</li>
+<li>Sent follow requests</li>
+<li>Shorter Active now</li>
+<li>Show a post's exact time</li>
+<li>Show a reel's exact time</li>
+<li>Show a story's exact time</li>
+<li>Show all recent searches</li>
+<li>Show hidden like counts</li>
+<li>Show if a profile follows you</li>
+<li>Show when someone was last active</li>
+<li>Skip the ad data reminder</li>
+<li>Skip the collections tray</li>
+<li>Skip the contacts and location popups</li>
+<li>Smooth story opening</li>
+<li>Sort reels on profiles</li>
+<li>Speed button on stories</li>
+<li>Split the notes row</li>
+<li>Spoof location</li>
+<li>Start feed videos with sound</li>
+<li>Start Home on Following</li>
+<li>Start on x86 devices</li>
+<li>Start reels with sound</li>
+<li>Start stories with sound</li>
+<li>Stop background wake-ups</li>
+<li>Stop Reels scrolling</li>
+<li>Stop Story auto-advance</li>
+<li>Stop swipe to create</li>
+<li>Stop swipe up to reply</li>
+<li>Stop swiping between tabs</li>
+<li>Stop videos looping</li>
+<li>Stories priority</li>
+<li>Story ring size</li>
+<li>Story rings on saved posts</li>
+<li>Story text fonts</li>
+<li>Swipe left to open the profile</li>
+<li>Swipe through a chat's photos and posts</li>
+<li>Swipe through a chat's reels</li>
+<li>Swipe through saved reels</li>
+<li>Tab bar layout</li>
+<li>Tap a feed video to pause it</li>
+<li>Tap to play</li>
+<li>Thicker story progress bar</li>
+<li>Three-dot menu items</li>
+<li>Translate comments automatically</li>
+<li>Turn off double tap to like</li>
+<li>Turn off HDR brightness boosts</li>
+<li>Upload stories at full quality</li>
+<li>Use the highest refresh rate</li>
+<li>View DM photos and videos anonymously</li>
+<li>View live anonymously</li>
+<li>View stories anonymously</li>
+<li>Watch again in the feed</li>
+<li>Zoom comment photos</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260689](https://github.com/nullcpy/archive/releases/tag/260689) | 2026-12-06 | `457.0.0.55.73` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260689/instagram-hushgram-clone-v457.0.0.55.73-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260689/instagram-hushgram-clone-v457.0.0.55.73-arm-v7a.apk) |
 
 <details><summary><b>Applied patches: 212</b> . 1 build(s)</summary>
 <ul>
