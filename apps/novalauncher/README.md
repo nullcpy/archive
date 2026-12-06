@@ -4,7 +4,7 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 2</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 2</b> . 2 build(s)</summary>
 <ul>
 <li>Disable telemetry</li>
 <li>Enable Prime</li>
@@ -13,6 +13,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260690](https://github.com/nullcpy/archive/releases/tag/260690) | 2026-12-06 | `90500` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260690/nova-launcher-hyzor-v90500-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260690/nova-launcher-hyzor-v90500-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260690/nova-launcher-hyzor-module-v90500-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260690/nova-launcher-hyzor-module-v90500-arm-v7a.zip) |
 | [260643](https://github.com/nullcpy/archive/releases/tag/260643) | 2026-11-29 | `90200` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260643/nova-launcher-hyzor-v90200-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260643/nova-launcher-hyzor-v90200-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260643/nova-launcher-hyzor-module-v90200-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260643/nova-launcher-hyzor-module-v90200-arm-v7a.zip) |
 
 <details><summary><b>Applied patches: 1</b> . 2 build(s)</summary>

@@ -1,5 +1,67 @@
 # Chess.com
 
+## hyzor
+
+### Standard
+
+<details><summary><b>Applied patches: 19</b> . 1 build(s)</summary>
+<ul>
+<li>Accent color</li>
+<li>AMOLED black</li>
+<li>Arcade animations</li>
+<li>Arrows in games</li>
+<li>Board colors</li>
+<li>Customize bottom bar</li>
+<li>Customize Home screen</li>
+<li>Hide Premium-only content</li>
+<li>hyzor's Patches settings</li>
+<li>Lichess Puzzles</li>
+<li>Limits as toasts</li>
+<li>No ads</li>
+<li>No rating prompts</li>
+<li>Stockfish analysis</li>
+<li>Time controls under a minute</li>
+<li>Unlimited Game Review</li>
+<li>Unlimited Play Coach</li>
+<li>Unlock all bots</li>
+<li>Unlock Premium content</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260690](https://github.com/nullcpy/archive/releases/tag/260690) | 2026-12-06 | `4.10.33-googleplay` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260690/chess-com-hyzor-v4.10.33-googleplay-arm64-v8a.apk) |
+
+<details><summary><b>Applied patches: 19</b> . 3 build(s)</summary>
+<ul>
+<li>Accent color</li>
+<li>AMOLED black</li>
+<li>Arcade animations</li>
+<li>Arrows in games</li>
+<li>Board colors</li>
+<li>Customize bottom bar</li>
+<li>Customize Home screen</li>
+<li>Hide Premium-only content</li>
+<li>Lichess Puzzles</li>
+<li>Limits as toasts</li>
+<li>No ads</li>
+<li>No rating prompts</li>
+<li>Noam's Patches settings</li>
+<li>Stockfish analysis</li>
+<li>Time controls under a minute</li>
+<li>Unlimited Game Review</li>
+<li>Unlimited Play Coach</li>
+<li>Unlock all bots</li>
+<li>Unlock Premium content</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260646](https://github.com/nullcpy/archive/releases/tag/260646) | 2026-11-30 | `4.10.27-googleplay` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260646/chess-com-hyzor-v4.10.27-googleplay-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260646/chess-com-hyzor-v4.10.27-googleplay-arm-v7a.apk) |
+| [260643](https://github.com/nullcpy/archive/releases/tag/260643) | 2026-11-29 | `4.10.27-googleplay` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260643/chess-com-hyzor-v4.10.27-googleplay-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260643/chess-com-hyzor-v4.10.27-googleplay-arm-v7a.apk) |
+| [260559](https://github.com/nullcpy/archive/releases/tag/260559) | 2026-11-17 | `4.10.27-googleplay` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260559/chess-com-hyzor-v4.10.27-googleplay-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260559/chess-com-hyzor-v4.10.27-googleplay-arm-v7a.apk) |
+
 ## Prathxm
 
 ### Standard
@@ -136,38 +198,4 @@
 | Build | Date | Version | Download |
 |---|---|---|---|
 | [260652](https://github.com/nullcpy/archive/releases/tag/260652) | 2026-11-30 | `4.10.27-googleplay` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260652/chess-com-quwis-v4.10.27-googleplay-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260652/chess-com-quwis-v4.10.27-googleplay-arm-v7a.apk) |
-
-## hyzor
-
-### Standard
-
-<details><summary><b>Applied patches: 19</b> . 3 build(s)</summary>
-<ul>
-<li>Accent color</li>
-<li>AMOLED black</li>
-<li>Arcade animations</li>
-<li>Arrows in games</li>
-<li>Board colors</li>
-<li>Customize bottom bar</li>
-<li>Customize Home screen</li>
-<li>Hide Premium-only content</li>
-<li>Lichess Puzzles</li>
-<li>Limits as toasts</li>
-<li>No ads</li>
-<li>No rating prompts</li>
-<li>Noam's Patches settings</li>
-<li>Stockfish analysis</li>
-<li>Time controls under a minute</li>
-<li>Unlimited Game Review</li>
-<li>Unlimited Play Coach</li>
-<li>Unlock all bots</li>
-<li>Unlock Premium content</li>
-</ul>
-</details>
-
-| Build | Date | Version | Download |
-|---|---|---|---|
-| [260646](https://github.com/nullcpy/archive/releases/tag/260646) | 2026-11-30 | `4.10.27-googleplay` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260646/chess-com-hyzor-v4.10.27-googleplay-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260646/chess-com-hyzor-v4.10.27-googleplay-arm-v7a.apk) |
-| [260643](https://github.com/nullcpy/archive/releases/tag/260643) | 2026-11-29 | `4.10.27-googleplay` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260643/chess-com-hyzor-v4.10.27-googleplay-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260643/chess-com-hyzor-v4.10.27-googleplay-arm-v7a.apk) |
-| [260559](https://github.com/nullcpy/archive/releases/tag/260559) | 2026-11-17 | `4.10.27-googleplay` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260559/chess-com-hyzor-v4.10.27-googleplay-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260559/chess-com-hyzor-v4.10.27-googleplay-arm-v7a.apk) |
 
