@@ -4,6 +4,49 @@
 
 ### Standard
 
+<details><summary><b>Applied patches: 34</b> . 1 build(s)</summary>
+<ul>
+<li>Block background-return feed refresh</li>
+<li>Change app name</li>
+<li>Change package name</li>
+<li>Change version code</li>
+<li>Custom font</li>
+<li>Custom launcher icon</li>
+<li>Disable analytics</li>
+<li>Disable screenshot detection</li>
+<li>Disable swipe to Search</li>
+<li>Disable video autoplay</li>
+<li>Filter comments</li>
+<li>Floating tab bar</li>
+<li>Full size profile pictures</li>
+<li>Hide ads</li>
+<li>Hide ghost post bubbles</li>
+<li>Hide interest prompts</li>
+<li>Hide post buttons</li>
+<li>Hide suggested users</li>
+<li>Hide the Activity badge</li>
+<li>Hide the Create group button</li>
+<li>Hide the Instagram button</li>
+<li>HushThreads header logo</li>
+<li>HushThreads settings</li>
+<li>Max image quality</li>
+<li>Open links in browser</li>
+<li>Pure black dark mode</li>
+<li>Remove share targets</li>
+<li>Remove the advertising ID</li>
+<li>Restore screens on re-signed builds</li>
+<li>Sanitize sharing links</li>
+<li>Save photos and videos</li>
+<li>Show exact post times</li>
+<li>Spoof SIM region</li>
+<li>Trust user-added certificates</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260687](https://github.com/nullcpy/archive/releases/tag/260687) | 2026-12-06 | `457.0.0.57.74` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260687/threads-hushthreads-v457.0.0.57.74-arm64-v8a.apk) |
+
 <details><summary><b>Applied patches: 26</b> . 1 build(s)</summary>
 <ul>
 <li>Block background-return feed refresh</li>
