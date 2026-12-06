@@ -8,7 +8,7 @@ title: "Twitter"
 
 ### Standard
 
-<details><summary><b>Applied patches: 74</b> . 5 build(s)</summary>
+<details><summary><b>Applied patches: 74</b> . 6 build(s)</summary>
 <ul>
 <li>Add ability to copy media link</li>
 <li>Block redirecting to X Lite</li>
@@ -89,6 +89,7 @@ title: "Twitter"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260684](https://github.com/nullcpy/archive/releases/tag/260684) 🧪 | 2026-12-06 | `12.19.1-release.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260684/twitter-piko-v12.19.1-release.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260684/twitter-piko-v12.19.1-release.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260684/twitter-piko-module-v12.19.1-release.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260684/twitter-piko-module-v12.19.1-release.0-arm-v7a.zip) |
 | [260678](https://github.com/nullcpy/archive/releases/tag/260678) 🧪 | 2026-12-05 | `12.19.1-release.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260678/twitter-piko-v12.19.1-release.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260678/twitter-piko-v12.19.1-release.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260678/twitter-piko-module-v12.19.1-release.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260678/twitter-piko-module-v12.19.1-release.0-arm-v7a.zip) |
 | [260639](https://github.com/nullcpy/archive/releases/tag/260639) 🧪 | 2026-11-29 | `12.19.1-release.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260639/twitter-piko-v12.19.1-release.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260639/twitter-piko-v12.19.1-release.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260639/twitter-piko-module-v12.19.1-release.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260639/twitter-piko-module-v12.19.1-release.0-arm-v7a.zip) |
 | [260600](https://github.com/nullcpy/archive/releases/tag/260600) 🧪 | 2026-11-23 | `12.19.1-release.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260600/twitter-piko-v12.19.1-release.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260600/twitter-piko-v12.19.1-release.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260600/twitter-piko-module-v12.19.1-release.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260600/twitter-piko-module-v12.19.1-release.0-arm-v7a.zip) |
@@ -319,7 +320,7 @@ title: "Twitter"
 
 ### Material You
 
-<details><summary><b>Applied patches: 76</b> . 5 build(s)</summary>
+<details><summary><b>Applied patches: 76</b> . 6 build(s)</summary>
 <ul>
 <li>Add ability to copy media link</li>
 <li>Block redirecting to X Lite</li>
@@ -402,6 +403,7 @@ title: "Twitter"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260684](https://github.com/nullcpy/archive/releases/tag/260684) 🧪 | 2026-12-06 | `12.19.1-release.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260684/twitter-piko-material-you-v12.19.1-release.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260684/twitter-piko-material-you-v12.19.1-release.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260684/twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260684/twitter-piko-material-you-module-v12.19.1-release.0-arm-v7a.zip) |
 | [260678](https://github.com/nullcpy/archive/releases/tag/260678) 🧪 | 2026-12-05 | `12.19.1-release.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260678/twitter-piko-material-you-v12.19.1-release.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260678/twitter-piko-material-you-v12.19.1-release.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260678/twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260678/twitter-piko-material-you-module-v12.19.1-release.0-arm-v7a.zip) |
 | [260639](https://github.com/nullcpy/archive/releases/tag/260639) 🧪 | 2026-11-29 | `12.19.1-release.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260639/twitter-piko-material-you-v12.19.1-release.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260639/twitter-piko-material-you-v12.19.1-release.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260639/twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260639/twitter-piko-material-you-module-v12.19.1-release.0-arm-v7a.zip) |
 | [260600](https://github.com/nullcpy/archive/releases/tag/260600) 🧪 | 2026-11-23 | `12.19.1-release.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260600/twitter-piko-material-you-v12.19.1-release.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260600/twitter-piko-material-you-v12.19.1-release.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260600/twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260600/twitter-piko-material-you-module-v12.19.1-release.0-arm-v7a.zip) |
@@ -592,6 +594,64 @@ title: "Twitter"
 | [260368](https://github.com/nullcpy/archive/releases/tag/260368) 🧪 | 2026-10-25 | `12.19.1-release.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260368/twitter-piko-material-you-v12.19.1-release.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260368/twitter-piko-material-you-v12.19.1-release.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260368/twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260368/twitter-piko-material-you-module-v12.19.1-release.0-arm-v7a.zip) |
 
 ### NewX
+
+<details><summary><b>Applied patches: 49</b> . 1 build(s)</summary>
+<ul>
+<li>Disable Play Store updates</li>
+<li>NewX: Client-side bookmark folders</li>
+<li>NewX: Crash logs</li>
+<li>NewX: Custom font</li>
+<li>NewX: Custom sharing domain</li>
+<li>NewX: Customize drawer items</li>
+<li>NewX: Customize inline actions</li>
+<li>NewX: Customize media menu items</li>
+<li>NewX: Customize navigation bar</li>
+<li>NewX: Customize post menu items</li>
+<li>NewX: Customize profile tabs</li>
+<li>NewX: Customize timeline tabs</li>
+<li>NewX: Disable automatic timeline refresh</li>
+<li>NewX: Disable blur effects</li>
+<li>NewX: Disable video player scrolling</li>
+<li>NewX: Enable quality-of-life feature flags</li>
+<li>NewX: Feature switch overrides</li>
+<li>NewX: Filter For You by topic</li>
+<li>NewX: Filter posts by keyword</li>
+<li>NewX: Gallery profile Photos tab</li>
+<li>NewX: Hide AI-generated posts</li>
+<li>NewX: Hide compose button</li>
+<li>NewX: Hide Discover more</li>
+<li>NewX: Hide new posts pill</li>
+<li>NewX: Hide post author actions</li>
+<li>NewX: Hide post reply bar</li>
+<li>NewX: Hide posts by verified account type</li>
+<li>NewX: Hide premium upsell</li>
+<li>NewX: Hide Spaces bar</li>
+<li>NewX: Hide timeline tabs bar</li>
+<li>NewX: Hide Videos for you</li>
+<li>NewX: Hide who to follow</li>
+<li>NewX: Inline download button</li>
+<li>NewX: Open canonical URLs</li>
+<li>NewX: Permanent share links</li>
+<li>NewX: Redirect downloads to chosen folder</li>
+<li>NewX: Remove ads</li>
+<li>NewX: Remove share tracking parameters</li>
+<li>NewX: Restore pinned home tab</li>
+<li>NewX: Restore timeline position</li>
+<li>NewX: Set default media tab</li>
+<li>NewX: Set default profile post sorting</li>
+<li>NewX: Set default reply sorting</li>
+<li>NewX: Show poll results</li>
+<li>NewX: Show sensitive media</li>
+<li>NewX: Theme</li>
+<li>NewX: Translator</li>
+<li>NewX: Unlock color customization</li>
+<li>NewX: Unlock downloads</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260684](https://github.com/nullcpy/archive/releases/tag/260684) 🧪 | 2026-12-06 | `12.48.1-prod.01` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260684/twitter-piko-newx-v12.48.1-prod.01-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260684/twitter-piko-newx-v12.48.1-prod.01-arm-v7a.apk) |
 
 <details><summary><b>Applied patches: 47</b> . 2 build(s)</summary>
 <ul>

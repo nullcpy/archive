@@ -8,6 +8,26 @@ title: "Google Photos"
 
 ### Standard
 
+<details><summary><b>Applied patches: 11</b> . 1 build(s)</summary>
+<ul>
+<li>AMOLED dark theme</li>
+<li>DCIM &amp; backup folder control</li>
+<li>Floating tab bar</li>
+<li>GmsCore support <code>module omit</code></li>
+<li>Google Photos toolkit</li>
+<li>Morphe settings</li>
+<li>Phenotype flag manager</li>
+<li>Restore Made for You &amp; creation downloads</li>
+<li>Spoof features</li>
+<li>Story fonts &amp; Memory carousel</li>
+<li>Timeline folder filter</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260684](https://github.com/nullcpy/archive/releases/tag/260684) 🧪 | 2026-12-06 | `8.3.0.1035852144` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260684/google-photos-akashsriram-v8.3.0.1035852144-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260684/google-photos-akashsriram-v8.3.0.1035852144-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260684/google-photos-akashsriram-module-v8.3.0.1035852144-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260684/google-photos-akashsriram-module-v8.3.0.1035852144-arm-v7a.zip) |
+
 <details><summary><b>Applied patches: 3</b> . 9 build(s)</summary>
 <ul>
 <li>AMOLED dark theme</li>
@@ -80,6 +100,26 @@ title: "Google Photos"
 | [260542](https://github.com/nullcpy/archive/releases/tag/260542) 🧪 | 2026-11-15 | `7.99.0.1007655401` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260542/google-photos-akashsriram-v7.99.0.1007655401-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260542/google-photos-akashsriram-v7.99.0.1007655401-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260542/google-photos-akashsriram-module-v7.99.0.1007655401-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260542/google-photos-akashsriram-module-v7.99.0.1007655401-arm-v7a.zip) |
 
 ### Unclone
+
+<details><summary><b>Applied patches: 11</b> . 1 build(s)</summary>
+<ul>
+<li>AMOLED dark theme</li>
+<li>DCIM &amp; backup folder control</li>
+<li>Floating tab bar</li>
+<li>GmsCore support</li>
+<li>Google Photos toolkit</li>
+<li>Morphe settings</li>
+<li>Phenotype flag manager</li>
+<li>Restore Made for You &amp; creation downloads</li>
+<li>Spoof features</li>
+<li>Story fonts &amp; Memory carousel</li>
+<li>Timeline folder filter</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260684](https://github.com/nullcpy/archive/releases/tag/260684) 🧪 | 2026-12-06 | `8.3.0.1032258758` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260684/google-photos-akashsriram-unclone-v8.3.0.1032258758-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260684/google-photos-akashsriram-unclone-v8.3.0.1032258758-arm-v7a.apk) |
 
 <details><summary><b>Applied patches: 3</b> . 9 build(s)</summary>
 <ul>
