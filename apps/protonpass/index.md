@@ -8,6 +8,26 @@ title: "Proton Pass"
 
 ### Standard
 
+<details><summary><b>Applied patches: 11</b> . 1 build(s)</summary>
+<ul>
+<li>AMOLED dark theme</li>
+<li>Custom accent color</li>
+<li>Floating navigation bar</li>
+<li>Hide layout components</li>
+<li>Hide navigation bar on scroll</li>
+<li>Hide promotional messages</li>
+<li>Hide upgrade promotions</li>
+<li>M3E loading indicator</li>
+<li>Material 3 switches</li>
+<li>Remove free accounts limit</li>
+<li>Skip autofill confirmation</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260687](https://github.com/nullcpy/archive/releases/tag/260687) | 2026-12-06 | `1.43.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260687/proton-pass-hxreborn-v1.43.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260687/proton-pass-hxreborn-v1.43.0-arm-v7a.apk) |
+
 <details><summary><b>Applied patches: 10</b> . 10 build(s)</summary>
 <ul>
 <li>AMOLED dark theme</li>

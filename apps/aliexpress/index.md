@@ -8,7 +8,7 @@ title: "AliExpress"
 
 ### Standard
 
-<details><summary><b>Applied patches: 9</b> . 26 build(s)</summary>
+<details><summary><b>Applied patches: 9</b> . 27 build(s)</summary>
 <ul>
 <li>Disable analytics</li>
 <li>Disable update prompts</li>
@@ -24,6 +24,7 @@ title: "AliExpress"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260687](https://github.com/nullcpy/archive/releases/tag/260687) | 2026-12-06 | `8.180.1` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260687/aliexpress-hxreborn-v8.180.1-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260687/aliexpress-hxreborn-v8.180.1-arm-v7a.apk) |
 | [260672](https://github.com/nullcpy/archive/releases/tag/260672) | 2026-12-04 | `8.180.1` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260672/aliexpress-hxreborn-v8.180.1-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260672/aliexpress-hxreborn-v8.180.1-arm-v7a.apk) |
 | [260666](https://github.com/nullcpy/archive/releases/tag/260666) | 2026-12-03 | `8.180.1` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260666/aliexpress-hxreborn-v8.180.1-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260666/aliexpress-hxreborn-v8.180.1-arm-v7a.apk) |
 | [260662](https://github.com/nullcpy/archive/releases/tag/260662) | 2026-12-02 | `8.180.1` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260662/aliexpress-hxreborn-v8.180.1-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260662/aliexpress-hxreborn-v8.180.1-arm-v7a.apk) |
