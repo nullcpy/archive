@@ -8,7 +8,7 @@ title: "Pinterest"
 
 ### Standard
 
-<details><summary><b>Applied patches: 38</b> . 2 build(s)</summary>
+<details><summary><b>Applied patches: 38</b> . 3 build(s)</summary>
 <ul>
 <li>Choose startup tab</li>
 <li>Copy direct link</li>
@@ -53,6 +53,7 @@ title: "Pinterest"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260683](https://github.com/nullcpy/archive/releases/tag/260683) | 2026-12-06 | `14.46.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260683/pinterest-browzomje-v14.46.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260683/pinterest-browzomje-v14.46.0-arm-v7a.apk) |
 | [260668](https://github.com/nullcpy/archive/releases/tag/260668) | 2026-12-03 | `14.46.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260668/pinterest-browzomje-v14.46.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260668/pinterest-browzomje-v14.46.0-arm-v7a.apk) |
 | [260660](https://github.com/nullcpy/archive/releases/tag/260660) | 2026-12-02 | `14.45.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260660/pinterest-browzomje-v14.45.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260660/pinterest-browzomje-v14.45.0-arm-v7a.apk) |
 
