@@ -4,7 +4,7 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 4</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 4</b> . 2 build(s)</summary>
 <ul>
 <li>Bypass signature check</li>
 <li>Hide Try PRO button</li>
@@ -15,6 +15,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260694](https://github.com/nullcpy/archive/releases/tag/260694) | 2026-12-07 | `30.9.5` | APK: [all](https://github.com/nullcpy/archive/releases/download/260694/picsart-waggbr-v30.9.5-all.apk) |
 | [260566](https://github.com/nullcpy/archive/releases/tag/260566) | 2026-11-18 | `30.9.5` | APK: [all](https://github.com/nullcpy/archive/releases/download/260566/picsart-waggbr-v30.9.5-all.apk) |
 
 ## rushiranpise
