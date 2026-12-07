@@ -8,7 +8,7 @@ title: "Google Keyboard"
 
 ### Standard
 
-<details><summary><b>Applied patches: 45</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 45</b> . 2 build(s)</summary>
 <ul>
 <li>Add Gboard Signature Bypass</li>
 <li>Advanced Voice Typing</li>
@@ -60,6 +60,7 @@ title: "Google Keyboard"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260693](https://github.com/nullcpy/archive/releases/tag/260693) 🧪 | 2026-12-07 | `18.8.3.1022711984-release-arm64-v8a` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260693/google-keyboard-jasonwu1994-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260693/google-keyboard-jasonwu1994-module-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a.zip) |
 | [260686](https://github.com/nullcpy/archive/releases/tag/260686) 🧪 | 2026-12-06 | `18.8.3.1022711984-release-arm64-v8a` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260686/google-keyboard-jasonwu1994-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260686/google-keyboard-jasonwu1994-module-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a.zip) |
 
 <details><summary><b>Applied patches: 47</b> . 3 build(s)</summary>
@@ -464,7 +465,7 @@ title: "Google Keyboard"
 
 ### Clone
 
-<details><summary><b>Applied patches: 46</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 46</b> . 2 build(s)</summary>
 <ul>
 <li>Add Gboard Signature Bypass</li>
 <li>Advanced Voice Typing</li>
@@ -517,6 +518,7 @@ title: "Google Keyboard"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260693](https://github.com/nullcpy/archive/releases/tag/260693) 🧪 | 2026-12-07 | `18.8.3.1022711984-release-arm64-v8a` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260693/google-keyboard-jasonwu1994-clone-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a.apk) |
 | [260686](https://github.com/nullcpy/archive/releases/tag/260686) 🧪 | 2026-12-06 | `18.8.3.1022711984-release-arm64-v8a` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260686/google-keyboard-jasonwu1994-clone-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a.apk) |
 
 <details><summary><b>Applied patches: 48</b> . 3 build(s)</summary>
