@@ -8,6 +8,26 @@ title: "AliExpress"
 
 ### Standard
 
+<details><summary><b>Applied patches: 11</b> . 1 build(s)</summary>
+<ul>
+<li>Collect daily coins</li>
+<li>Disable analytics</li>
+<li>Disable update prompts</li>
+<li>Enable image saving</li>
+<li>Fix dark mode</li>
+<li>GmsCore support</li>
+<li>Remove promotional popups</li>
+<li>Remove sponsored items</li>
+<li>Skip splash promotions</li>
+<li>Spoof signature</li>
+<li>Use daily spin</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260696](https://github.com/nullcpy/archive/releases/tag/260696) | 2026-12-07 | `8.180.1` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260696/aliexpress-hxreborn-v8.180.1-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260696/aliexpress-hxreborn-v8.180.1-arm-v7a.apk) |
+
 <details><summary><b>Applied patches: 9</b> . 27 build(s)</summary>
 <ul>
 <li>Disable analytics</li>

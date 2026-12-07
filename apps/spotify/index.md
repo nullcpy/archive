@@ -8,7 +8,7 @@ title: "Spotify"
 
 ### Standard
 
-<details><summary><b>Applied patches: 7</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 7</b> . 2 build(s)</summary>
 <ul>
 <li>Clean sharing links</li>
 <li>Hide Home and Browse ads</li>
@@ -22,6 +22,7 @@ title: "Spotify"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260696](https://github.com/nullcpy/archive/releases/tag/260696) | 2026-12-07 | `9.2.4.2644` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260696/spotify-spicetify-v9.2.4.2644-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260696/spotify-spicetify-v9.2.4.2644-arm-v7a.apk) |
 | [260624](https://github.com/nullcpy/archive/releases/tag/260624) | 2026-11-26 | `9.2.4.2644` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260624/spotify-spicetify-v9.2.4.2644-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260624/spotify-spicetify-v9.2.4.2644-arm-v7a.apk) |
 
 ## pablobaro
