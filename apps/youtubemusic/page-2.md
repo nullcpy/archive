@@ -92,7 +92,7 @@ title: "YouTube Music"
 
 ### Experimental
 
-<details><summary><b>Applied patches: 67</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 67</b> . 2 build(s)</summary>
 <ul>
 <li>A-B loop</li>
 <li>Android Auto</li>
@@ -166,6 +166,7 @@ title: "YouTube Music"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260714](https://github.com/nullcpy/archive/releases/tag/260714) 🧪 | 2026-12-09 | `9.49.51` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260714/youtube-music-morphe-experimental-v9.49.51-arm64-v8a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260714/youtube-music-morphe-experimental-module-v9.49.51-arm64-v8a.zip) |
 | [260713](https://github.com/nullcpy/archive/releases/tag/260713) 🧪 | 2026-12-09 | `9.49.51` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260713/youtube-music-morphe-experimental-v9.49.51-arm64-v8a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260713/youtube-music-morphe-experimental-module-v9.49.51-arm64-v8a.zip) |
 
 <details><summary><b>Applied patches: 66</b> . 3 build(s)</summary>
