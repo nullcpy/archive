@@ -68,6 +68,102 @@ title: "Reddit"
 
 ### Experimental
 
+<details><summary><b>Applied patches: 87</b> . 1 build(s)</summary>
+<ul>
+<li>Always show Hide</li>
+<li>App icon</li>
+<li>AutoModerator comments</li>
+<li>Collapse all comments</li>
+<li>Collapsed page headers</li>
+<li>Colorize comment indent lines</li>
+<li>Comment emoji reply</li>
+<li>Content-type filter</li>
+<li>Copy text</li>
+<li>Custom Feeds sidebar row</li>
+<li>Custom font</li>
+<li>Customize navigation bar</li>
+<li>Customize post layout</li>
+<li>Default video quality</li>
+<li>Disable bottom bar auto-hide</li>
+<li>Disable home feed auto-refresh</li>
+<li>Disable modern home</li>
+<li>Disable post detail swipe</li>
+<li>Disable refresh on back to exit</li>
+<li>Disable screenshot popup</li>
+<li>Disable trackers</li>
+<li>Double-tap to upvote</li>
+<li>Downloads</li>
+<li>Enable debugging</li>
+<li>Feed auto-scroll</li>
+<li>Feed media max height</li>
+<li>Finer text size</li>
+<li>Fix NSFW warnings and unintended reveals</li>
+<li>Flair filters</li>
+<li>Force system font</li>
+<li>Full width feed media</li>
+<li>Full-screen reply</li>
+<li>Hide ads</li>
+<li>Hide Answers preview</li>
+<li>Hide Ask button</li>
+<li>Hide comment flairs and badges</li>
+<li>Hide communities shelf</li>
+<li>Hide community highlights</li>
+<li>Hide community menu badge</li>
+<li>Hide exit hint</li>
+<li>Hide home tabs</li>
+<li>Hide interactive posts</li>
+<li>Hide media viewer components</li>
+<li>Hide navigation buttons</li>
+<li>Hide People also search for section</li>
+<li>Hide post buttons</li>
+<li>Hide Related Posts section</li>
+<li>Hide sidebar components</li>
+<li>Hide suspension banner</li>
+<li>Hide Trending shelves</li>
+<li>Hide Videos for you shelf</li>
+<li>High quality avatars</li>
+<li>High-contrast navigation buttons</li>
+<li>Home feed tabs</li>
+<li>Immersive mode</li>
+<li>Keep feed position</li>
+<li>Keep media viewer in subreddit</li>
+<li>Keyword filters</li>
+<li>Media viewer black background</li>
+<li>Media viewer fade</li>
+<li>Open links directly</li>
+<li>Open links externally</li>
+<li>Open system share sheet</li>
+<li>Permanently disable NSFW content</li>
+<li>Post quick buttons</li>
+<li>Post side panel</li>
+<li>Private browsing mode</li>
+<li>Redgifs audio</li>
+<li>Remember collapsed comments</li>
+<li>Remove subreddit dialog</li>
+<li>Sanitize sharing links</li>
+<li>Search hidden profiles</li>
+<li>See-through status bar</li>
+<li>Settings assistant</li>
+<li>Settings in sidebar</li>
+<li>Share post content</li>
+<li>Show flairs in home feed</li>
+<li>Show post text in feed</li>
+<li>Snap feed scrolling</li>
+<li>Spoof signature</li>
+<li>Start as guest</li>
+<li>Swipe up for comments</li>
+<li>Tablet grid feed</li>
+<li>Theme</li>
+<li>Video picture-in-picture</li>
+<li>Video playback speed</li>
+<li>Volume key navigation</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260713](https://github.com/nullcpy/archive/releases/tag/260713) 🧪 | 2026-12-09 | `2026.49.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260713/reddit-morphe-experimental-v2026.49.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260713/reddit-morphe-experimental-v2026.49.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260713/reddit-morphe-experimental-module-v2026.49.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260713/reddit-morphe-experimental-module-v2026.49.0-arm-v7a.zip) |
+
 <details><summary><b>Applied patches: 87</b> . 4 build(s)</summary>
 <ul>
 <li>Always show Hide</li>
