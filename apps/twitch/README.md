@@ -4,7 +4,7 @@
 
 ### Android TV
 
-<details><summary><b>Applied patches: 1</b> . 15 build(s)</summary>
+<details><summary><b>Applied patches: 1</b> . 16 build(s)</summary>
 <ul>
 <li>Block TV ads</li>
 </ul>
@@ -12,6 +12,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260715](https://github.com/nullcpy/archive/releases/tag/260715) | 2026-12-09 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260715/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
 | [260703](https://github.com/nullcpy/archive/releases/tag/260703) | 2026-12-08 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260703/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
 | [260658](https://github.com/nullcpy/archive/releases/tag/260658) | 2026-12-01 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260658/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
 | [260654](https://github.com/nullcpy/archive/releases/tag/260654) | 2026-12-01 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260654/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
