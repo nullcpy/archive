@@ -68,7 +68,7 @@ title: "Reddit"
 
 ### Experimental
 
-<details><summary><b>Applied patches: 87</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 87</b> . 2 build(s)</summary>
 <ul>
 <li>Always show Hide</li>
 <li>App icon</li>
@@ -162,6 +162,7 @@ title: "Reddit"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260718](https://github.com/nullcpy/archive/releases/tag/260718) 🧪 | 2026-12-10 | `2026.49.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260718/reddit-morphe-experimental-v2026.49.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260718/reddit-morphe-experimental-v2026.49.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260718/reddit-morphe-experimental-module-v2026.49.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260718/reddit-morphe-experimental-module-v2026.49.0-arm-v7a.zip) |
 | [260713](https://github.com/nullcpy/archive/releases/tag/260713) 🧪 | 2026-12-09 | `2026.49.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260713/reddit-morphe-experimental-v2026.49.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260713/reddit-morphe-experimental-v2026.49.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260713/reddit-morphe-experimental-module-v2026.49.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260713/reddit-morphe-experimental-module-v2026.49.0-arm-v7a.zip) |
 
 <details><summary><b>Applied patches: 87</b> . 4 build(s)</summary>

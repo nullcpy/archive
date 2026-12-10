@@ -723,7 +723,7 @@ title: "YouTube"
 
 ### Experimental
 
-<details><summary><b>Applied patches: 137</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 137</b> . 2 build(s)</summary>
 <ul>
 <li>Add to queue</li>
 <li>AI channel filter</li>
@@ -867,6 +867,7 @@ title: "YouTube"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260718](https://github.com/nullcpy/archive/releases/tag/260718) 🧪 | 2026-12-10 | `21.49.127-SECONDARY` | APK: [all](https://github.com/nullcpy/archive/releases/download/260718/youtube-morphe-experimental-v21.49.127-SECONDARY-all.apk) · Module: [all](https://github.com/nullcpy/archive/releases/download/260718/youtube-morphe-experimental-module-v21.49.127-SECONDARY-all.zip) |
 | [260713](https://github.com/nullcpy/archive/releases/tag/260713) 🧪 | 2026-12-09 | `21.49.124` | APK: [all](https://github.com/nullcpy/archive/releases/download/260713/youtube-morphe-experimental-v21.49.124-all.apk) · Module: [all](https://github.com/nullcpy/archive/releases/download/260713/youtube-morphe-experimental-module-v21.49.124-all.zip) |
 
 <details><summary><b>Applied patches: 135</b> . 2 build(s)</summary>
