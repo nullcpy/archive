@@ -4,7 +4,7 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 3</b> . 5 build(s)</summary>
+<details><summary><b>Applied patches: 3</b> . 6 build(s)</summary>
 <ul>
 <li>Swamp Attack 2: Instant Rewarded Ads</li>
 <li>Swamp Attack 2: Remove Ads</li>
@@ -14,6 +14,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260717](https://github.com/nullcpy/archive/releases/tag/260717) | 2026-12-10 | `1.5.3` | APK: [all](https://github.com/nullcpy/archive/releases/download/260717/swamp-attack-2-byehi98-v1.5.3-all.apk) |
 | [260687](https://github.com/nullcpy/archive/releases/tag/260687) | 2026-12-06 | `1.5.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260687/swamp-attack-2-byehi98-v1.5.2-all.apk) |
 | [260626](https://github.com/nullcpy/archive/releases/tag/260626) | 2026-11-27 | `1.5.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260626/swamp-attack-2-byehi98-v1.5.2-all.apk) |
 | [260581](https://github.com/nullcpy/archive/releases/tag/260581) | 2026-11-20 | `1.5.1` | APK: [all](https://github.com/nullcpy/archive/releases/download/260581/swamp-attack-2-byehi98-v1.5.1-all.apk) |
