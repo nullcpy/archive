@@ -4,7 +4,7 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 13</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 13</b> . 2 build(s)</summary>
 <ul>
 <li>Collect daily coins</li>
 <li>Disable analytics</li>
@@ -24,6 +24,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260721](https://github.com/nullcpy/archive/releases/tag/260721) | 2026-12-10 | `8.180.1` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260721/aliexpress-hxreborn-v8.180.1-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260721/aliexpress-hxreborn-v8.180.1-arm-v7a.apk) |
 | [260715](https://github.com/nullcpy/archive/releases/tag/260715) | 2026-12-09 | `8.180.1` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260715/aliexpress-hxreborn-v8.180.1-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260715/aliexpress-hxreborn-v8.180.1-arm-v7a.apk) |
 
 <details><summary><b>Applied patches: 11</b> . 2 build(s)</summary>
