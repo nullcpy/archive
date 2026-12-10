@@ -8,7 +8,7 @@ title: "Ridmik Keyboard"
 
 ### Standard
 
-<details><summary><b>Applied patches: 1</b> . 6 build(s)</summary>
+<details><summary><b>Applied patches: 1</b> . 7 build(s)</summary>
 <ul>
 <li>Remove ads</li>
 </ul>
@@ -16,6 +16,7 @@ title: "Ridmik Keyboard"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260721](https://github.com/nullcpy/archive/releases/tag/260721) | 2026-12-10 | `21.1.0` | APK: [all](https://github.com/nullcpy/archive/releases/download/260721/ridmik-keyboard-hxreborn-v21.1.0-all.apk) |
 | [260650](https://github.com/nullcpy/archive/releases/tag/260650) | 2026-11-30 | `20.0.0` | APK: [all](https://github.com/nullcpy/archive/releases/download/260650/ridmik-keyboard-hxreborn-v20.0.0-all.apk) |
 | [260625](https://github.com/nullcpy/archive/releases/tag/260625) | 2026-11-27 | `20.0.0` | APK: [all](https://github.com/nullcpy/archive/releases/download/260625/ridmik-keyboard-hxreborn-v20.0.0-all.apk) |
 | [260585](https://github.com/nullcpy/archive/releases/tag/260585) | 2026-11-21 | `20.0.0` | APK: [all](https://github.com/nullcpy/archive/releases/download/260585/ridmik-keyboard-hxreborn-v20.0.0-all.apk) |
