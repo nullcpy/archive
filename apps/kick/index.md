@@ -8,7 +8,7 @@ title: "Kick"
 
 ### Standard
 
-<details><summary><b>Applied patches: 39</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 39</b> . 2 build(s)</summary>
 <ul>
 <li>Background audio</li>
 <li>Black theme</li>
@@ -54,6 +54,7 @@ title: "Kick"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260722](https://github.com/nullcpy/archive/releases/tag/260722) | 2026-12-11 | `40.35.9` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260722/kick-lurk-v40.35.9-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260722/kick-lurk-v40.35.9-arm-v7a.apk) |
 | [260673](https://github.com/nullcpy/archive/releases/tag/260673) | 2026-12-04 | `40.35.8` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260673/kick-lurk-v40.35.8-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260673/kick-lurk-v40.35.8-arm-v7a.apk) |
 
 <details><summary><b>Applied patches: 36</b> . 1 build(s)</summary>
