@@ -39,7 +39,7 @@ Every build NullForge has published, kept permanently. For the newest versions a
 | [Discord](https://nullcpy.github.io/archive/apps/discord/) | <time datetime="2026-12-11T01:37:11Z" data-relative>2026-12-11</time> | 149 |
 | [Disney+](https://nullcpy.github.io/archive/apps/disney/) | <time datetime="2026-12-01T03:29:52Z" data-relative>2026-12-01</time> | 6 |
 | [Duolingo](https://nullcpy.github.io/archive/apps/duolingo/) | <time datetime="2026-12-08T05:21:42Z" data-relative>2026-12-08</time> | 12 |
-| [Facebook](https://nullcpy.github.io/archive/apps/facebook/) | <time datetime="2026-12-11T21:39:46Z" data-relative>2026-12-11</time> | 191 |
+| [Facebook](https://nullcpy.github.io/archive/apps/facebook/) | <time datetime="2026-12-11T21:39:46Z" data-relative>2026-12-11</time> | 192 |
 | [FairEmail](https://nullcpy.github.io/archive/apps/fairemail/) | <time datetime="2026-12-04T17:22:31Z" data-relative>2026-12-04</time> | 14 |
 | [Firsty](https://nullcpy.github.io/archive/apps/firsty/) | <time datetime="2026-12-01T03:29:52Z" data-relative>2026-12-01</time> | 2 |
 | [FolderSync](https://nullcpy.github.io/archive/apps/foldersync/) | <time datetime="2026-12-01T23:36:41Z" data-relative>2026-12-01</time> | 14 |
@@ -57,7 +57,7 @@ Every build NullForge has published, kept permanently. For the newest versions a
 | [Instagram](https://nullcpy.github.io/archive/apps/instagram/) | <time datetime="2026-12-09T02:29:37Z" data-relative>2026-12-09</time> | 378 |
 | [Internet Speed Meter Lite](https://nullcpy.github.io/archive/apps/internetspeedmeterlite/) | <time datetime="2026-12-03T10:26:53Z" data-relative>2026-12-03</time> | 32 |
 | [JioHotstar](https://nullcpy.github.io/archive/apps/jiohotstar/) | <time datetime="2026-11-17T11:40:20Z" data-relative>2026-11-17</time> | 3 |
-| [Kick](https://nullcpy.github.io/archive/apps/kick/) | <time datetime="2026-12-11T01:37:11Z" data-relative>2026-12-11</time> | 36 |
+| [Kick](https://nullcpy.github.io/archive/apps/kick/) | <time datetime="2026-12-12T01:37:40Z" data-relative>2026-12-12</time> | 36 |
 | [Letterboxd](https://nullcpy.github.io/archive/apps/letterboxd/) | <time datetime="2026-11-26T08:25:03Z" data-relative>2026-11-26</time> | 24 |
 | [LinkedIn](https://nullcpy.github.io/archive/apps/linkedin/) | <time datetime="2026-12-06T14:42:41Z" data-relative>2026-12-06</time> | 35 |
 | [MacroDroid](https://nullcpy.github.io/archive/apps/macrodroid/) | <time datetime="2026-10-28T18:46:43Z" data-relative>2026-10-28</time> | 6 |
@@ -82,7 +82,7 @@ Every build NullForge has published, kept permanently. For the newest versions a
 | [PlutoTV](https://nullcpy.github.io/archive/apps/plutotv/) | <time datetime="2026-12-09T19:05:54Z" data-relative>2026-12-09</time> | 25 |
 | [Pocket Casts](https://nullcpy.github.io/archive/apps/pocketcasts/) | <time datetime="2026-10-28T18:46:43Z" data-relative>2026-10-28</time> | 6 |
 | [Pocket Whip](https://nullcpy.github.io/archive/apps/pocketwhip/) | <time datetime="2026-11-30T16:54:11Z" data-relative>2026-11-30</time> | 16 |
-| [Prime Video](https://nullcpy.github.io/archive/apps/primevideo/) | <time datetime="2026-12-11T21:39:46Z" data-relative>2026-12-11</time> | 69 |
+| [Prime Video](https://nullcpy.github.io/archive/apps/primevideo/) | <time datetime="2026-12-11T21:39:46Z" data-relative>2026-12-11</time> | 74 |
 | [Projectivy Launcher](https://nullcpy.github.io/archive/apps/projectivylauncher/) | <time datetime="2026-12-08T02:55:23Z" data-relative>2026-12-08</time> | 7 |
 | [Proton Lumo](https://nullcpy.github.io/archive/apps/protonlumo/) | <time datetime="2026-12-04T12:51:15Z" data-relative>2026-12-04</time> | 38 |
 | [Proton Mail](https://nullcpy.github.io/archive/apps/protonmail/) | <time datetime="2026-12-10T20:38:10Z" data-relative>2026-12-10</time> | 169 |
@@ -94,7 +94,7 @@ Every build NullForge has published, kept permanently. For the newest versions a
 | [Reddit](https://nullcpy.github.io/archive/apps/reddit/) | <time datetime="2026-12-11T15:09:04Z" data-relative>2026-12-11</time> | 807 |
 | [Remote for Android TV](https://nullcpy.github.io/archive/apps/remoteforandroidtv/) | <time datetime="2026-12-01T23:36:41Z" data-relative>2026-12-01</time> | 24 |
 | [Ridmik Keyboard](https://nullcpy.github.io/archive/apps/ridmikkeyboard/) | <time datetime="2026-12-10T20:38:10Z" data-relative>2026-12-10</time> | 9 |
-| [Rumble](https://nullcpy.github.io/archive/apps/rumble/) | <time datetime="2026-12-11T01:37:11Z" data-relative>2026-12-11</time> | 24 |
+| [Rumble](https://nullcpy.github.io/archive/apps/rumble/) | <time datetime="2026-12-12T01:37:40Z" data-relative>2026-12-12</time> | 24 |
 | [Samsung Browser](https://nullcpy.github.io/archive/apps/samsungbrowser/) | <time datetime="2026-12-09T19:05:54Z" data-relative>2026-12-09</time> | 18 |
 | [Send Files to TV](https://nullcpy.github.io/archive/apps/sendfilestotv/) | <time datetime="2026-10-28T18:46:43Z" data-relative>2026-10-28</time> | 7 |
 | [Showly](https://nullcpy.github.io/archive/apps/showly/) | <time datetime="2026-12-10T20:38:10Z" data-relative>2026-12-10</time> | 121 |
@@ -117,9 +117,9 @@ Every build NullForge has published, kept permanently. For the newest versions a
 | [TikTok](https://nullcpy.github.io/archive/apps/tiktok/) | <time datetime="2026-12-06T07:46:05Z" data-relative>2026-12-06</time> | 153 |
 | [TikTok Lite](https://nullcpy.github.io/archive/apps/tiktoklite/) | <time datetime="2026-11-01T20:12:22Z" data-relative>2026-11-01</time> | 20 |
 | [trakt.TV](https://nullcpy.github.io/archive/apps/trakttv/) | <time datetime="2026-12-05T14:28:50Z" data-relative>2026-12-05</time> | 20 |
-| [Truecaller](https://nullcpy.github.io/archive/apps/truecaller/) | <time datetime="2026-12-08T20:23:40Z" data-relative>2026-12-08</time> | 302 |
+| [Truecaller](https://nullcpy.github.io/archive/apps/truecaller/) | <time datetime="2026-12-12T01:31:23Z" data-relative>2026-12-12</time> | 302 |
 | [Tubi](https://nullcpy.github.io/archive/apps/tubi/) | <time datetime="2026-12-01T03:29:52Z" data-relative>2026-12-01</time> | 5 |
-| [Twitch](https://nullcpy.github.io/archive/apps/twitch/) | <time datetime="2026-12-11T01:37:11Z" data-relative>2026-12-11</time> | 68 |
+| [Twitch](https://nullcpy.github.io/archive/apps/twitch/) | <time datetime="2026-12-12T01:37:40Z" data-relative>2026-12-12</time> | 68 |
 | [Twitter](https://nullcpy.github.io/archive/apps/twitter/) | <time datetime="2026-12-06T17:30:47Z" data-relative>2026-12-06</time> | 450 |
 | [Unified Remote](https://nullcpy.github.io/archive/apps/unifiedremote/) | <time datetime="2026-12-02T12:00:37Z" data-relative>2026-12-02</time> | 3 |
 | [Viber](https://nullcpy.github.io/archive/apps/viber/) | <time datetime="2026-10-24T09:35:38Z" data-relative>2026-10-24</time> | 2 |
