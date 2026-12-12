@@ -1,0 +1,64 @@
+---
+title: "Twitter"
+---
+
+# Twitter
+
+## Piko
+
+### NewX
+
+<details><summary><b>Applied patches: 43</b> . 1 build(s)</summary>
+<ul>
+<li>NewX: Classic inline action spacing</li>
+<li>NewX: Crash logs</li>
+<li>NewX: Custom font</li>
+<li>NewX: Custom sharing domain</li>
+<li>NewX: Customize drawer items</li>
+<li>NewX: Customize inline actions</li>
+<li>NewX: Customize media menu items</li>
+<li>NewX: Customize navigation bar</li>
+<li>NewX: Customize post menu items</li>
+<li>NewX: Customize profile tabs</li>
+<li>NewX: Customize timeline tabs</li>
+<li>NewX: Disable automatic timeline refresh</li>
+<li>NewX: Disable blur effects</li>
+<li>NewX: Disable video player scrolling</li>
+<li>NewX: Feature switch overrides</li>
+<li>NewX: Filter For You by topic</li>
+<li>NewX: Filter posts by keyword</li>
+<li>NewX: Gallery profile Photos tab</li>
+<li>NewX: Hide AI-generated posts</li>
+<li>NewX: Hide compose button</li>
+<li>NewX: Hide Discover more</li>
+<li>NewX: Hide new posts pill</li>
+<li>NewX: Hide post author actions</li>
+<li>NewX: Hide post reply bar</li>
+<li>NewX: Hide posts by verified account type</li>
+<li>NewX: Hide premium upsell</li>
+<li>NewX: Hide Spaces bar</li>
+<li>NewX: Hide timeline tabs bar</li>
+<li>NewX: Hide who to follow</li>
+<li>NewX: Inline download button</li>
+<li>NewX: Open canonical URLs</li>
+<li>NewX: Redirect downloads to chosen folder</li>
+<li>NewX: Remove ads</li>
+<li>NewX: Restore pinned home tab</li>
+<li>NewX: Restore timeline position</li>
+<li>NewX: Set default media tab</li>
+<li>NewX: Set default profile post sorting</li>
+<li>NewX: Set default reply sorting</li>
+<li>NewX: Show poll results</li>
+<li>NewX: Show sensitive media</li>
+<li>NewX: Theme</li>
+<li>NewX: Unlock color customization</li>
+<li>NewX: Unlock downloads</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260352](https://github.com/nullcpy/archive/releases/tag/260352) | 2026-10-23 | `12.35.0-prod.01` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260352/twitter-piko-newx-v12.35.0-prod.01-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260352/twitter-piko-newx-v12.35.0-prod.01-arm-v7a.apk) |
+
+[← newer builds](https://nullcpy.github.io/archive/apps/twitter/)
+
