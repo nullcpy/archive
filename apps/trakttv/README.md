@@ -1,24 +1,10 @@
 # trakt.TV
 
-## IMXEren
-
-### Standard
-
-<details><summary><b>Applied patches: 1</b> . 1 build(s)</summary>
-<ul>
-<li>Unlock pro</li>
-</ul>
-</details>
-
-| Build | Date | Version | Download |
-|---|---|---|---|
-| [260679](https://github.com/nullcpy/archive/releases/tag/260679) | 2026-12-05 | `3.19.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260679/trakt-tv-imxeren-v3.19.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260679/trakt-tv-imxeren-v3.19.0-arm-v7a.apk) |
-
 ## hyzor
 
 ### Standard
 
-<details><summary><b>Applied patches: 3</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 3</b> . 2 build(s)</summary>
 <ul>
 <li>Disable tracking</li>
 <li>Fix sign-in</li>
@@ -28,6 +14,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260734](https://github.com/nullcpy/archive/releases/tag/260734) | 2026-12-12 | `3.32.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260734/trakt-tv-hyzor-v3.32.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260734/trakt-tv-hyzor-v3.32.0-arm-v7a.apk) |
 | [260658](https://github.com/nullcpy/archive/releases/tag/260658) | 2026-12-01 | `3.31.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260658/trakt-tv-hyzor-v3.31.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260658/trakt-tv-hyzor-v3.31.0-arm-v7a.apk) |
 
 <details><summary><b>Applied patches: 2</b> . 2 build(s)</summary>
@@ -41,6 +28,20 @@
 |---|---|---|---|
 | [260643](https://github.com/nullcpy/archive/releases/tag/260643) | 2026-11-29 | `3.28.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260643/trakt-tv-hyzor-v3.28.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260643/trakt-tv-hyzor-v3.28.0-arm-v7a.apk) |
 | [260559](https://github.com/nullcpy/archive/releases/tag/260559) | 2026-11-17 | `3.28.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260559/trakt-tv-hyzor-v3.28.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260559/trakt-tv-hyzor-v3.28.0-arm-v7a.apk) |
+
+## IMXEren
+
+### Standard
+
+<details><summary><b>Applied patches: 1</b> . 1 build(s)</summary>
+<ul>
+<li>Unlock pro</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260679](https://github.com/nullcpy/archive/releases/tag/260679) | 2026-12-05 | `3.19.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260679/trakt-tv-imxeren-v3.19.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260679/trakt-tv-imxeren-v3.19.0-arm-v7a.apk) |
 
 ## Proteus
 

@@ -4,7 +4,7 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 19</b> . 3 build(s)</summary>
+<details><summary><b>Applied patches: 19</b> . 4 build(s)</summary>
 <ul>
 <li>Accent color</li>
 <li>AMOLED black</li>
@@ -30,6 +30,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260734](https://github.com/nullcpy/archive/releases/tag/260734) | 2026-12-12 | `4.10.36-googleplay` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260734/chess-com-hyzor-v4.10.36-googleplay-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260734/chess-com-hyzor-v4.10.36-googleplay-arm-v7a.apk) |
 | [260730](https://github.com/nullcpy/archive/releases/tag/260730) | 2026-12-12 | `4.10.33-googleplay` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260730/chess-com-hyzor-v4.10.33-googleplay-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260730/chess-com-hyzor-v4.10.33-googleplay-arm-v7a.apk) |
 | [260692](https://github.com/nullcpy/archive/releases/tag/260692) | 2026-12-07 | `4.10.33-googleplay` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260692/chess-com-hyzor-v4.10.33-googleplay-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260692/chess-com-hyzor-v4.10.33-googleplay-arm-v7a.apk) |
 | [260691](https://github.com/nullcpy/archive/releases/tag/260691) | 2026-12-06 | `4.10.33-googleplay` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260691/chess-com-hyzor-v4.10.33-googleplay-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260691/chess-com-hyzor-v4.10.33-googleplay-arm-v7a.apk) |
