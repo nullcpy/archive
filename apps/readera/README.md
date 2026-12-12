@@ -4,7 +4,7 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 27</b> . 14 build(s)</summary>
+<details><summary><b>Applied patches: 27</b> . 15 build(s)</summary>
 <ul>
 <li>Accent color</li>
 <li>App theme</li>
@@ -38,6 +38,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260733](https://github.com/nullcpy/archive/releases/tag/260733) | 2026-12-12 | `26.11.06+2360` | APK: [all](https://github.com/nullcpy/archive/releases/download/260733/readera-hxreborn-v26.11.06+2360-all.apk) |
 | [260721](https://github.com/nullcpy/archive/releases/tag/260721) | 2026-12-10 | `26.11.06+2360` | APK: [all](https://github.com/nullcpy/archive/releases/download/260721/readera-hxreborn-v26.11.06+2360-all.apk) |
 | [260715](https://github.com/nullcpy/archive/releases/tag/260715) | 2026-12-09 | `26.11.06+2360` | APK: [all](https://github.com/nullcpy/archive/releases/download/260715/readera-hxreborn-v26.11.06+2360-all.apk) |
 | [260706](https://github.com/nullcpy/archive/releases/tag/260706) | 2026-12-08 | `26.11.06+2360` | APK: [all](https://github.com/nullcpy/archive/releases/download/260706/readera-hxreborn-v26.11.06+2360-all.apk) |
