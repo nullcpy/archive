@@ -4,7 +4,7 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 43</b> . 2 build(s)</summary>
+<details><summary><b>Applied patches: 43</b> . 3 build(s)</summary>
 <ul>
 <li>Audio interruptions</li>
 <li>Background audio</li>
@@ -54,6 +54,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260728](https://github.com/nullcpy/archive/releases/tag/260728) | 2026-12-12 | `3.25.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260728/rumble-lurk-v3.25.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260728/rumble-lurk-v3.25.0-arm-v7a.apk) |
 | [260722](https://github.com/nullcpy/archive/releases/tag/260722) | 2026-12-11 | `3.25.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260722/rumble-lurk-v3.25.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260722/rumble-lurk-v3.25.0-arm-v7a.apk) |
 | [260673](https://github.com/nullcpy/archive/releases/tag/260673) | 2026-12-04 | `3.24.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260673/rumble-lurk-v3.24.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260673/rumble-lurk-v3.24.0-arm-v7a.apk) |
 
