@@ -49,7 +49,7 @@ Every build NullForge has published, kept permanently. For the newest versions a
 | [Google Phone](https://nullcpy.github.io/archive/apps/googlephone/) | <time datetime="2026-12-08T20:35:35Z" data-relative>2026-12-08</time> | 9 |
 | [Google Photos](https://nullcpy.github.io/archive/apps/googlephotos/) | <time datetime="2026-12-06T17:05:15Z" data-relative>2026-12-06</time> | 379 |
 | [Google Recorder](https://nullcpy.github.io/archive/apps/googlerecorder/) | <time datetime="2026-10-24T09:35:38Z" data-relative>2026-10-24</time> | 7 |
-| [HBO Max](https://nullcpy.github.io/archive/apps/hbomax/) | <time datetime="2026-12-12T06:32:28Z" data-relative>2026-12-12</time> | 30 |
+| [HBO Max](https://nullcpy.github.io/archive/apps/hbomax/) | <time datetime="2026-12-12T06:32:28Z" data-relative>2026-12-12</time> | 31 |
 | [Hermit](https://nullcpy.github.io/archive/apps/hermit/) | <time datetime="2026-11-15T19:20:49Z" data-relative>2026-11-15</time> | 4 |
 | [iLovePDF](https://nullcpy.github.io/archive/apps/ilovepdf/) | <time datetime="2026-12-06T14:42:41Z" data-relative>2026-12-06</time> | 8 |
 | [IMDb](https://nullcpy.github.io/archive/apps/imdb/) | <time datetime="2026-11-21T20:10:57Z" data-relative>2026-11-21</time> | 6 |
@@ -78,7 +78,7 @@ Every build NullForge has published, kept permanently. For the newest versions a
 | [Photomath](https://nullcpy.github.io/archive/apps/photomath/) | <time datetime="2026-11-04T20:25:05Z" data-relative>2026-11-04</time> | 25 |
 | [PicsArt](https://nullcpy.github.io/archive/apps/picsart/) | <time datetime="2026-12-10T14:45:32Z" data-relative>2026-12-10</time> | 6 |
 | [Pinterest](https://nullcpy.github.io/archive/apps/pinterest/) | <time datetime="2026-12-09T19:05:54Z" data-relative>2026-12-09</time> | 71 |
-| [pixiv](https://nullcpy.github.io/archive/apps/pixiv/) | <time datetime="2026-12-11T10:12:50Z" data-relative>2026-12-11</time> | 11 |
+| [pixiv](https://nullcpy.github.io/archive/apps/pixiv/) | <time datetime="2026-12-12T10:35:22Z" data-relative>2026-12-12</time> | 11 |
 | [PlutoTV](https://nullcpy.github.io/archive/apps/plutotv/) | <time datetime="2026-12-12T06:32:28Z" data-relative>2026-12-12</time> | 26 |
 | [Pocket Casts](https://nullcpy.github.io/archive/apps/pocketcasts/) | <time datetime="2026-10-28T18:46:43Z" data-relative>2026-10-28</time> | 6 |
 | [Pocket Whip](https://nullcpy.github.io/archive/apps/pocketwhip/) | <time datetime="2026-11-30T16:54:11Z" data-relative>2026-11-30</time> | 16 |
@@ -91,7 +91,7 @@ Every build NullForge has published, kept permanently. For the newest versions a
 | [Quranify](https://nullcpy.github.io/archive/apps/quranify/) | <time datetime="2026-12-03T10:26:53Z" data-relative>2026-12-03</time> | 13 |
 | [RAR](https://nullcpy.github.io/archive/apps/rar/) | <time datetime="2026-10-28T18:46:43Z" data-relative>2026-10-28</time> | 7 |
 | [ReadEra](https://nullcpy.github.io/archive/apps/readera/) | <time datetime="2026-12-10T20:38:10Z" data-relative>2026-12-10</time> | 30 |
-| [Reddit](https://nullcpy.github.io/archive/apps/reddit/) | <time datetime="2026-12-12T08:58:46Z" data-relative>2026-12-12</time> | 807 |
+| [Reddit](https://nullcpy.github.io/archive/apps/reddit/) | <time datetime="2026-12-12T08:58:46Z" data-relative>2026-12-12</time> | 817 |
 | [Remote for Android TV](https://nullcpy.github.io/archive/apps/remoteforandroidtv/) | <time datetime="2026-12-01T23:36:41Z" data-relative>2026-12-01</time> | 24 |
 | [Ridmik Keyboard](https://nullcpy.github.io/archive/apps/ridmikkeyboard/) | <time datetime="2026-12-10T20:38:10Z" data-relative>2026-12-10</time> | 9 |
 | [Rumble](https://nullcpy.github.io/archive/apps/rumble/) | <time datetime="2026-12-12T01:37:40Z" data-relative>2026-12-12</time> | 26 |
