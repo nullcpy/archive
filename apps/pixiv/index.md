@@ -8,7 +8,7 @@ title: "pixiv"
 
 ### Standard
 
-<details><summary><b>Applied patches: 12</b> . 4 build(s)</summary>
+<details><summary><b>Applied patches: 12</b> . 5 build(s)</summary>
 <ul>
 <li>Pixiv Adblocker</li>
 <li>Pixiv AI Work Flagger</li>
@@ -27,6 +27,7 @@ title: "pixiv"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260734](https://github.com/nullcpy/archive/releases/tag/260734) | 2026-12-12 | `6.207.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260734/pixiv-piracola-v6.207.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260734/pixiv-piracola-v6.207.0-arm-v7a.apk) |
 | [260732](https://github.com/nullcpy/archive/releases/tag/260732) | 2026-12-12 | `6.207.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260732/pixiv-piracola-v6.207.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260732/pixiv-piracola-v6.207.0-arm-v7a.apk) |
 | [260724](https://github.com/nullcpy/archive/releases/tag/260724) | 2026-12-11 | `6.207.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260724/pixiv-piracola-v6.207.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260724/pixiv-piracola-v6.207.0-arm-v7a.apk) |
 | [260559](https://github.com/nullcpy/archive/releases/tag/260559) | 2026-11-17 | `6.203.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260559/pixiv-piracola-v6.203.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260559/pixiv-piracola-v6.203.0-arm-v7a.apk) |
