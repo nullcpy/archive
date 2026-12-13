@@ -8,7 +8,7 @@ title: "Albo: Save & Organize"
 
 ### Standard
 
-<details><summary><b>Applied patches: 4</b> . 11 build(s)</summary>
+<details><summary><b>Applied patches: 4</b> . 12 build(s)</summary>
 <ul>
 <li>Enable guest sign-in</li>
 <li>GmsCore support</li>
@@ -19,6 +19,7 @@ title: "Albo: Save & Organize"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260743](https://github.com/nullcpy/archive/releases/tag/260743) | 2026-12-13 | `1.28.2` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260743/albo-save-organize-hxreborn-v1.28.2-arm64-v8a.apk) |
 | [260687](https://github.com/nullcpy/archive/releases/tag/260687) | 2026-12-06 | `1.28.2` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260687/albo-save-organize-hxreborn-v1.28.2-arm64-v8a.apk) |
 | [260662](https://github.com/nullcpy/archive/releases/tag/260662) | 2026-12-02 | `1.28.2` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260662/albo-save-organize-hxreborn-v1.28.2-arm64-v8a.apk) |
 | [260658](https://github.com/nullcpy/archive/releases/tag/260658) | 2026-12-01 | `1.28.2` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260658/albo-save-organize-hxreborn-v1.28.2-arm64-v8a.apk) |
