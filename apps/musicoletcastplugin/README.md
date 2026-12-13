@@ -4,7 +4,7 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 1</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 1</b> . 2 build(s)</summary>
 <ul>
 <li>Remove app protection</li>
 </ul>
@@ -12,6 +12,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260743](https://github.com/nullcpy/archive/releases/tag/260743) | 2026-12-13 | `1.9` | APK: [all](https://github.com/nullcpy/archive/releases/download/260743/musicolet-cast-plugin-hxreborn-v1.9-all.apk) |
 | [260662](https://github.com/nullcpy/archive/releases/tag/260662) | 2026-12-02 | `1.9` | APK: [all](https://github.com/nullcpy/archive/releases/download/260662/musicolet-cast-plugin-hxreborn-v1.9-all.apk) |
 
 <details><summary><b>Applied patches: 1</b> . 25 build(s)</summary>
