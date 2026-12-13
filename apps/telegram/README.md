@@ -4,7 +4,7 @@
 
 ### FOSS
 
-<details><summary><b>Applied patches: 77</b> . 2 build(s)</summary>
+<details><summary><b>Applied patches: 77</b> . 3 build(s)</summary>
 <ul>
 <li>Add Repeat to the message menu</li>
 <li>Allow chat blur on slower phones</li>
@@ -88,6 +88,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260736](https://github.com/nullcpy/archive/releases/tag/260736) | 2026-12-13 | `13.4.6` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260736/telegram-hushtelegram-foss-v13.4.6-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260736/telegram-hushtelegram-foss-v13.4.6-arm-v7a.apk) |
 | [260687](https://github.com/nullcpy/archive/releases/tag/260687) | 2026-12-06 | `13.4.4` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260687/telegram-hushtelegram-foss-v13.4.4-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260687/telegram-hushtelegram-foss-v13.4.4-arm-v7a.apk) |
 | [260613](https://github.com/nullcpy/archive/releases/tag/260613) | 2026-11-25 | `13.3.1` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260613/telegram-hushtelegram-foss-v13.3.1-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260613/telegram-hushtelegram-foss-v13.3.1-arm-v7a.apk) |
 
@@ -256,7 +257,7 @@
 
 ### Google Play
 
-<details><summary><b>Applied patches: 77</b> . 2 build(s)</summary>
+<details><summary><b>Applied patches: 77</b> . 3 build(s)</summary>
 <ul>
 <li>Add Repeat to the message menu</li>
 <li>Allow chat blur on slower phones</li>
@@ -340,6 +341,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260736](https://github.com/nullcpy/archive/releases/tag/260736) | 2026-12-13 | `13.4.6` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260736/telegram-hushtelegram-google-play-v13.4.6-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260736/telegram-hushtelegram-google-play-v13.4.6-arm-v7a.apk) |
 | [260687](https://github.com/nullcpy/archive/releases/tag/260687) | 2026-12-06 | `13.4.4` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260687/telegram-hushtelegram-google-play-v13.4.4-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260687/telegram-hushtelegram-google-play-v13.4.4-arm-v7a.apk) |
 | [260613](https://github.com/nullcpy/archive/releases/tag/260613) | 2026-11-25 | `13.3.1` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260613/telegram-hushtelegram-google-play-v13.3.1-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260613/telegram-hushtelegram-google-play-v13.3.1-arm-v7a.apk) |
 
