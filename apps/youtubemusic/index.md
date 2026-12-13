@@ -8,7 +8,7 @@ title: "YouTube Music"
 
 ### Standard
 
-<details><summary><b>Applied patches: 67</b> . 6 build(s)</summary>
+<details><summary><b>Applied patches: 67</b> . 7 build(s)</summary>
 <ul>
 <li>Add to queue in tap order</li>
 <li>Android Auto</li>
@@ -82,6 +82,7 @@ title: "YouTube Music"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260737](https://github.com/nullcpy/archive/releases/tag/260737) | 2026-12-13 | `9.40.51` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260737/youtube-music-lavinhoque33-v9.40.51-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260737/youtube-music-lavinhoque33-v9.40.51-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260737/youtube-music-lavinhoque33-module-v9.40.51-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260737/youtube-music-lavinhoque33-module-v9.40.51-arm-v7a.zip) |
 | [260734](https://github.com/nullcpy/archive/releases/tag/260734) | 2026-12-12 | `9.40.51` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260734/youtube-music-lavinhoque33-v9.40.51-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260734/youtube-music-lavinhoque33-v9.40.51-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260734/youtube-music-lavinhoque33-module-v9.40.51-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260734/youtube-music-lavinhoque33-module-v9.40.51-arm-v7a.zip) |
 | [260726](https://github.com/nullcpy/archive/releases/tag/260726) | 2026-12-11 | `9.40.51` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260726/youtube-music-lavinhoque33-v9.40.51-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260726/youtube-music-lavinhoque33-v9.40.51-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260726/youtube-music-lavinhoque33-module-v9.40.51-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260726/youtube-music-lavinhoque33-module-v9.40.51-arm-v7a.zip) |
 | [260723](https://github.com/nullcpy/archive/releases/tag/260723) | 2026-12-11 | `9.40.51` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260723/youtube-music-lavinhoque33-v9.40.51-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260723/youtube-music-lavinhoque33-v9.40.51-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260723/youtube-music-lavinhoque33-module-v9.40.51-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260723/youtube-music-lavinhoque33-module-v9.40.51-arm-v7a.zip) |
