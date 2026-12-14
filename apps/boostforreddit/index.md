@@ -8,7 +8,7 @@ title: "Boost For Reddit"
 
 ### Standard
 
-<details><summary><b>Applied patches: 45</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 45</b> . 2 build(s)</summary>
 <ul>
 <li>Add archive links to context menu</li>
 <li>Add Boost Search bottom navigation</li>
@@ -60,6 +60,7 @@ title: "Boost For Reddit"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260749](https://github.com/nullcpy/archive/releases/tag/260749) 🧪 | 2026-12-14 | `1.14.5` | APK: [all](https://github.com/nullcpy/archive/releases/download/260749/boost-for-reddit-wchill-v1.14.5-all.apk) |
 | [260748](https://github.com/nullcpy/archive/releases/tag/260748) 🧪 | 2026-12-14 | `1.14.5` | APK: [all](https://github.com/nullcpy/archive/releases/download/260748/boost-for-reddit-wchill-v1.14.5-all.apk) |
 
 <details><summary><b>Applied patches: 44</b> . 4 build(s)</summary>

@@ -1,0 +1,28 @@
+---
+title: "TradingView"
+---
+
+# TradingView
+
+## hxreborn
+
+### Standard
+
+<details><summary><b>Applied patches: 9</b> . 1 build(s)</summary>
+<ul>
+<li>Disable analytics</li>
+<li>Fix Google sign-in</li>
+<li>Hide ads</li>
+<li>Hide broker UI</li>
+<li>Hide referral and rating rows</li>
+<li>Hide upgrade promotions</li>
+<li>Skip chart tour</li>
+<li>Skip sign-up screen</li>
+<li>Unlock chart features</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260750](https://github.com/nullcpy/archive/releases/tag/260750) | 2026-12-14 | `1.20.87.2.1002610` | APK: [all](https://github.com/nullcpy/archive/releases/download/260750/tradingview-hxreborn-v1.20.87.2.1002610-all.apk) |
+

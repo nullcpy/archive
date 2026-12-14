@@ -132,7 +132,7 @@ title: "YouTube"
 
 ### Standard
 
-<details><summary><b>Applied patches: 113</b> . 5 build(s)</summary>
+<details><summary><b>Applied patches: 113</b> . 6 build(s)</summary>
 <ul>
 <li>Add to queue</li>
 <li>Ambient mode control</li>
@@ -252,6 +252,7 @@ title: "YouTube"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260750](https://github.com/nullcpy/archive/releases/tag/260750) | 2026-12-14 | `21.49.128` | APK: [all](https://github.com/nullcpy/archive/releases/download/260750/youtube-lavinhoque33-v21.49.128-all.apk) · Module: [all](https://github.com/nullcpy/archive/releases/download/260750/youtube-lavinhoque33-module-v21.49.128-all.zip) |
 | [260747](https://github.com/nullcpy/archive/releases/tag/260747) | 2026-12-14 | `21.49.128` | APK: [all](https://github.com/nullcpy/archive/releases/download/260747/youtube-lavinhoque33-v21.49.128-all.apk) · Module: [all](https://github.com/nullcpy/archive/releases/download/260747/youtube-lavinhoque33-module-v21.49.128-all.zip) |
 | [260743](https://github.com/nullcpy/archive/releases/tag/260743) | 2026-12-13 | `21.49.128` | APK: [all](https://github.com/nullcpy/archive/releases/download/260743/youtube-lavinhoque33-v21.49.128-all.apk) · Module: [all](https://github.com/nullcpy/archive/releases/download/260743/youtube-lavinhoque33-module-v21.49.128-all.zip) |
 | [260737](https://github.com/nullcpy/archive/releases/tag/260737) | 2026-12-13 | `21.39.525` | APK: [all](https://github.com/nullcpy/archive/releases/download/260737/youtube-lavinhoque33-v21.39.525-all.apk) · Module: [all](https://github.com/nullcpy/archive/releases/download/260737/youtube-lavinhoque33-module-v21.39.525-all.zip) |

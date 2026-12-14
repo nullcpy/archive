@@ -1,0 +1,32 @@
+---
+title: "Facer Watch Faces"
+---
+
+# Facer Watch Faces
+
+## amfakh
+
+### Standard
+
+<details><summary><b>Applied patches: 13</b> . 1 build(s)</summary>
+<ul>
+<li>Dark mode</li>
+<li>Disable analytics</li>
+<li>GmsCore support</li>
+<li>Hide category header emoji</li>
+<li>Hide hero carousel</li>
+<li>Hide Looks like tip</li>
+<li>Hide promo popups</li>
+<li>Hide storefront pill icons</li>
+<li>Hide welcome card</li>
+<li>Premium unlock</li>
+<li>Stop Featured Looks autoplay</li>
+<li>Stop video autoplay</li>
+<li>Themed icon</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260750](https://github.com/nullcpy/archive/releases/tag/260750) | 2026-12-14 | `7.0.83_11172773_mobile_receiver.phone` | APK: [all](https://github.com/nullcpy/archive/releases/download/260750/facer-watch-faces-amfakh-v7.0.83_11172773_mobile_receiver.phone-all.apk) |
+
