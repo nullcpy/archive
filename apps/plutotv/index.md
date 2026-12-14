@@ -8,7 +8,7 @@ title: "PlutoTV"
 
 ### Android TV
 
-<details><summary><b>Applied patches: 3</b> . 19 build(s)</summary>
+<details><summary><b>Applied patches: 3</b> . 20 build(s)</summary>
 <ul>
 <li>Disable auto-updates</li>
 <li>Mask live ad breaks (black screen + mute)</li>
@@ -18,6 +18,7 @@ title: "PlutoTV"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260747](https://github.com/nullcpy/archive/releases/tag/260747) | 2026-12-14 | `5.66.0-leanback` | APK: [all](https://github.com/nullcpy/archive/releases/download/260747/plutotv-ajstrick81-android-tv-v5.66.0-leanback-all.apk) |
 | [260743](https://github.com/nullcpy/archive/releases/tag/260743) | 2026-12-13 | `5.66.0-leanback` | APK: [all](https://github.com/nullcpy/archive/releases/download/260743/plutotv-ajstrick81-android-tv-v5.66.0-leanback-all.apk) |
 | [260737](https://github.com/nullcpy/archive/releases/tag/260737) | 2026-12-13 | `5.66.0-leanback` | APK: [all](https://github.com/nullcpy/archive/releases/download/260737/plutotv-ajstrick81-android-tv-v5.66.0-leanback-all.apk) |
 | [260730](https://github.com/nullcpy/archive/releases/tag/260730) | 2026-12-12 | `5.66.0-leanback` | APK: [all](https://github.com/nullcpy/archive/releases/download/260730/plutotv-ajstrick81-android-tv-v5.66.0-leanback-all.apk) |
