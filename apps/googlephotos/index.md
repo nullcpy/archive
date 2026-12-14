@@ -47,6 +47,47 @@ title: "Google Photos"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260752](https://github.com/nullcpy/archive/releases/tag/260752) | 2026-12-14 | `8.3.0.1035852144` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260752/google-photos-k4z3x0r-v8.3.0.1035852144-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260752/google-photos-k4z3x0r-v8.3.0.1035852144-arm-v7a.apk) |
+
+<details><summary><b>Applied patches: 32</b> . 1 build(s)</summary>
+<ul>
+<li>120Hz gallery refresh &amp; keep viewer awake</li>
+<li>AMOLED pure black dark theme</li>
+<li>Biometric &amp; PBKDF2 PIN app lock</li>
+<li>Clean share, EXIF scrub, link sanitizer &amp; profiles</li>
+<li>Customize bottom nav, floating dock &amp; Story fonts</li>
+<li>DCIM Camera roll &amp; per-folder backup control</li>
+<li>GmsCore / MicroG-RE support</li>
+<li>Hide AI &amp; Gemini tools</li>
+<li>Hide Google One, storage &amp; print store promos</li>
+<li>Hide Memories nags &amp; top stories carousel</li>
+<li>Immich &amp; WebDAV local NAS backup bridge</li>
+<li>Lift 200 MiB media cap to 10 GiB (4K)</li>
+<li>Live EXIF &amp; camera info viewer HUD</li>
+<li>Local face clustering &amp; private album filters</li>
+<li>Local, SD card &amp; USB OTG media scanner</li>
+<li>MX-style edge brightness &amp; volume viewer gestures</li>
+<li>Photos Aurora Settings Hub</li>
+<li>Photos Phenotype &amp; Dynamic Flag Lab</li>
+<li>Photos zero-telemetry privacy shield</li>
+<li>Pro AI video boost, stabilization &amp; relighting</li>
+<li>Proactive on-device AI &amp; MDD prefetcher</li>
+<li>RAW retention &amp; Locked Folder readiness</li>
+<li>Recents thumbnail &amp; capture privacy shield</li>
+<li>Restore Creations &amp; Made-for-You archive</li>
+<li>Safe Delete &amp; Cloud-Sync 2-tap warning guard</li>
+<li>Smart 4K upload cap, grace window &amp; power guard</li>
+<li>Spoof Pixel device profile</li>
+<li>Storage hygiene, cache &amp; screenshot auto-expiry</li>
+<li>Timeline folder filter &amp; filename EXIF date restorer</li>
+<li>TV Cast 2-tap guard &amp; double-back exit</li>
+<li>Video speed, loop, autoplay &amp; grid preview guard</li>
+<li>Viewer brightness, OLED night dimmer &amp; Ultra HDR SDR</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
 | [260750](https://github.com/nullcpy/archive/releases/tag/260750) | 2026-12-14 | `8.3.0.1035852144` | APK: [all](https://github.com/nullcpy/archive/releases/download/260750/google-photos-k4z3x0r-v8.3.0.1035852144-all.apk) |
 
 ## AkashSriram

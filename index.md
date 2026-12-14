@@ -12,7 +12,7 @@ Every build NullForge has published, kept permanently. For the newest versions a
 |---|---|---:|
 | [aCalendar](https://nullcpy.github.io/archive/apps/acalendar/) | <time datetime="2026-11-27T00:52:03Z" data-relative>2026-11-27</time> | 6 |
 | [AccuWeather](https://nullcpy.github.io/archive/apps/accuweather/) | <time datetime="2026-10-28T18:46:43Z" data-relative>2026-10-28</time> | 8 |
-| [Action Notch](https://nullcpy.github.io/archive/apps/actionnotch/) | <time datetime="2026-12-14T15:16:21Z" data-relative>2026-12-14</time> | 1 |
+| [Action Notch](https://nullcpy.github.io/archive/apps/actionnotch/) | <time datetime="2026-12-14T22:15:05Z" data-relative>2026-12-14</time> | 1 |
 | [AdGuard](https://nullcpy.github.io/archive/apps/adguard/) | <time datetime="2026-10-28T18:46:43Z" data-relative>2026-10-28</time> | 9 |
 | [Adobe Scan](https://nullcpy.github.io/archive/apps/adobescan/) | <time datetime="2026-10-28T18:46:43Z" data-relative>2026-10-28</time> | 10 |
 | [Advanced Download Manager](https://nullcpy.github.io/archive/apps/advanceddownloadmanager/) | <time datetime="2026-11-01T14:43:11Z" data-relative>2026-11-01</time> | 3 |
@@ -28,13 +28,13 @@ Every build NullForge has published, kept permanently. For the newest versions a
 | [Beta Maniac](https://nullcpy.github.io/archive/apps/betamaniac/) | <time datetime="2026-10-28T18:46:43Z" data-relative>2026-10-28</time> | 5 |
 | [Block Blast](https://nullcpy.github.io/archive/apps/blockblast/) | <time datetime="2026-12-03T15:53:50Z" data-relative>2026-12-03</time> | 13 |
 | [Bluetooth Keyboard & Mouse](https://nullcpy.github.io/archive/apps/bluetoothkeyboardmouse/) | <time datetime="2026-10-28T18:46:43Z" data-relative>2026-10-28</time> | 6 |
-| [Boost For Reddit](https://nullcpy.github.io/archive/apps/boostforreddit/) | <time datetime="2026-12-14T14:56:11Z" data-relative>2026-12-14</time> | 20 |
+| [Boost For Reddit](https://nullcpy.github.io/archive/apps/boostforreddit/) | <time datetime="2026-12-14T21:47:53Z" data-relative>2026-12-14</time> | 21 |
 | [Brave Browser](https://nullcpy.github.io/archive/apps/bravebrowser/) | <time datetime="2026-12-04T17:22:31Z" data-relative>2026-12-04</time> | 27 |
 | [ByAir](https://nullcpy.github.io/archive/apps/byair/) | <time datetime="2026-12-01T16:19:52Z" data-relative>2026-12-01</time> | 9 |
 | [Calm](https://nullcpy.github.io/archive/apps/calm/) | <time datetime="2026-10-28T18:46:43Z" data-relative>2026-10-28</time> | 5 |
 | [Calorie Counter](https://nullcpy.github.io/archive/apps/caloriecounter/) | <time datetime="2026-12-11T01:37:11Z" data-relative>2026-12-11</time> | 14 |
 | [CapCut](https://nullcpy.github.io/archive/apps/capcut/) | <time datetime="2026-11-28T14:04:14Z" data-relative>2026-11-28</time> | 9 |
-| [Chess.com](https://nullcpy.github.io/archive/apps/chesscom/) | <time datetime="2026-12-12T20:20:40Z" data-relative>2026-12-12</time> | 52 |
+| [Chess.com](https://nullcpy.github.io/archive/apps/chesscom/) | <time datetime="2026-12-12T20:20:40Z" data-relative>2026-12-12</time> | 53 |
 | [Citymapper](https://nullcpy.github.io/archive/apps/citymapper/) | <time datetime="2026-10-28T18:46:43Z" data-relative>2026-10-28</time> | 3 |
 | [Cloudflare WARP](https://nullcpy.github.io/archive/apps/cloudflarewarp/) | <time datetime="2026-10-28T18:46:43Z" data-relative>2026-10-28</time> | 11 |
 | [Discord](https://nullcpy.github.io/archive/apps/discord/) | <time datetime="2026-12-11T01:37:11Z" data-relative>2026-12-11</time> | 152 |
@@ -49,7 +49,7 @@ Every build NullForge has published, kept permanently. For the newest versions a
 | [Google Keyboard](https://nullcpy.github.io/archive/apps/googlekeyboard/) | <time datetime="2026-12-14T00:01:08Z" data-relative>2026-12-14</time> | 353 |
 | [Google Maps](https://nullcpy.github.io/archive/apps/googlemaps/) | <time datetime="2026-11-30T21:32:35Z" data-relative>2026-11-30</time> | 391 |
 | [Google Phone](https://nullcpy.github.io/archive/apps/googlephone/) | <time datetime="2026-12-08T20:35:35Z" data-relative>2026-12-08</time> | 9 |
-| [Google Photos](https://nullcpy.github.io/archive/apps/googlephotos/) | <time datetime="2026-12-14T15:16:21Z" data-relative>2026-12-14</time> | 398 |
+| [Google Photos](https://nullcpy.github.io/archive/apps/googlephotos/) | <time datetime="2026-12-14T22:15:05Z" data-relative>2026-12-14</time> | 398 |
 | [Google Recorder](https://nullcpy.github.io/archive/apps/googlerecorder/) | <time datetime="2026-10-24T09:35:38Z" data-relative>2026-10-24</time> | 7 |
 | [HBO Max](https://nullcpy.github.io/archive/apps/hbomax/) | <time datetime="2026-12-14T04:18:34Z" data-relative>2026-12-14</time> | 37 |
 | [Hermit](https://nullcpy.github.io/archive/apps/hermit/) | <time datetime="2026-11-15T19:20:49Z" data-relative>2026-11-15</time> | 4 |
@@ -57,7 +57,7 @@ Every build NullForge has published, kept permanently. For the newest versions a
 | [Image & Video Date Fixer](https://nullcpy.github.io/archive/apps/imagevideodatefixer/) | <time datetime="2026-12-14T15:16:21Z" data-relative>2026-12-14</time> | 1 |
 | [IMDb](https://nullcpy.github.io/archive/apps/imdb/) | <time datetime="2026-11-21T20:10:57Z" data-relative>2026-11-21</time> | 6 |
 | [Inshorts](https://nullcpy.github.io/archive/apps/inshorts/) | <time datetime="2026-11-28T07:43:14Z" data-relative>2026-11-28</time> | 9 |
-| [Instagram](https://nullcpy.github.io/archive/apps/instagram/) | <time datetime="2026-12-13T23:56:03Z" data-relative>2026-12-13</time> | 397 |
+| [Instagram](https://nullcpy.github.io/archive/apps/instagram/) | <time datetime="2026-12-14T22:15:05Z" data-relative>2026-12-14</time> | 397 |
 | [Internet Speed Meter Lite](https://nullcpy.github.io/archive/apps/internetspeedmeterlite/) | <time datetime="2026-12-13T19:56:20Z" data-relative>2026-12-13</time> | 36 |
 | [JioHotstar](https://nullcpy.github.io/archive/apps/jiohotstar/) | <time datetime="2026-11-17T11:40:20Z" data-relative>2026-11-17</time> | 3 |
 | [Kick](https://nullcpy.github.io/archive/apps/kick/) | <time datetime="2026-12-12T01:37:40Z" data-relative>2026-12-12</time> | 39 |
@@ -100,7 +100,7 @@ Every build NullForge has published, kept permanently. For the newest versions a
 | [Ridmik Keyboard](https://nullcpy.github.io/archive/apps/ridmikkeyboard/) | <time datetime="2026-12-10T20:38:10Z" data-relative>2026-12-10</time> | 10 |
 | [Rumble](https://nullcpy.github.io/archive/apps/rumble/) | <time datetime="2026-12-12T01:37:40Z" data-relative>2026-12-12</time> | 26 |
 | [Samsung Browser](https://nullcpy.github.io/archive/apps/samsungbrowser/) | <time datetime="2026-12-13T19:56:20Z" data-relative>2026-12-13</time> | 23 |
-| [Samsung Gallery](https://nullcpy.github.io/archive/apps/samsunggallery/) | <time datetime="2026-12-14T15:16:21Z" data-relative>2026-12-14</time> | 1 |
+| [Samsung Gallery](https://nullcpy.github.io/archive/apps/samsunggallery/) | <time datetime="2026-12-14T22:15:05Z" data-relative>2026-12-14</time> | 1 |
 | [Send Files to TV](https://nullcpy.github.io/archive/apps/sendfilestotv/) | <time datetime="2026-10-28T18:46:43Z" data-relative>2026-10-28</time> | 7 |
 | [Showly](https://nullcpy.github.io/archive/apps/showly/) | <time datetime="2026-12-13T19:56:20Z" data-relative>2026-12-13</time> | 133 |
 | [Sofascore](https://nullcpy.github.io/archive/apps/sofascore/) | <time datetime="2026-12-04T17:22:31Z" data-relative>2026-12-04</time> | 31 |
