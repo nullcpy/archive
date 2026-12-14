@@ -8,7 +8,7 @@ Every build NullForge has published, kept permanently. For the newest versions a
 |---|---|---:|
 | [aCalendar](https://github.com/nullcpy/archive/blob/main/apps/acalendar/README.md) | <time datetime="2026-11-27T00:52:03Z" data-relative>2026-11-27</time> | 6 |
 | [AccuWeather](https://github.com/nullcpy/archive/blob/main/apps/accuweather/README.md) | <time datetime="2026-10-28T18:46:43Z" data-relative>2026-10-28</time> | 8 |
-| [Action Notch](https://github.com/nullcpy/archive/blob/main/apps/actionnotch/README.md) | <time datetime="2026-12-14T15:16:21Z" data-relative>2026-12-14</time> | 1 |
+| [Action Notch](https://github.com/nullcpy/archive/blob/main/apps/actionnotch/README.md) | <time datetime="2026-12-14T22:15:05Z" data-relative>2026-12-14</time> | 1 |
 | [AdGuard](https://github.com/nullcpy/archive/blob/main/apps/adguard/README.md) | <time datetime="2026-10-28T18:46:43Z" data-relative>2026-10-28</time> | 9 |
 | [Adobe Scan](https://github.com/nullcpy/archive/blob/main/apps/adobescan/README.md) | <time datetime="2026-10-28T18:46:43Z" data-relative>2026-10-28</time> | 10 |
 | [Advanced Download Manager](https://github.com/nullcpy/archive/blob/main/apps/advanceddownloadmanager/README.md) | <time datetime="2026-11-01T14:43:11Z" data-relative>2026-11-01</time> | 3 |
@@ -24,13 +24,13 @@ Every build NullForge has published, kept permanently. For the newest versions a
 | [Beta Maniac](https://github.com/nullcpy/archive/blob/main/apps/betamaniac/README.md) | <time datetime="2026-10-28T18:46:43Z" data-relative>2026-10-28</time> | 5 |
 | [Block Blast](https://github.com/nullcpy/archive/blob/main/apps/blockblast/README.md) | <time datetime="2026-12-03T15:53:50Z" data-relative>2026-12-03</time> | 13 |
 | [Bluetooth Keyboard & Mouse](https://github.com/nullcpy/archive/blob/main/apps/bluetoothkeyboardmouse/README.md) | <time datetime="2026-10-28T18:46:43Z" data-relative>2026-10-28</time> | 6 |
-| [Boost For Reddit](https://github.com/nullcpy/archive/blob/main/apps/boostforreddit/README.md) | <time datetime="2026-12-14T14:56:11Z" data-relative>2026-12-14</time> | 20 |
+| [Boost For Reddit](https://github.com/nullcpy/archive/blob/main/apps/boostforreddit/README.md) | <time datetime="2026-12-14T21:47:53Z" data-relative>2026-12-14</time> | 21 |
 | [Brave Browser](https://github.com/nullcpy/archive/blob/main/apps/bravebrowser/README.md) | <time datetime="2026-12-04T17:22:31Z" data-relative>2026-12-04</time> | 27 |
 | [ByAir](https://github.com/nullcpy/archive/blob/main/apps/byair/README.md) | <time datetime="2026-12-01T16:19:52Z" data-relative>2026-12-01</time> | 9 |
 | [Calm](https://github.com/nullcpy/archive/blob/main/apps/calm/README.md) | <time datetime="2026-10-28T18:46:43Z" data-relative>2026-10-28</time> | 5 |
 | [Calorie Counter](https://github.com/nullcpy/archive/blob/main/apps/caloriecounter/README.md) | <time datetime="2026-12-11T01:37:11Z" data-relative>2026-12-11</time> | 14 |
 | [CapCut](https://github.com/nullcpy/archive/blob/main/apps/capcut/README.md) | <time datetime="2026-11-28T14:04:14Z" data-relative>2026-11-28</time> | 9 |
-| [Chess.com](https://github.com/nullcpy/archive/blob/main/apps/chesscom/README.md) | <time datetime="2026-12-12T20:20:40Z" data-relative>2026-12-12</time> | 52 |
+| [Chess.com](https://github.com/nullcpy/archive/blob/main/apps/chesscom/README.md) | <time datetime="2026-12-12T20:20:40Z" data-relative>2026-12-12</time> | 53 |
 | [Citymapper](https://github.com/nullcpy/archive/blob/main/apps/citymapper/README.md) | <time datetime="2026-10-28T18:46:43Z" data-relative>2026-10-28</time> | 3 |
 | [Cloudflare WARP](https://github.com/nullcpy/archive/blob/main/apps/cloudflarewarp/README.md) | <time datetime="2026-10-28T18:46:43Z" data-relative>2026-10-28</time> | 11 |
 | [Discord](https://github.com/nullcpy/archive/blob/main/apps/discord/README.md) | <time datetime="2026-12-11T01:37:11Z" data-relative>2026-12-11</time> | 152 |
@@ -45,7 +45,7 @@ Every build NullForge has published, kept permanently. For the newest versions a
 | [Google Keyboard](https://github.com/nullcpy/archive/blob/main/apps/googlekeyboard/README.md) | <time datetime="2026-12-14T00:01:08Z" data-relative>2026-12-14</time> | 353 |
 | [Google Maps](https://github.com/nullcpy/archive/blob/main/apps/googlemaps/README.md) | <time datetime="2026-11-30T21:32:35Z" data-relative>2026-11-30</time> | 391 |
 | [Google Phone](https://github.com/nullcpy/archive/blob/main/apps/googlephone/README.md) | <time datetime="2026-12-08T20:35:35Z" data-relative>2026-12-08</time> | 9 |
-| [Google Photos](https://github.com/nullcpy/archive/blob/main/apps/googlephotos/README.md) | <time datetime="2026-12-14T15:16:21Z" data-relative>2026-12-14</time> | 398 |
+| [Google Photos](https://github.com/nullcpy/archive/blob/main/apps/googlephotos/README.md) | <time datetime="2026-12-14T22:15:05Z" data-relative>2026-12-14</time> | 398 |
 | [Google Recorder](https://github.com/nullcpy/archive/blob/main/apps/googlerecorder/README.md) | <time datetime="2026-10-24T09:35:38Z" data-relative>2026-10-24</time> | 7 |
 | [HBO Max](https://github.com/nullcpy/archive/blob/main/apps/hbomax/README.md) | <time datetime="2026-12-14T04:18:34Z" data-relative>2026-12-14</time> | 37 |
 | [Hermit](https://github.com/nullcpy/archive/blob/main/apps/hermit/README.md) | <time datetime="2026-11-15T19:20:49Z" data-relative>2026-11-15</time> | 4 |
@@ -53,7 +53,7 @@ Every build NullForge has published, kept permanently. For the newest versions a
 | [Image & Video Date Fixer](https://github.com/nullcpy/archive/blob/main/apps/imagevideodatefixer/README.md) | <time datetime="2026-12-14T15:16:21Z" data-relative>2026-12-14</time> | 1 |
 | [IMDb](https://github.com/nullcpy/archive/blob/main/apps/imdb/README.md) | <time datetime="2026-11-21T20:10:57Z" data-relative>2026-11-21</time> | 6 |
 | [Inshorts](https://github.com/nullcpy/archive/blob/main/apps/inshorts/README.md) | <time datetime="2026-11-28T07:43:14Z" data-relative>2026-11-28</time> | 9 |
-| [Instagram](https://github.com/nullcpy/archive/blob/main/apps/instagram/README.md) | <time datetime="2026-12-13T23:56:03Z" data-relative>2026-12-13</time> | 397 |
+| [Instagram](https://github.com/nullcpy/archive/blob/main/apps/instagram/README.md) | <time datetime="2026-12-14T22:15:05Z" data-relative>2026-12-14</time> | 397 |
 | [Internet Speed Meter Lite](https://github.com/nullcpy/archive/blob/main/apps/internetspeedmeterlite/README.md) | <time datetime="2026-12-13T19:56:20Z" data-relative>2026-12-13</time> | 36 |
 | [JioHotstar](https://github.com/nullcpy/archive/blob/main/apps/jiohotstar/README.md) | <time datetime="2026-11-17T11:40:20Z" data-relative>2026-11-17</time> | 3 |
 | [Kick](https://github.com/nullcpy/archive/blob/main/apps/kick/README.md) | <time datetime="2026-12-12T01:37:40Z" data-relative>2026-12-12</time> | 39 |
@@ -96,7 +96,7 @@ Every build NullForge has published, kept permanently. For the newest versions a
 | [Ridmik Keyboard](https://github.com/nullcpy/archive/blob/main/apps/ridmikkeyboard/README.md) | <time datetime="2026-12-10T20:38:10Z" data-relative>2026-12-10</time> | 10 |
 | [Rumble](https://github.com/nullcpy/archive/blob/main/apps/rumble/README.md) | <time datetime="2026-12-12T01:37:40Z" data-relative>2026-12-12</time> | 26 |
 | [Samsung Browser](https://github.com/nullcpy/archive/blob/main/apps/samsungbrowser/README.md) | <time datetime="2026-12-13T19:56:20Z" data-relative>2026-12-13</time> | 23 |
-| [Samsung Gallery](https://github.com/nullcpy/archive/blob/main/apps/samsunggallery/README.md) | <time datetime="2026-12-14T15:16:21Z" data-relative>2026-12-14</time> | 1 |
+| [Samsung Gallery](https://github.com/nullcpy/archive/blob/main/apps/samsunggallery/README.md) | <time datetime="2026-12-14T22:15:05Z" data-relative>2026-12-14</time> | 1 |
 | [Send Files to TV](https://github.com/nullcpy/archive/blob/main/apps/sendfilestotv/README.md) | <time datetime="2026-10-28T18:46:43Z" data-relative>2026-10-28</time> | 7 |
 | [Showly](https://github.com/nullcpy/archive/blob/main/apps/showly/README.md) | <time datetime="2026-12-13T19:56:20Z" data-relative>2026-12-13</time> | 133 |
 | [Sofascore](https://github.com/nullcpy/archive/blob/main/apps/sofascore/README.md) | <time datetime="2026-12-04T17:22:31Z" data-relative>2026-12-04</time> | 31 |
