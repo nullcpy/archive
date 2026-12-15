@@ -8,7 +8,7 @@ title: "Google Photos"
 
 ### Standard
 
-<details><summary><b>Applied patches: 32</b> . 2 build(s)</summary>
+<details><summary><b>Applied patches: 32</b> . 3 build(s)</summary>
 <ul>
 <li>120Hz gallery refresh &amp; keep viewer awake</li>
 <li>AMOLED pure black dark theme</li>
@@ -47,6 +47,7 @@ title: "Google Photos"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260755](https://github.com/nullcpy/archive/releases/tag/260755) | 2026-12-15 | `8.3.0.1035852144` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260755/google-photos-k4z3x0r-v8.3.0.1035852144-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260755/google-photos-k4z3x0r-v8.3.0.1035852144-arm-v7a.apk) |
 | [260753](https://github.com/nullcpy/archive/releases/tag/260753) | 2026-12-15 | `8.3.0.1035852144` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260753/google-photos-k4z3x0r-v8.3.0.1035852144-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260753/google-photos-k4z3x0r-v8.3.0.1035852144-arm-v7a.apk) |
 | [260752](https://github.com/nullcpy/archive/releases/tag/260752) | 2026-12-14 | `8.3.0.1035852144` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260752/google-photos-k4z3x0r-v8.3.0.1035852144-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260752/google-photos-k4z3x0r-v8.3.0.1035852144-arm-v7a.apk) |
 

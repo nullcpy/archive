@@ -8,7 +8,7 @@ title: "Facer Watch Faces"
 
 ### Standard
 
-<details><summary><b>Applied patches: 13</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 13</b> . 2 build(s)</summary>
 <ul>
 <li>Dark mode</li>
 <li>Disable analytics</li>
@@ -28,5 +28,6 @@ title: "Facer Watch Faces"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260755](https://github.com/nullcpy/archive/releases/tag/260755) | 2026-12-15 | `7.0.85_11173083_mobile_receiver.phone` | APK: [all](https://github.com/nullcpy/archive/releases/download/260755/facer-watch-faces-amfakh-v7.0.85_11173083_mobile_receiver.phone-all.apk) |
 | [260750](https://github.com/nullcpy/archive/releases/tag/260750) | 2026-12-14 | `7.0.83_11172773_mobile_receiver.phone` | APK: [all](https://github.com/nullcpy/archive/releases/download/260750/facer-watch-faces-amfakh-v7.0.83_11172773_mobile_receiver.phone-all.apk) |
 
