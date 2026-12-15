@@ -8,7 +8,7 @@ title: "LinkedIn"
 
 ### Standard
 
-<details><summary><b>Applied patches: 20</b> . 7 build(s)</summary>
+<details><summary><b>Applied patches: 20</b> . 8 build(s)</summary>
 <ul>
 <li>Anonymous profile viewing</li>
 <li>Block tracking</li>
@@ -35,6 +35,7 @@ title: "LinkedIn"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260759](https://github.com/nullcpy/archive/releases/tag/260759) | 2026-12-15 | `4.1.1283` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260759/linkedin-lokesh-v4.1.1283-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260759/linkedin-lokesh-v4.1.1283-arm-v7a.apk) |
 | [260737](https://github.com/nullcpy/archive/releases/tag/260737) | 2026-12-13 | `4.1.1283` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260737/linkedin-lokesh-v4.1.1283-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260737/linkedin-lokesh-v4.1.1283-arm-v7a.apk) |
 | [260687](https://github.com/nullcpy/archive/releases/tag/260687) | 2026-12-06 | `4.1.1280` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260687/linkedin-lokesh-v4.1.1280-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260687/linkedin-lokesh-v4.1.1280-arm-v7a.apk) |
 | [260675](https://github.com/nullcpy/archive/releases/tag/260675) | 2026-12-04 | `4.1.1276` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260675/linkedin-lokesh-v4.1.1276-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260675/linkedin-lokesh-v4.1.1276-arm-v7a.apk) |
