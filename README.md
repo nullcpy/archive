@@ -36,7 +36,7 @@ Every build NullForge has published, kept permanently. For the newest versions a
 | [Discord](https://github.com/nullcpy/archive/blob/main/apps/discord/README.md) | <time datetime="2026-12-11T01:37:11Z" data-relative>2026-12-11</time> | 152 |
 | [Disney+](https://github.com/nullcpy/archive/blob/main/apps/disney/README.md) | <time datetime="2026-12-01T03:29:52Z" data-relative>2026-12-01</time> | 6 |
 | [Duolingo](https://github.com/nullcpy/archive/blob/main/apps/duolingo/README.md) | <time datetime="2026-12-08T05:21:42Z" data-relative>2026-12-08</time> | 13 |
-| [Facebook](https://github.com/nullcpy/archive/blob/main/apps/facebook/README.md) | <time datetime="2026-12-13T06:40:32Z" data-relative>2026-12-13</time> | 204 |
+| [Facebook](https://github.com/nullcpy/archive/blob/main/apps/facebook/README.md) | <time datetime="2026-12-15T15:03:22Z" data-relative>2026-12-15</time> | 204 |
 | [Facer Watch Faces](https://github.com/nullcpy/archive/blob/main/apps/facerwatchfaces/README.md) | <time datetime="2026-12-15T10:43:25Z" data-relative>2026-12-15</time> | 2 |
 | [FairEmail](https://github.com/nullcpy/archive/blob/main/apps/fairemail/README.md) | <time datetime="2026-12-15T05:20:39Z" data-relative>2026-12-15</time> | 16 |
 | [Firsty](https://github.com/nullcpy/archive/blob/main/apps/firsty/README.md) | <time datetime="2026-12-01T03:29:52Z" data-relative>2026-12-01</time> | 2 |
