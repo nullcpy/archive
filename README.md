@@ -43,7 +43,7 @@ Every build NullForge has published, kept permanently. For the newest versions a
 | [Firsty](https://github.com/nullcpy/archive/blob/main/apps/firsty/README.md) | <time datetime="2026-12-01T03:29:52Z" data-relative>2026-12-01</time> | 2 |
 | [FolderSync](https://github.com/nullcpy/archive/blob/main/apps/foldersync/README.md) | <time datetime="2026-12-01T23:36:41Z" data-relative>2026-12-01</time> | 14 |
 | [Gmail](https://github.com/nullcpy/archive/blob/main/apps/gmail/README.md) | <time datetime="2026-11-30T21:32:35Z" data-relative>2026-11-30</time> | 8 |
-| [Google Keyboard](https://github.com/nullcpy/archive/blob/main/apps/googlekeyboard/README.md) | <time datetime="2026-12-14T00:01:08Z" data-relative>2026-12-14</time> | 357 |
+| [Google Keyboard](https://github.com/nullcpy/archive/blob/main/apps/googlekeyboard/README.md) | <time datetime="2026-12-14T00:01:08Z" data-relative>2026-12-14</time> | 358 |
 | [Google Maps](https://github.com/nullcpy/archive/blob/main/apps/googlemaps/README.md) | <time datetime="2026-11-30T21:32:35Z" data-relative>2026-11-30</time> | 391 |
 | [Google Phone](https://github.com/nullcpy/archive/blob/main/apps/googlephone/README.md) | <time datetime="2026-12-08T20:35:35Z" data-relative>2026-12-08</time> | 9 |
 | [Google Photos](https://github.com/nullcpy/archive/blob/main/apps/googlephotos/README.md) | <time datetime="2026-12-16T19:09:04Z" data-relative>2026-12-16</time> | 424 |
@@ -99,7 +99,7 @@ Every build NullForge has published, kept permanently. For the newest versions a
 | [Samsung Browser](https://github.com/nullcpy/archive/blob/main/apps/samsungbrowser/README.md) | <time datetime="2026-12-13T19:56:20Z" data-relative>2026-12-13</time> | 26 |
 | [Samsung Gallery](https://github.com/nullcpy/archive/blob/main/apps/samsunggallery/README.md) | <time datetime="2026-12-14T22:15:05Z" data-relative>2026-12-14</time> | 1 |
 | [Send Files to TV](https://github.com/nullcpy/archive/blob/main/apps/sendfilestotv/README.md) | <time datetime="2026-12-16T19:09:04Z" data-relative>2026-12-16</time> | 9 |
-| [Showly](https://github.com/nullcpy/archive/blob/main/apps/showly/README.md) | <time datetime="2026-12-16T09:43:04Z" data-relative>2026-12-16</time> | 142 |
+| [Showly](https://github.com/nullcpy/archive/blob/main/apps/showly/README.md) | <time datetime="2026-12-16T09:43:04Z" data-relative>2026-12-16</time> | 143 |
 | [Sofascore](https://github.com/nullcpy/archive/blob/main/apps/sofascore/README.md) | <time datetime="2026-12-15T05:20:39Z" data-relative>2026-12-15</time> | 35 |
 | [Sony Music](https://github.com/nullcpy/archive/blob/main/apps/sonymusic/README.md) | <time datetime="2026-11-27T08:25:45Z" data-relative>2026-11-27</time> | 10 |
 | [SoundCloud](https://github.com/nullcpy/archive/blob/main/apps/soundcloud/README.md) | <time datetime="2026-12-11T01:37:11Z" data-relative>2026-12-11</time> | 11 |
@@ -113,14 +113,14 @@ Every build NullForge has published, kept permanently. For the newest versions a
 | [Telegram](https://github.com/nullcpy/archive/blob/main/apps/telegram/README.md) | <time datetime="2026-12-16T19:09:04Z" data-relative>2026-12-16</time> | 95 |
 | [TeraBox](https://github.com/nullcpy/archive/blob/main/apps/terabox/README.md) | <time datetime="2026-12-16T09:43:04Z" data-relative>2026-12-16</time> | 203 |
 | [Termius](https://github.com/nullcpy/archive/blob/main/apps/termius/README.md) | <time datetime="2026-12-16T19:09:04Z" data-relative>2026-12-16</time> | 8 |
-| [The Weather Channel](https://github.com/nullcpy/archive/blob/main/apps/theweatherchannel/README.md) | <time datetime="2026-12-16T19:09:04Z" data-relative>2026-12-16</time> | 7 |
+| [The Weather Channel](https://github.com/nullcpy/archive/blob/main/apps/theweatherchannel/README.md) | <time datetime="2026-12-16T19:09:04Z" data-relative>2026-12-16</time> | 9 |
 | [Threads](https://github.com/nullcpy/archive/blob/main/apps/threads/README.md) | <time datetime="2026-12-13T08:34:31Z" data-relative>2026-12-13</time> | 21 |
 | [TickTick](https://github.com/nullcpy/archive/blob/main/apps/ticktick/README.md) | <time datetime="2026-11-01T12:03:18Z" data-relative>2026-11-01</time> | 2 |
 | [TikTok](https://github.com/nullcpy/archive/blob/main/apps/tiktok/README.md) | <time datetime="2026-12-13T13:33:22Z" data-relative>2026-12-13</time> | 175 |
 | [TikTok Lite](https://github.com/nullcpy/archive/blob/main/apps/tiktoklite/README.md) | <time datetime="2026-11-01T20:12:22Z" data-relative>2026-11-01</time> | 22 |
 | [TradingView](https://github.com/nullcpy/archive/blob/main/apps/tradingview/README.md) | <time datetime="2026-12-16T09:43:04Z" data-relative>2026-12-16</time> | 5 |
 | [trakt.TV](https://github.com/nullcpy/archive/blob/main/apps/trakttv/README.md) | <time datetime="2026-12-16T15:45:52Z" data-relative>2026-12-16</time> | 26 |
-| [Truecaller](https://github.com/nullcpy/archive/blob/main/apps/truecaller/README.md) | <time datetime="2026-12-16T21:33:54Z" data-relative>2026-12-16</time> | 352 |
+| [Truecaller](https://github.com/nullcpy/archive/blob/main/apps/truecaller/README.md) | <time datetime="2026-12-16T23:16:34Z" data-relative>2026-12-16</time> | 356 |
 | [Tubi](https://github.com/nullcpy/archive/blob/main/apps/tubi/README.md) | <time datetime="2026-12-01T03:29:52Z" data-relative>2026-12-01</time> | 5 |
 | [Twitch](https://github.com/nullcpy/archive/blob/main/apps/twitch/README.md) | <time datetime="2026-12-16T03:51:40Z" data-relative>2026-12-16</time> | 80 |
 | [Twitter](https://github.com/nullcpy/archive/blob/main/apps/twitter/README.md) | <time datetime="2026-12-13T23:56:03Z" data-relative>2026-12-13</time> | 497 |
@@ -135,7 +135,7 @@ Every build NullForge has published, kept permanently. For the newest versions a
 | [X-plore File Manager](https://github.com/nullcpy/archive/blob/main/apps/xplorefilemanager/README.md) | <time datetime="2026-12-13T19:56:20Z" data-relative>2026-12-13</time> | 19 |
 | [Xiaomi Recorder](https://github.com/nullcpy/archive/blob/main/apps/xiaomirecorder/README.md) | <time datetime="2026-11-27T08:25:45Z" data-relative>2026-11-27</time> | 6 |
 | [Xiaomi Screen Recorder](https://github.com/nullcpy/archive/blob/main/apps/xiaomiscreenrecorder/README.md) | <time datetime="2026-11-03T04:49:32Z" data-relative>2026-11-03</time> | 1 |
-| [YouTube](https://github.com/nullcpy/archive/blob/main/apps/youtube/README.md) | <time datetime="2026-12-16T21:42:13Z" data-relative>2026-12-16</time> | 1.9k |
+| [YouTube](https://github.com/nullcpy/archive/blob/main/apps/youtube/README.md) | <time datetime="2026-12-16T21:42:13Z" data-relative>2026-12-16</time> | 2k |
 | [YouTube Music](https://github.com/nullcpy/archive/blob/main/apps/youtubemusic/README.md) | <time datetime="2026-12-16T21:42:13Z" data-relative>2026-12-16</time> | 1.5k |
 | [Yuka - Food & Cosmetic Scanner](https://github.com/nullcpy/archive/blob/main/apps/yukafoodcosmeticscanner/README.md) | <time datetime="2026-12-13T19:56:20Z" data-relative>2026-12-13</time> | 7 |
 | [Zalo](https://github.com/nullcpy/archive/blob/main/apps/zalo/README.md) | <time datetime="2026-11-20T07:07:43Z" data-relative>2026-11-20</time> | 37 |
