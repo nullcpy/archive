@@ -8,6 +8,18 @@ title: "Web Video Cast"
 
 ### Standard
 
+<details><summary><b>Applied patches: 3</b> . 1 build(s)</summary>
+<ul>
+<li>Disable PairIP license check</li>
+<li>Hide subscription error banner</li>
+<li>Unlock premium</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260764](https://github.com/nullcpy/archive/releases/tag/260764) | 2026-12-16 | `6.1.0` | APK: [all](https://github.com/nullcpy/archive/releases/download/260764/web-video-cast-mwbra130-v6.1.0-all.apk) |
+
 <details><summary><b>Applied patches: 5</b> . 2 build(s)</summary>
 <ul>
 <li>Bypass PairIP application checks</li>
