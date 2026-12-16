@@ -1,5 +1,33 @@
 # Telegram
 
+## rushiranpise
+
+### Google Play
+
+<details><summary><b>Applied patches: 14</b> . 2 build(s)</summary>
+<ul>
+<li>Anti-delete messages</li>
+<li>Anti-disappearing media</li>
+<li>Anti-screenshot notification</li>
+<li>Bypass channel restrictions</li>
+<li>Bypass content restrictions</li>
+<li>Bypass integrity check</li>
+<li>Disable auto-update</li>
+<li>Disable channel switching</li>
+<li>Download speed boost</li>
+<li>Hide typing indicator</li>
+<li>Remove ads</li>
+<li>Unlock Premium</li>
+<li>Use normal paste</li>
+<li>Voice to music</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260768](https://github.com/nullcpy/archive/releases/tag/260768) | 2026-12-16 | `12.10.1` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260768/telegram-rushiranpise-google-play-v12.10.1-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260768/telegram-rushiranpise-google-play-v12.10.1-arm-v7a.apk) |
+| [260401](https://github.com/nullcpy/archive/releases/tag/260401) | 2026-10-28 | `12.10.1` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260401/telegram-rushiranpise-google-play-v12.10.1-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260401/telegram-rushiranpise-google-play-v12.10.1-arm-v7a.apk) |
+
 ## HushTelegram
 
 ### FOSS
@@ -507,31 +535,4 @@
 | [260421](https://github.com/nullcpy/archive/releases/tag/260421) | 2026-10-30 | `13.1.1` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260421/telegram-hushtelegram-google-play-v13.1.1-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260421/telegram-hushtelegram-google-play-v13.1.1-arm-v7a.apk) |
 | [260396](https://github.com/nullcpy/archive/releases/tag/260396) | 2026-10-27 | `13.1.1` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260396/telegram-hushtelegram-google-play-v13.1.1-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260396/telegram-hushtelegram-google-play-v13.1.1-arm-v7a.apk) |
 | [260352](https://github.com/nullcpy/archive/releases/tag/260352) | 2026-10-23 | `13.1.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260352/telegram-hushtelegram-google-play-v13.1.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260352/telegram-hushtelegram-google-play-v13.1.0-arm-v7a.apk) |
-
-## rushiranpise
-
-### Google Play
-
-<details><summary><b>Applied patches: 14</b> . 1 build(s)</summary>
-<ul>
-<li>Anti-delete messages</li>
-<li>Anti-disappearing media</li>
-<li>Anti-screenshot notification</li>
-<li>Bypass channel restrictions</li>
-<li>Bypass content restrictions</li>
-<li>Bypass integrity check</li>
-<li>Disable auto-update</li>
-<li>Disable channel switching</li>
-<li>Download speed boost</li>
-<li>Hide typing indicator</li>
-<li>Remove ads</li>
-<li>Unlock Premium</li>
-<li>Use normal paste</li>
-<li>Voice to music</li>
-</ul>
-</details>
-
-| Build | Date | Version | Download |
-|---|---|---|---|
-| [260401](https://github.com/nullcpy/archive/releases/tag/260401) | 2026-10-28 | `12.10.1` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260401/telegram-rushiranpise-google-play-v12.10.1-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260401/telegram-rushiranpise-google-play-v12.10.1-arm-v7a.apk) |
 

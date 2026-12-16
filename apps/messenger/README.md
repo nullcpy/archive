@@ -1,5 +1,27 @@
 # Messenger
 
+## rushiranpise
+
+### Standard
+
+<details><summary><b>Applied patches: 8</b> . 2 build(s)</summary>
+<ul>
+<li>Allow screen capture</li>
+<li>Block screenshot detection</li>
+<li>Change package name</li>
+<li>Disable media transcoding</li>
+<li>Disable typing indicator</li>
+<li>Enable chat heads</li>
+<li>Hide inbox ads</li>
+<li>Open links externally</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260768](https://github.com/nullcpy/archive/releases/tag/260768) | 2026-12-16 | `576.0.0.47.92` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260768/messenger-rushiranpise-v576.0.0.47.92-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260768/messenger-rushiranpise-v576.0.0.47.92-arm-v7a.apk) |
+| [260401](https://github.com/nullcpy/archive/releases/tag/260401) | 2026-10-28 | `576.0.0.47.92` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260401/messenger-rushiranpise-v576.0.0.47.92-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260401/messenger-rushiranpise-v576.0.0.47.92-arm-v7a.apk) |
+
 ## HushMessenger
 
 ### Standard
@@ -516,25 +538,4 @@
 | [260408](https://github.com/nullcpy/archive/releases/tag/260408) | 2026-10-29 | `573.0.0.44.88` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260408/messenger-devanced-v573.0.0.44.88-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260408/messenger-devanced-v573.0.0.44.88-arm-v7a.apk) |
 | [260402](https://github.com/nullcpy/archive/releases/tag/260402) | 2026-10-28 | `573.0.0.44.88` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260402/messenger-devanced-v573.0.0.44.88-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260402/messenger-devanced-v573.0.0.44.88-arm-v7a.apk) |
 | [260359](https://github.com/nullcpy/archive/releases/tag/260359) | 2026-10-24 | `573.0.0.44.88` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260359/messenger-devanced-v573.0.0.44.88-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260359/messenger-devanced-v573.0.0.44.88-arm-v7a.apk) |
-
-## rushiranpise
-
-### Standard
-
-<details><summary><b>Applied patches: 8</b> . 1 build(s)</summary>
-<ul>
-<li>Allow screen capture</li>
-<li>Block screenshot detection</li>
-<li>Change package name</li>
-<li>Disable media transcoding</li>
-<li>Disable typing indicator</li>
-<li>Enable chat heads</li>
-<li>Hide inbox ads</li>
-<li>Open links externally</li>
-</ul>
-</details>
-
-| Build | Date | Version | Download |
-|---|---|---|---|
-| [260401](https://github.com/nullcpy/archive/releases/tag/260401) | 2026-10-28 | `576.0.0.47.92` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260401/messenger-rushiranpise-v576.0.0.47.92-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260401/messenger-rushiranpise-v576.0.0.47.92-arm-v7a.apk) |
 
