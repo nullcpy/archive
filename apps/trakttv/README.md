@@ -1,5 +1,21 @@
 # trakt.TV
 
+## Proteus
+
+### Standard
+
+<details><summary><b>Applied patches: 1</b> . 3 build(s)</summary>
+<ul>
+<li>Unlock VIP</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260767](https://github.com/nullcpy/archive/releases/tag/260767) | 2026-12-16 | `3.26.1` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260767/trakt-tv-proteus-v3.26.1-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260767/trakt-tv-proteus-v3.26.1-arm-v7a.apk) |
+| [260551](https://github.com/nullcpy/archive/releases/tag/260551) | 2026-11-16 | `3.26.1` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260551/trakt-tv-proteus-v3.26.1-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260551/trakt-tv-proteus-v3.26.1-arm-v7a.apk) |
+| [260521](https://github.com/nullcpy/archive/releases/tag/260521) | 2026-11-13 | `3.26.1` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260521/trakt-tv-proteus-v3.26.1-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260521/trakt-tv-proteus-v3.26.1-arm-v7a.apk) |
+
 ## hyzor
 
 ### Standard
@@ -42,19 +58,4 @@
 | Build | Date | Version | Download |
 |---|---|---|---|
 | [260679](https://github.com/nullcpy/archive/releases/tag/260679) | 2026-12-05 | `3.19.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260679/trakt-tv-imxeren-v3.19.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260679/trakt-tv-imxeren-v3.19.0-arm-v7a.apk) |
-
-## Proteus
-
-### Standard
-
-<details><summary><b>Applied patches: 1</b> . 2 build(s)</summary>
-<ul>
-<li>Unlock VIP</li>
-</ul>
-</details>
-
-| Build | Date | Version | Download |
-|---|---|---|---|
-| [260551](https://github.com/nullcpy/archive/releases/tag/260551) | 2026-11-16 | `3.26.1` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260551/trakt-tv-proteus-v3.26.1-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260551/trakt-tv-proteus-v3.26.1-arm-v7a.apk) |
-| [260521](https://github.com/nullcpy/archive/releases/tag/260521) | 2026-11-13 | `3.26.1` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260521/trakt-tv-proteus-v3.26.1-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260521/trakt-tv-proteus-v3.26.1-arm-v7a.apk) |
 
