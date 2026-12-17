@@ -25,7 +25,7 @@ Every build NullForge has published, kept permanently. For the newest versions a
 | [Beta Maniac](https://github.com/nullcpy/archive/blob/main/apps/betamaniac/README.md) | <time datetime="2026-12-16T19:09:04Z" data-relative>2026-12-16</time> |
 | [Block Blast](https://github.com/nullcpy/archive/blob/main/apps/blockblast/README.md) | <time datetime="2026-12-03T15:53:50Z" data-relative>2026-12-03</time> |
 | [Bluetooth Keyboard & Mouse](https://github.com/nullcpy/archive/blob/main/apps/bluetoothkeyboardmouse/README.md) | <time datetime="2026-12-16T19:09:04Z" data-relative>2026-12-16</time> |
-| [Boost For Reddit](https://github.com/nullcpy/archive/blob/main/apps/boostforreddit/README.md) | <time datetime="2026-12-14T21:47:53Z" data-relative>2026-12-14</time> |
+| [Boost For Reddit](https://github.com/nullcpy/archive/blob/main/apps/boostforreddit/README.md) | <time datetime="2026-12-17T11:35:08Z" data-relative>2026-12-17</time> |
 | [Brave Browser](https://github.com/nullcpy/archive/blob/main/apps/bravebrowser/README.md) | <time datetime="2026-12-15T05:20:39Z" data-relative>2026-12-15</time> |
 | [ByAir](https://github.com/nullcpy/archive/blob/main/apps/byair/README.md) | <time datetime="2026-12-01T16:19:52Z" data-relative>2026-12-01</time> |
 | [Calm](https://github.com/nullcpy/archive/blob/main/apps/calm/README.md) | <time datetime="2026-12-16T19:09:04Z" data-relative>2026-12-16</time> |
@@ -60,7 +60,7 @@ Every build NullForge has published, kept permanently. For the newest versions a
 | [Kick](https://github.com/nullcpy/archive/blob/main/apps/kick/README.md) | <time datetime="2026-12-12T01:37:40Z" data-relative>2026-12-12</time> |
 | [KWGT](https://github.com/nullcpy/archive/blob/main/apps/kwgt/README.md) | <time datetime="2026-12-14T15:16:21Z" data-relative>2026-12-14</time> |
 | [Letterboxd](https://github.com/nullcpy/archive/blob/main/apps/letterboxd/README.md) | <time datetime="2026-11-26T08:25:03Z" data-relative>2026-11-26</time> |
-| [LinkedIn](https://github.com/nullcpy/archive/blob/main/apps/linkedin/README.md) | <time datetime="2026-12-15T19:47:11Z" data-relative>2026-12-15</time> |
+| [LinkedIn](https://github.com/nullcpy/archive/blob/main/apps/linkedin/README.md) | <time datetime="2026-12-17T11:35:08Z" data-relative>2026-12-17</time> |
 | [MacroDroid](https://github.com/nullcpy/archive/blob/main/apps/macrodroid/README.md) | <time datetime="2026-12-16T19:09:04Z" data-relative>2026-12-16</time> |
 | [Messenger](https://github.com/nullcpy/archive/blob/main/apps/messenger/README.md) | <time datetime="2026-12-16T19:09:04Z" data-relative>2026-12-16</time> |
 | [Microsoft Edge](https://github.com/nullcpy/archive/blob/main/apps/microsoftedge/README.md) | <time datetime="2026-11-14T06:29:13Z" data-relative>2026-11-14</time> |
@@ -92,7 +92,7 @@ Every build NullForge has published, kept permanently. For the newest versions a
 | [Quranify](https://github.com/nullcpy/archive/blob/main/apps/quranify/README.md) | <time datetime="2026-12-13T19:56:20Z" data-relative>2026-12-13</time> |
 | [RAR](https://github.com/nullcpy/archive/blob/main/apps/rar/README.md) | <time datetime="2026-12-16T19:09:04Z" data-relative>2026-12-16</time> |
 | [ReadEra](https://github.com/nullcpy/archive/blob/main/apps/readera/README.md) | <time datetime="2026-12-16T09:43:04Z" data-relative>2026-12-16</time> |
-| [Reddit](https://github.com/nullcpy/archive/blob/main/apps/reddit/README.md) | <time datetime="2026-12-16T09:23:01Z" data-relative>2026-12-16</time> |
+| [Reddit](https://github.com/nullcpy/archive/blob/main/apps/reddit/README.md) | <time datetime="2026-12-17T11:29:27Z" data-relative>2026-12-17</time> |
 | [Remote for Android TV](https://github.com/nullcpy/archive/blob/main/apps/remoteforandroidtv/README.md) | <time datetime="2026-12-01T23:36:41Z" data-relative>2026-12-01</time> |
 | [Ridmik Keyboard](https://github.com/nullcpy/archive/blob/main/apps/ridmikkeyboard/README.md) | <time datetime="2026-12-10T20:38:10Z" data-relative>2026-12-10</time> |
 | [Rumble](https://github.com/nullcpy/archive/blob/main/apps/rumble/README.md) | <time datetime="2026-12-12T01:37:40Z" data-relative>2026-12-12</time> |
@@ -136,7 +136,7 @@ Every build NullForge has published, kept permanently. For the newest versions a
 | [X-plore File Manager](https://github.com/nullcpy/archive/blob/main/apps/xplorefilemanager/README.md) | <time datetime="2026-12-13T19:56:20Z" data-relative>2026-12-13</time> |
 | [Xiaomi Recorder](https://github.com/nullcpy/archive/blob/main/apps/xiaomirecorder/README.md) | <time datetime="2026-11-27T08:25:45Z" data-relative>2026-11-27</time> |
 | [Xiaomi Screen Recorder](https://github.com/nullcpy/archive/blob/main/apps/xiaomiscreenrecorder/README.md) | <time datetime="2026-11-03T04:49:32Z" data-relative>2026-11-03</time> |
-| [YouTube](https://github.com/nullcpy/archive/blob/main/apps/youtube/README.md) | <time datetime="2026-12-16T21:42:13Z" data-relative>2026-12-16</time> |
-| [YouTube Music](https://github.com/nullcpy/archive/blob/main/apps/youtubemusic/README.md) | <time datetime="2026-12-16T21:42:13Z" data-relative>2026-12-16</time> |
+| [YouTube](https://github.com/nullcpy/archive/blob/main/apps/youtube/README.md) | <time datetime="2026-12-17T11:29:27Z" data-relative>2026-12-17</time> |
+| [YouTube Music](https://github.com/nullcpy/archive/blob/main/apps/youtubemusic/README.md) | <time datetime="2026-12-17T11:29:27Z" data-relative>2026-12-17</time> |
 | [Yuka - Food & Cosmetic Scanner](https://github.com/nullcpy/archive/blob/main/apps/yukafoodcosmeticscanner/README.md) | <time datetime="2026-12-13T19:56:20Z" data-relative>2026-12-13</time> |
 | [Zalo](https://github.com/nullcpy/archive/blob/main/apps/zalo/README.md) | <time datetime="2026-11-20T07:07:43Z" data-relative>2026-11-20</time> |
