@@ -1,5 +1,25 @@
 # Twitch
 
+## hooman
+
+### Standard
+
+<details><summary><b>Applied patches: 7</b> . 1 build(s)</summary>
+<ul>
+<li>7TV and BTTV emotes</li>
+<li>Auto claim channel points</li>
+<li>Block live ads</li>
+<li>Fix login</li>
+<li>Fix notifications</li>
+<li>Hide display ads</li>
+<li>Show deleted messages</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260772](https://github.com/nullcpy/archive/releases/tag/260772) | 2026-12-17 | `30.7.2` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260772/twitch-hooman-v30.7.2-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260772/twitch-hooman-v30.7.2-arm-v7a.apk) |
+
 ## ajstrick81
 
 ### Android TV
