@@ -4,7 +4,7 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 15</b> . 6 build(s)</summary>
+<details><summary><b>Applied patches: 15</b> . 7 build(s)</summary>
 <ul>
 <li>AMOLED dark theme</li>
 <li>Custom accent color</li>
@@ -26,6 +26,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260775](https://github.com/nullcpy/archive/releases/tag/260775) | 2026-12-17 | `5.22.3.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260775/proton-vpn-hxreborn-v5.22.3.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260775/proton-vpn-hxreborn-v5.22.3.0-arm-v7a.apk) |
 | [260766](https://github.com/nullcpy/archive/releases/tag/260766) | 2026-12-16 | `5.22.3.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260766/proton-vpn-hxreborn-v5.22.3.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260766/proton-vpn-hxreborn-v5.22.3.0-arm-v7a.apk) |
 | [260753](https://github.com/nullcpy/archive/releases/tag/260753) | 2026-12-15 | `5.22.3.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260753/proton-vpn-hxreborn-v5.22.3.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260753/proton-vpn-hxreborn-v5.22.3.0-arm-v7a.apk) |
 | [260743](https://github.com/nullcpy/archive/releases/tag/260743) | 2026-12-13 | `5.22.3.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260743/proton-vpn-hxreborn-v5.22.3.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260743/proton-vpn-hxreborn-v5.22.3.0-arm-v7a.apk) |

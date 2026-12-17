@@ -4,7 +4,7 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 2</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 2</b> . 2 build(s)</summary>
 <ul>
 <li>GmsCore support</li>
 <li>Unlock Pro</li>
@@ -13,5 +13,6 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260775](https://github.com/nullcpy/archive/releases/tag/260775) | 2026-12-17 | `3.82b621115` | APK: [all](https://github.com/nullcpy/archive/releases/download/260775/kwgt-hxreborn-v3.82b621115-all.apk) |
 | [260750](https://github.com/nullcpy/archive/releases/tag/260750) | 2026-12-14 | `3.82b621115` | APK: [all](https://github.com/nullcpy/archive/releases/download/260750/kwgt-hxreborn-v3.82b621115-all.apk) |
 

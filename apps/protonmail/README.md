@@ -4,7 +4,7 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 12</b> . 14 build(s)</summary>
+<details><summary><b>Applied patches: 12</b> . 15 build(s)</summary>
 <ul>
 <li>AMOLED dark theme</li>
 <li>Custom accent color</li>
@@ -23,6 +23,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260775](https://github.com/nullcpy/archive/releases/tag/260775) | 2026-12-17 | `7.12.14` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260775/proton-mail-hxreborn-v7.12.14-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260775/proton-mail-hxreborn-v7.12.14-arm-v7a.apk) |
 | [260766](https://github.com/nullcpy/archive/releases/tag/260766) | 2026-12-16 | `7.12.14` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260766/proton-mail-hxreborn-v7.12.14-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260766/proton-mail-hxreborn-v7.12.14-arm-v7a.apk) |
 | [260753](https://github.com/nullcpy/archive/releases/tag/260753) | 2026-12-15 | `7.12.14` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260753/proton-mail-hxreborn-v7.12.14-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260753/proton-mail-hxreborn-v7.12.14-arm-v7a.apk) |
 | [260743](https://github.com/nullcpy/archive/releases/tag/260743) | 2026-12-13 | `7.12.13` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260743/proton-mail-hxreborn-v7.12.13-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260743/proton-mail-hxreborn-v7.12.13-arm-v7a.apk) |
@@ -133,20 +134,6 @@
 | Build | Date | Version | Download |
 |---|---|---|---|
 | [260585](https://github.com/nullcpy/archive/releases/tag/260585) | 2026-11-21 | `7.12.1` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260585/proton-mail-dhrubonai-v7.12.1-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260585/proton-mail-dhrubonai-v7.12.1-arm-v7a.apk) |
-
-<details><summary><b>Applied patches: 5</b> . 1 build(s)</summary>
-<ul>
-<li>AMOLED dark theme</li>
-<li>Hide upgrade upselling</li>
-<li>Remove 'Sent from' signature</li>
-<li>Remove free accounts limit</li>
-<li>Unlock custom time picker</li>
-</ul>
-</details>
-
-| Build | Date | Version | Download |
-|---|---|---|---|
-| [260372](https://github.com/nullcpy/archive/releases/tag/260372) | 2026-10-25 | `7.11.5` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260372/proton-mail-dhrubonai-v7.11.5-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260372/proton-mail-dhrubonai-v7.11.5-arm-v7a.apk) |
 
 [older builds →](https://github.com/nullcpy/archive/blob/main/apps/protonmail/2.md)
 
