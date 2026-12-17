@@ -8,7 +8,7 @@ title: "AliExpress"
 
 ### Standard
 
-<details><summary><b>Applied patches: 14</b> . 3 build(s)</summary>
+<details><summary><b>Applied patches: 14</b> . 4 build(s)</summary>
 <ul>
 <li>Claim GoGo Match check-in</li>
 <li>Collect daily coins</li>
@@ -29,6 +29,7 @@ title: "AliExpress"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260775](https://github.com/nullcpy/archive/releases/tag/260775) | 2026-12-17 | `8.180.6` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260775/aliexpress-hxreborn-v8.180.6-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260775/aliexpress-hxreborn-v8.180.6-arm-v7a.apk) |
 | [260766](https://github.com/nullcpy/archive/releases/tag/260766) | 2026-12-16 | `8.180.6` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260766/aliexpress-hxreborn-v8.180.6-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260766/aliexpress-hxreborn-v8.180.6-arm-v7a.apk) |
 | [260753](https://github.com/nullcpy/archive/releases/tag/260753) | 2026-12-15 | `8.180.6` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260753/aliexpress-hxreborn-v8.180.6-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260753/aliexpress-hxreborn-v8.180.6-arm-v7a.apk) |
 | [260743](https://github.com/nullcpy/archive/releases/tag/260743) | 2026-12-13 | `8.180.6` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260743/aliexpress-hxreborn-v8.180.6-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260743/aliexpress-hxreborn-v8.180.6-arm-v7a.apk) |

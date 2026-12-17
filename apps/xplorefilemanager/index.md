@@ -8,7 +8,7 @@ title: "X-plore File Manager"
 
 ### Standard
 
-<details><summary><b>Applied patches: 1</b> . 7 build(s)</summary>
+<details><summary><b>Applied patches: 1</b> . 8 build(s)</summary>
 <ul>
 <li>Unlock premium</li>
 </ul>
@@ -16,6 +16,7 @@ title: "X-plore File Manager"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260775](https://github.com/nullcpy/archive/releases/tag/260775) | 2026-12-17 | `4.54.00` | APK: [all](https://github.com/nullcpy/archive/releases/download/260775/x-plore-file-manager-hxreborn-v4.54.00-all.apk) |
 | [260743](https://github.com/nullcpy/archive/releases/tag/260743) | 2026-12-13 | `4.54.00` | APK: [all](https://github.com/nullcpy/archive/releases/download/260743/x-plore-file-manager-hxreborn-v4.54.00-all.apk) |
 | [260687](https://github.com/nullcpy/archive/releases/tag/260687) | 2026-12-06 | `4.54.00` | APK: [all](https://github.com/nullcpy/archive/releases/download/260687/x-plore-file-manager-hxreborn-v4.54.00-all.apk) |
 | [260662](https://github.com/nullcpy/archive/releases/tag/260662) | 2026-12-02 | `4.54.00` | APK: [all](https://github.com/nullcpy/archive/releases/download/260662/x-plore-file-manager-hxreborn-v4.54.00-all.apk) |

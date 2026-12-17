@@ -4,6 +4,24 @@ title: "Proton Mail"
 
 # Proton Mail
 
+## dhrubonai
+
+### Standard
+
+<details><summary><b>Applied patches: 5</b> . 1 build(s)</summary>
+<ul>
+<li>AMOLED dark theme</li>
+<li>Hide upgrade upselling</li>
+<li>Remove 'Sent from' signature</li>
+<li>Remove free accounts limit</li>
+<li>Unlock custom time picker</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260372](https://github.com/nullcpy/archive/releases/tag/260372) | 2026-10-25 | `7.11.5` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260372/proton-mail-dhrubonai-v7.11.5-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260372/proton-mail-dhrubonai-v7.11.5-arm-v7a.apk) |
+
 ## SatanMerde
 
 ### Standard

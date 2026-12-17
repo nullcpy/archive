@@ -8,7 +8,7 @@ title: "Showly"
 
 ### Standard
 
-<details><summary><b>Applied patches: 4</b> . 3 build(s)</summary>
+<details><summary><b>Applied patches: 4</b> . 4 build(s)</summary>
 <ul>
 <li>AMOLED dark theme</li>
 <li>Disable analytics</li>
@@ -19,6 +19,7 @@ title: "Showly"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260775](https://github.com/nullcpy/archive/releases/tag/260775) | 2026-12-17 | `3.73.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260775/showly-hxreborn-v3.73.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260775/showly-hxreborn-v3.73.0-arm-v7a.apk) |
 | [260766](https://github.com/nullcpy/archive/releases/tag/260766) | 2026-12-16 | `3.73.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260766/showly-hxreborn-v3.73.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260766/showly-hxreborn-v3.73.0-arm-v7a.apk) |
 | [260753](https://github.com/nullcpy/archive/releases/tag/260753) | 2026-12-15 | `3.73.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260753/showly-hxreborn-v3.73.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260753/showly-hxreborn-v3.73.0-arm-v7a.apk) |
 | [260743](https://github.com/nullcpy/archive/releases/tag/260743) | 2026-12-13 | `3.73.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260743/showly-hxreborn-v3.73.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260743/showly-hxreborn-v3.73.0-arm-v7a.apk) |
