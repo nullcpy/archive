@@ -4,6 +4,34 @@ title: "Brave Browser"
 
 # Brave Browser
 
+## dh6k
+
+### Beta
+
+<details><summary><b>Applied patches: 2</b> . 1 build(s)</summary>
+<ul>
+<li>Brave Origin</li>
+<li>Brave Startup Performance Optimization</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260786](https://github.com/nullcpy/archive/releases/tag/260786) | 2026-12-18 | `1.103.51` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260786/brave-browser-dh6k-beta-v1.103.51-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260786/brave-browser-dh6k-beta-v1.103.51-arm-v7a.apk) |
+
+### Nightly
+
+<details><summary><b>Applied patches: 2</b> . 1 build(s)</summary>
+<ul>
+<li>Brave Origin</li>
+<li>Brave Startup Performance Optimization</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260786](https://github.com/nullcpy/archive/releases/tag/260786) | 2026-12-18 | `1.104.6` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260786/brave-browser-dh6k-nightly-v1.104.6-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260786/brave-browser-dh6k-nightly-v1.104.6-arm-v7a.apk) |
+
 ## kveld9
 
 ### Standard
