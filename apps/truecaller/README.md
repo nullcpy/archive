@@ -4,7 +4,7 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 45</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 45</b> . 2 build(s)</summary>
 <ul>
 <li>Disable ads</li>
 <li>Disable auto-launch</li>
@@ -56,6 +56,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260783](https://github.com/nullcpy/archive/releases/tag/260783) 🧪 | 2026-12-18 | `26.49.9` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260783/truecaller-heval99-v26.49.9-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260783/truecaller-heval99-v26.49.9-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260783/truecaller-heval99-module-v26.49.9-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260783/truecaller-heval99-module-v26.49.9-arm-v7a.zip) |
 | [260781](https://github.com/nullcpy/archive/releases/tag/260781) 🧪 | 2026-12-18 | `26.49.9` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260781/truecaller-heval99-v26.49.9-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260781/truecaller-heval99-v26.49.9-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260781/truecaller-heval99-module-v26.49.9-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260781/truecaller-heval99-module-v26.49.9-arm-v7a.zip) |
 
 <details><summary><b>Applied patches: 44</b> . 2 build(s)</summary>
