@@ -10,6 +10,56 @@ title: "Google Maps"
 
 #### MicroG
 
+<details><summary><b>Applied patches: 33</b> . 9 build(s)</summary>
+<ul>
+<li>120 refresh rate</li>
+<li>Account sheet cleanup</li>
+<li>Add microG-RE support</li>
+<li>Any media app</li>
+<li>Avoid Flock cameras</li>
+<li>Better offline maps</li>
+<li>Black theme</li>
+<li>Blue pin</li>
+<li>Bypass Play Services checks</li>
+<li>Change app name</li>
+<li>Change package name</li>
+<li>Customization screen</li>
+<li>Flock cameras</li>
+<li>Follow playing media</li>
+<li>Hide ads and clutter</li>
+<li>Legacy icon</li>
+<li>Light map</li>
+<li>Location provider toggle</li>
+<li>Map region</li>
+<li>Media panel can be closed</li>
+<li>Offline saved places</li>
+<li>Power saving mode</li>
+<li>Proxy</li>
+<li>Rectangle shapes</li>
+<li>Remove permissions</li>
+<li>Remove sign-in prompts</li>
+<li>Remove telemetry</li>
+<li>Review counts in navigation search</li>
+<li>Speed cameras</li>
+<li>Speeding chime</li>
+<li>Trim account menu</li>
+<li>Waze alerts</li>
+<li>Zoom controls in navigation</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260784](https://github.com/nullcpy/archive/releases/tag/260784) | 2026-12-18 | `26.44.06.1006895251` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260784/google-maps-bearinmindcat-ungoogled-microg-v26.44.06.1006895251-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260784/google-maps-bearinmindcat-ungoogled-microg-v26.44.06.1006895251-arm-v7a.apk) |
+| [260652](https://github.com/nullcpy/archive/releases/tag/260652) | 2026-11-30 | `26.44.06.1006895251` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260652/google-maps-bearinmindcat-ungoogled-microg-v26.44.06.1006895251-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260652/google-maps-bearinmindcat-ungoogled-microg-v26.44.06.1006895251-arm-v7a.apk) |
+| [260628](https://github.com/nullcpy/archive/releases/tag/260628) | 2026-11-27 | `26.44.06.1006895251` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260628/google-maps-bearinmindcat-ungoogled-microg-v26.44.06.1006895251-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260628/google-maps-bearinmindcat-ungoogled-microg-v26.44.06.1006895251-arm-v7a.apk) |
+| [260626](https://github.com/nullcpy/archive/releases/tag/260626) | 2026-11-27 | `26.44.06.1006895251` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260626/google-maps-bearinmindcat-ungoogled-microg-v26.44.06.1006895251-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260626/google-maps-bearinmindcat-ungoogled-microg-v26.44.06.1006895251-arm-v7a.apk) |
+| [260548](https://github.com/nullcpy/archive/releases/tag/260548) | 2026-11-16 | `26.44.06.1006895251` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260548/google-maps-bearinmindcat-ungoogled-microg-v26.44.06.1006895251-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260548/google-maps-bearinmindcat-ungoogled-microg-v26.44.06.1006895251-arm-v7a.apk) |
+| [260544](https://github.com/nullcpy/archive/releases/tag/260544) | 2026-11-15 | `26.44.06.1006895251` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260544/google-maps-bearinmindcat-ungoogled-microg-v26.44.06.1006895251-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260544/google-maps-bearinmindcat-ungoogled-microg-v26.44.06.1006895251-arm-v7a.apk) |
+| [260543](https://github.com/nullcpy/archive/releases/tag/260543) | 2026-11-15 | `26.44.06.1006895251` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260543/google-maps-bearinmindcat-ungoogled-microg-v26.44.06.1006895251-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260543/google-maps-bearinmindcat-ungoogled-microg-v26.44.06.1006895251-arm-v7a.apk) |
+| [260537](https://github.com/nullcpy/archive/releases/tag/260537) | 2026-11-15 | `26.36.04.973607363` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260537/google-maps-bearinmindcat-ungoogled-microg-v26.36.04.973607363-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260537/google-maps-bearinmindcat-ungoogled-microg-v26.36.04.973607363-arm-v7a.apk) |
+| [260529](https://github.com/nullcpy/archive/releases/tag/260529) | 2026-11-14 | `26.36.04.973607363` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260529/google-maps-bearinmindcat-ungoogled-microg-v26.36.04.973607363-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260529/google-maps-bearinmindcat-ungoogled-microg-v26.36.04.973607363-arm-v7a.apk) |
+
 <details><summary><b>Applied patches: 31</b> . 2 build(s)</summary>
 <ul>
 <li>120 refresh rate</li>

@@ -8,7 +8,7 @@ title: "Samsung Gallery"
 
 ### Standard
 
-<details><summary><b>Applied patches: 5</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 5</b> . 2 build(s)</summary>
 <ul>
 <li>Disable telemetry</li>
 <li>Enable non-One UI ROM support</li>
@@ -20,6 +20,7 @@ title: "Samsung Gallery"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260784](https://github.com/nullcpy/archive/releases/tag/260784) | 2026-12-18 | `15.9.01.7` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260784/samsung-gallery-bearinmindcat-v15.9.01.7-arm64-v8a.apk) |
 | [260752](https://github.com/nullcpy/archive/releases/tag/260752) | 2026-12-14 | `15.9.01.7` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260752/samsung-gallery-bearinmindcat-v15.9.01.7-arm64-v8a.apk) |
 
 <details><summary><b>Applied patches: 5</b> . 1 build(s)</summary>
