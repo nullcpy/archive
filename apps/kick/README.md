@@ -4,7 +4,7 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 40</b> . 2 build(s)</summary>
+<details><summary><b>Applied patches: 40</b> . 3 build(s)</summary>
 <ul>
 <li>Background audio</li>
 <li>Black theme</li>
@@ -51,6 +51,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260795](https://github.com/nullcpy/archive/releases/tag/260795) | 2026-12-19 | `40.35.11` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260795/kick-lurk-v40.35.11-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260795/kick-lurk-v40.35.11-arm-v7a.apk) |
 | [260793](https://github.com/nullcpy/archive/releases/tag/260793) | 2026-12-19 | `40.35.9` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260793/kick-lurk-v40.35.9-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260793/kick-lurk-v40.35.9-arm-v7a.apk) |
 | [260728](https://github.com/nullcpy/archive/releases/tag/260728) | 2026-12-12 | `40.35.9` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260728/kick-lurk-v40.35.9-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260728/kick-lurk-v40.35.9-arm-v7a.apk) |
 
