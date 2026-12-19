@@ -1,64 +1,10 @@
 # Twitch
 
-## hooman
-
-### Standard
-
-<details><summary><b>Applied patches: 7</b> . 1 build(s)</summary>
-<ul>
-<li>7TV and BTTV emotes</li>
-<li>Auto claim channel points</li>
-<li>Block live ads</li>
-<li>Fix login</li>
-<li>Fix notifications</li>
-<li>Hide display ads</li>
-<li>Show deleted messages</li>
-</ul>
-</details>
-
-| Build | Date | Version | Download |
-|---|---|---|---|
-| [260772](https://github.com/nullcpy/archive/releases/tag/260772) | 2026-12-17 | `30.7.2` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260772/twitch-hooman-v30.7.2-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260772/twitch-hooman-v30.7.2-arm-v7a.apk) |
-
-## ajstrick81
-
-### Android TV
-
-<details><summary><b>Applied patches: 1</b> . 21 build(s)</summary>
-<ul>
-<li>Block TV ads</li>
-</ul>
-</details>
-
-| Build | Date | Version | Download |
-|---|---|---|---|
-| [260763](https://github.com/nullcpy/archive/releases/tag/260763) | 2026-12-16 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260763/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
-| [260747](https://github.com/nullcpy/archive/releases/tag/260747) | 2026-12-14 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260747/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
-| [260743](https://github.com/nullcpy/archive/releases/tag/260743) | 2026-12-13 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260743/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
-| [260737](https://github.com/nullcpy/archive/releases/tag/260737) | 2026-12-13 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260737/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
-| [260730](https://github.com/nullcpy/archive/releases/tag/260730) | 2026-12-12 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260730/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
-| [260715](https://github.com/nullcpy/archive/releases/tag/260715) | 2026-12-09 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260715/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
-| [260703](https://github.com/nullcpy/archive/releases/tag/260703) | 2026-12-08 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260703/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
-| [260658](https://github.com/nullcpy/archive/releases/tag/260658) | 2026-12-01 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260658/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
-| [260654](https://github.com/nullcpy/archive/releases/tag/260654) | 2026-12-01 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260654/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
-| [260619](https://github.com/nullcpy/archive/releases/tag/260619) | 2026-11-26 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260619/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
-| [260604](https://github.com/nullcpy/archive/releases/tag/260604) | 2026-11-24 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260604/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
-| [260582](https://github.com/nullcpy/archive/releases/tag/260582) | 2026-11-20 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260582/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
-| [260571](https://github.com/nullcpy/archive/releases/tag/260571) | 2026-11-19 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260571/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
-| [260552](https://github.com/nullcpy/archive/releases/tag/260552) | 2026-11-16 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260552/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
-| [260505](https://github.com/nullcpy/archive/releases/tag/260505) | 2026-11-10 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260505/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
-| [260504](https://github.com/nullcpy/archive/releases/tag/260504) | 2026-11-10 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260504/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
-| [260485](https://github.com/nullcpy/archive/releases/tag/260485) | 2026-11-07 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260485/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
-| [260428](https://github.com/nullcpy/archive/releases/tag/260428) | 2026-10-31 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260428/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
-| [260413](https://github.com/nullcpy/archive/releases/tag/260413) | 2026-10-29 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260413/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
-| [260405](https://github.com/nullcpy/archive/releases/tag/260405) | 2026-10-29 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260405/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
-| [260402](https://github.com/nullcpy/archive/releases/tag/260402) | 2026-10-28 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260402/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
-
 ## Lurk
 
 ### Standard
 
-<details><summary><b>Applied patches: 55</b> . 2 build(s)</summary>
+<details><summary><b>Applied patches: 55</b> . 3 build(s)</summary>
 <ul>
 <li>Audio button in picture-in-picture</li>
 <li>Auto-claim channel points</li>
@@ -120,6 +66,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260793](https://github.com/nullcpy/archive/releases/tag/260793) | 2026-12-19 | `32.5.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260793/twitch-lurk-v32.5.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260793/twitch-lurk-v32.5.0-arm-v7a.apk) |
 | [260728](https://github.com/nullcpy/archive/releases/tag/260728) | 2026-12-12 | `32.4.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260728/twitch-lurk-v32.4.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260728/twitch-lurk-v32.4.0-arm-v7a.apk) |
 | [260722](https://github.com/nullcpy/archive/releases/tag/260722) | 2026-12-11 | `32.4.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260722/twitch-lurk-v32.4.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260722/twitch-lurk-v32.4.0-arm-v7a.apk) |
 
@@ -582,4 +529,58 @@
 | [260470](https://github.com/nullcpy/archive/releases/tag/260470) | 2026-11-05 | `31.8.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260470/twitch-lurk-v31.8.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260470/twitch-lurk-v31.8.0-arm-v7a.apk) |
 | [260465](https://github.com/nullcpy/archive/releases/tag/260465) | 2026-11-04 | `31.9.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260465/twitch-lurk-v31.9.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260465/twitch-lurk-v31.9.0-arm-v7a.apk) |
 | [260435](https://github.com/nullcpy/archive/releases/tag/260435) | 2026-11-01 | `31.8.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260435/twitch-lurk-v31.8.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260435/twitch-lurk-v31.8.0-arm-v7a.apk) |
+
+## hooman
+
+### Standard
+
+<details><summary><b>Applied patches: 7</b> . 1 build(s)</summary>
+<ul>
+<li>7TV and BTTV emotes</li>
+<li>Auto claim channel points</li>
+<li>Block live ads</li>
+<li>Fix login</li>
+<li>Fix notifications</li>
+<li>Hide display ads</li>
+<li>Show deleted messages</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260772](https://github.com/nullcpy/archive/releases/tag/260772) | 2026-12-17 | `30.7.2` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260772/twitch-hooman-v30.7.2-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260772/twitch-hooman-v30.7.2-arm-v7a.apk) |
+
+## ajstrick81
+
+### Android TV
+
+<details><summary><b>Applied patches: 1</b> . 21 build(s)</summary>
+<ul>
+<li>Block TV ads</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260763](https://github.com/nullcpy/archive/releases/tag/260763) | 2026-12-16 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260763/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
+| [260747](https://github.com/nullcpy/archive/releases/tag/260747) | 2026-12-14 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260747/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
+| [260743](https://github.com/nullcpy/archive/releases/tag/260743) | 2026-12-13 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260743/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
+| [260737](https://github.com/nullcpy/archive/releases/tag/260737) | 2026-12-13 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260737/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
+| [260730](https://github.com/nullcpy/archive/releases/tag/260730) | 2026-12-12 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260730/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
+| [260715](https://github.com/nullcpy/archive/releases/tag/260715) | 2026-12-09 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260715/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
+| [260703](https://github.com/nullcpy/archive/releases/tag/260703) | 2026-12-08 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260703/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
+| [260658](https://github.com/nullcpy/archive/releases/tag/260658) | 2026-12-01 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260658/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
+| [260654](https://github.com/nullcpy/archive/releases/tag/260654) | 2026-12-01 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260654/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
+| [260619](https://github.com/nullcpy/archive/releases/tag/260619) | 2026-11-26 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260619/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
+| [260604](https://github.com/nullcpy/archive/releases/tag/260604) | 2026-11-24 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260604/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
+| [260582](https://github.com/nullcpy/archive/releases/tag/260582) | 2026-11-20 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260582/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
+| [260571](https://github.com/nullcpy/archive/releases/tag/260571) | 2026-11-19 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260571/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
+| [260552](https://github.com/nullcpy/archive/releases/tag/260552) | 2026-11-16 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260552/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
+| [260505](https://github.com/nullcpy/archive/releases/tag/260505) | 2026-11-10 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260505/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
+| [260504](https://github.com/nullcpy/archive/releases/tag/260504) | 2026-11-10 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260504/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
+| [260485](https://github.com/nullcpy/archive/releases/tag/260485) | 2026-11-07 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260485/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
+| [260428](https://github.com/nullcpy/archive/releases/tag/260428) | 2026-10-31 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260428/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
+| [260413](https://github.com/nullcpy/archive/releases/tag/260413) | 2026-10-29 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260413/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
+| [260405](https://github.com/nullcpy/archive/releases/tag/260405) | 2026-10-29 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260405/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
+| [260402](https://github.com/nullcpy/archive/releases/tag/260402) | 2026-10-28 | `13.0.0.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260402/twitch-ajstrick81-android-tv-v13.0.0.2-all.apk) |
 

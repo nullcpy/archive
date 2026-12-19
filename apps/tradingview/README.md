@@ -4,6 +4,29 @@
 
 ### Standard
 
+<details><summary><b>Applied patches: 14</b> . 1 build(s)</summary>
+<ul>
+<li>Disable analytics</li>
+<li>Fix Google sign-in</li>
+<li>Floating navigation bar</li>
+<li>Hide ads</li>
+<li>Hide broker UI</li>
+<li>Hide Community tab</li>
+<li>Hide Minds and Ideas tabs</li>
+<li>Hide referral and rating rows</li>
+<li>Hide upgrade promotions</li>
+<li>Hide watchlist bar</li>
+<li>Skip chart tour</li>
+<li>Skip sign-up screen</li>
+<li>Spoof signature</li>
+<li>Unlock chart features</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260793](https://github.com/nullcpy/archive/releases/tag/260793) | 2026-12-19 | `1.20.87.2.1002610` | APK: [all](https://github.com/nullcpy/archive/releases/download/260793/tradingview-hxreborn-v1.20.87.2.1002610-all.apk) |
+
 <details><summary><b>Applied patches: 10</b> . 3 build(s)</summary>
 <ul>
 <li>Disable analytics</li>
