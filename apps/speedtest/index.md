@@ -8,6 +8,18 @@ title: "Speedtest"
 
 ### Standard
 
+<details><summary><b>Applied patches: 3</b> . 1 build(s)</summary>
+<ul>
+<li>AdFree Account</li>
+<li>Disable Logging(analytics)</li>
+<li>Hide Main View Cards</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260792](https://github.com/nullcpy/archive/releases/tag/260792) | 2026-12-19 | `7.1.6` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260792/speedtest-bholeykabhakt-v7.1.6-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260792/speedtest-bholeykabhakt-v7.1.6-arm-v7a.apk) |
+
 <details><summary><b>Applied patches: 2</b> . 3 build(s)</summary>
 <ul>
 <li>AdFree Account</li>
