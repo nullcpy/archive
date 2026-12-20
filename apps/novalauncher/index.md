@@ -8,6 +8,18 @@ title: "Nova Launcher"
 
 ### Standard
 
+<details><summary><b>Applied patches: 3</b> . 1 build(s)</summary>
+<ul>
+<li>Disable telemetry</li>
+<li>Enable Prime</li>
+<li>Remove internet &amp; tracking permissions</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260802](https://github.com/nullcpy/archive/releases/tag/260802) | 2026-12-20 | `90700` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260802/nova-launcher-hyzor-v90700-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260802/nova-launcher-hyzor-v90700-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260802/nova-launcher-hyzor-module-v90700-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260802/nova-launcher-hyzor-module-v90700-arm-v7a.zip) |
+
 <details><summary><b>Applied patches: 2</b> . 3 build(s)</summary>
 <ul>
 <li>Disable telemetry</li>
