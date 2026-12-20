@@ -8,6 +8,20 @@ title: "Brave Browser"
 
 ### Standard
 
+<details><summary><b>Applied patches: 5</b> . 1 build(s)</summary>
+<ul>
+<li>Auto-hide toolbar with accessibility services</li>
+<li>Brave Origin</li>
+<li>Disable ads</li>
+<li>Disable telemetry</li>
+<li>Hide promotional prompts</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260800](https://github.com/nullcpy/archive/releases/tag/260800) | 2026-12-20 | `1.101.67` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260800/brave-browser-heval99-v1.101.67-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260800/brave-browser-heval99-v1.101.67-arm-v7a.apk) |
+
 <details><summary><b>Applied patches: 4</b> . 4 build(s)</summary>
 <ul>
 <li>Brave Origin</li>

@@ -8,7 +8,7 @@ title: "Sofascore"
 
 ### Standard
 
-<details><summary><b>Applied patches: 14</b> . 3 build(s)</summary>
+<details><summary><b>Applied patches: 14</b> . 4 build(s)</summary>
 <ul>
 <li>Block marketing notifications</li>
 <li>Clean shared links</li>
@@ -29,6 +29,7 @@ title: "Sofascore"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260800](https://github.com/nullcpy/archive/releases/tag/260800) | 2026-12-20 | `26.12.07` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260800/sofascore-heval99-v26.12.07-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260800/sofascore-heval99-v26.12.07-arm-v7a.apk) |
 | [260787](https://github.com/nullcpy/archive/releases/tag/260787) | 2026-12-19 | `26.12.07` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260787/sofascore-heval99-v26.12.07-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260787/sofascore-heval99-v26.12.07-arm-v7a.apk) |
 | [260753](https://github.com/nullcpy/archive/releases/tag/260753) | 2026-12-15 | `26.11.30` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260753/sofascore-heval99-v26.11.30-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260753/sofascore-heval99-v26.11.30-arm-v7a.apk) |
 | [260673](https://github.com/nullcpy/archive/releases/tag/260673) | 2026-12-04 | `26.11.23` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260673/sofascore-heval99-v26.11.23-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260673/sofascore-heval99-v26.11.23-arm-v7a.apk) |
