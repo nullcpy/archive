@@ -4,7 +4,7 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 13</b> . 5 build(s)</summary>
+<details><summary><b>Applied patches: 13</b> . 6 build(s)</summary>
 <ul>
 <li>Dark mode</li>
 <li>Disable analytics</li>
@@ -24,6 +24,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260808](https://github.com/nullcpy/archive/releases/tag/260808) | 2026-12-21 | `7.0.85_11173083_mobile_receiver.phone` | APK: [all](https://github.com/nullcpy/archive/releases/download/260808/facer-watch-faces-amfakh-v7.0.85_11173083_mobile_receiver.phone-all.apk) |
 | [260784](https://github.com/nullcpy/archive/releases/tag/260784) | 2026-12-18 | `7.0.85_11173083_mobile_receiver.phone` | APK: [all](https://github.com/nullcpy/archive/releases/download/260784/facer-watch-faces-amfakh-v7.0.85_11173083_mobile_receiver.phone-all.apk) |
 | [260777](https://github.com/nullcpy/archive/releases/tag/260777) | 2026-12-17 | `7.0.85_11173083_mobile_receiver.phone` | APK: [all](https://github.com/nullcpy/archive/releases/download/260777/facer-watch-faces-amfakh-v7.0.85_11173083_mobile_receiver.phone-all.apk) |
 | [260763](https://github.com/nullcpy/archive/releases/tag/260763) | 2026-12-16 | `7.0.85_11173083_mobile_receiver.phone` | APK: [all](https://github.com/nullcpy/archive/releases/download/260763/facer-watch-faces-amfakh-v7.0.85_11173083_mobile_receiver.phone-all.apk) |
