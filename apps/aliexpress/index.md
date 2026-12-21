@@ -8,7 +8,7 @@ title: "AliExpress"
 
 ### Standard
 
-<details><summary><b>Applied patches: 15</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 15</b> . 2 build(s)</summary>
 <ul>
 <li>Claim GoGo Match check-in</li>
 <li>Collect daily coins</li>
@@ -30,6 +30,7 @@ title: "AliExpress"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260807](https://github.com/nullcpy/archive/releases/tag/260807) | 2026-12-21 | `8.180.6` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260807/aliexpress-hxreborn-v8.180.6-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260807/aliexpress-hxreborn-v8.180.6-arm-v7a.apk) |
 | [260793](https://github.com/nullcpy/archive/releases/tag/260793) | 2026-12-19 | `8.180.6` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260793/aliexpress-hxreborn-v8.180.6-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260793/aliexpress-hxreborn-v8.180.6-arm-v7a.apk) |
 
 <details><summary><b>Applied patches: 14</b> . 4 build(s)</summary>

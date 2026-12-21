@@ -8,6 +8,22 @@ title: "Athan"
 
 ### Standard
 
+<details><summary><b>Applied patches: 7</b> . 1 build(s)</summary>
+<ul>
+<li>Dark theme</li>
+<li>Disable tracking</li>
+<li>Hide home promo cards</li>
+<li>Remove ads</li>
+<li>Remove promotions</li>
+<li>Save images to gallery</li>
+<li>Unlock premium</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260807](https://github.com/nullcpy/archive/releases/tag/260807) | 2026-12-21 | `11.0.9` | APK: [all](https://github.com/nullcpy/archive/releases/download/260807/athan-hxreborn-v11.0.9-all.apk) |
+
 <details><summary><b>Applied patches: 6</b> . 9 build(s)</summary>
 <ul>
 <li>Dark theme</li>
