@@ -1,5 +1,23 @@
 # Google Photos
 
+## kasimeka
+
+### Standard
+
+<details><summary><b>Applied patches: 5</b> . 1 build(s)</summary>
+<ul>
+<li>AMOLED dark theme</li>
+<li>GmsCore support</li>
+<li>Storage toolkit</li>
+<li>Timeline folder filter</li>
+<li>Unlimited backup</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260810](https://github.com/nullcpy/archive/releases/tag/260810) | 2026-12-21 | `8.3.0.1032258758` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260810/google-photos-kasimeka-v8.3.0.1032258758-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260810/google-photos-kasimeka-v8.3.0.1032258758-arm-v7a.apk) |
+
 ## k4z3x0r
 
 ### Standard
