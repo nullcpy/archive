@@ -1470,7 +1470,7 @@ title: "YouTube"
 
 ### Experimental
 
-<details><summary><b>Applied patches: 144</b> . 4 build(s)</summary>
+<details><summary><b>Applied patches: 144</b> . 5 build(s)</summary>
 <ul>
 <li>Add to queue</li>
 <li>AI channel filter</li>
@@ -1621,6 +1621,7 @@ title: "YouTube"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260811](https://github.com/nullcpy/archive/releases/tag/260811) 🧪 | 2026-12-21 | `21.50.524` | APK: [all](https://github.com/nullcpy/archive/releases/download/260811/youtube-morphe-experimental-v21.50.524-all.apk) · Module: [all](https://github.com/nullcpy/archive/releases/download/260811/youtube-morphe-experimental-module-v21.50.524-all.zip) |
 | [260809](https://github.com/nullcpy/archive/releases/tag/260809) 🧪 | 2026-12-21 | `21.50.524` | APK: [all](https://github.com/nullcpy/archive/releases/download/260809/youtube-morphe-experimental-v21.50.524-all.apk) · Module: [all](https://github.com/nullcpy/archive/releases/download/260809/youtube-morphe-experimental-module-v21.50.524-all.zip) |
 | [260799](https://github.com/nullcpy/archive/releases/tag/260799) 🧪 | 2026-12-20 | `21.50.524` | APK: [all](https://github.com/nullcpy/archive/releases/download/260799/youtube-morphe-experimental-v21.50.524-all.apk) · Module: [all](https://github.com/nullcpy/archive/releases/download/260799/youtube-morphe-experimental-module-v21.50.524-all.zip) |
 | [260791](https://github.com/nullcpy/archive/releases/tag/260791) 🧪 | 2026-12-19 | `21.50.523` | APK: [all](https://github.com/nullcpy/archive/releases/download/260791/youtube-morphe-experimental-v21.50.523-all.apk) · Module: [all](https://github.com/nullcpy/archive/releases/download/260791/youtube-morphe-experimental-module-v21.50.523-all.zip) |
