@@ -8,7 +8,7 @@ title: "TikTok"
 
 ### Standard
 
-<details><summary><b>Applied patches: 30</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 30</b> . 2 build(s)</summary>
 <ul>
 <li>Allow Screenshots</li>
 <li>Always Show Publish Date</li>
@@ -45,6 +45,7 @@ title: "TikTok"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260820](https://github.com/nullcpy/archive/releases/tag/260820) | 2026-12-22 | `48.3.3` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260820/tiktok-kveld9-v48.3.3-arm64-v8a.apk) |
 | [260782](https://github.com/nullcpy/archive/releases/tag/260782) | 2026-12-18 | `48.1.3` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260782/tiktok-kveld9-v48.1.3-arm64-v8a.apk) |
 
 <details><summary><b>Applied patches: 29</b> . 1 build(s)</summary>

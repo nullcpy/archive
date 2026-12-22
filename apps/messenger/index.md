@@ -4,6 +4,31 @@ title: "Messenger"
 
 # Messenger
 
+## DeVanced
+
+### Standard
+
+<details><summary><b>Applied patches: 7</b> . 6 build(s)</summary>
+<ul>
+<li>Disable typing indicator</li>
+<li>Hide Facebook buttons</li>
+<li>Hide inbox ads</li>
+<li>Hide inbox stories and notes tray</li>
+<li>Hide inbox subtabs</li>
+<li>Open links externally</li>
+<li>Remove Meta AI</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260820](https://github.com/nullcpy/archive/releases/tag/260820) | 2026-12-22 | `586.0.0.55.92` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260820/messenger-devanced-v586.0.0.55.92-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260820/messenger-devanced-v586.0.0.55.92-arm-v7a.apk) |
+| [260465](https://github.com/nullcpy/archive/releases/tag/260465) | 2026-11-04 | `586.0.0.55.92` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260465/messenger-devanced-v586.0.0.55.92-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260465/messenger-devanced-v586.0.0.55.92-arm-v7a.apk) |
+| [260451](https://github.com/nullcpy/archive/releases/tag/260451) | 2026-11-03 | `573.0.0.44.88` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260451/messenger-devanced-v573.0.0.44.88-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260451/messenger-devanced-v573.0.0.44.88-arm-v7a.apk) |
+| [260408](https://github.com/nullcpy/archive/releases/tag/260408) | 2026-10-29 | `573.0.0.44.88` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260408/messenger-devanced-v573.0.0.44.88-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260408/messenger-devanced-v573.0.0.44.88-arm-v7a.apk) |
+| [260402](https://github.com/nullcpy/archive/releases/tag/260402) | 2026-10-28 | `573.0.0.44.88` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260402/messenger-devanced-v573.0.0.44.88-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260402/messenger-devanced-v573.0.0.44.88-arm-v7a.apk) |
+| [260359](https://github.com/nullcpy/archive/releases/tag/260359) | 2026-10-24 | `573.0.0.44.88` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260359/messenger-devanced-v573.0.0.44.88-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260359/messenger-devanced-v573.0.0.44.88-arm-v7a.apk) |
+
 ## rushiranpise
 
 ### Standard
@@ -518,28 +543,4 @@ title: "Messenger"
 | Build | Date | Version | Download |
 |---|---|---|---|
 | [260397](https://github.com/nullcpy/archive/releases/tag/260397) | 2026-10-28 | `584.1.0.61.98` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260397/messenger-hushmessenger-v584.1.0.61.98-arm64-v8a.apk) |
-
-## DeVanced
-
-### Standard
-
-<details><summary><b>Applied patches: 7</b> . 5 build(s)</summary>
-<ul>
-<li>Disable typing indicator</li>
-<li>Hide Facebook buttons</li>
-<li>Hide inbox ads</li>
-<li>Hide inbox stories and notes tray</li>
-<li>Hide inbox subtabs</li>
-<li>Open links externally</li>
-<li>Remove Meta AI</li>
-</ul>
-</details>
-
-| Build | Date | Version | Download |
-|---|---|---|---|
-| [260465](https://github.com/nullcpy/archive/releases/tag/260465) | 2026-11-04 | `586.0.0.55.92` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260465/messenger-devanced-v586.0.0.55.92-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260465/messenger-devanced-v586.0.0.55.92-arm-v7a.apk) |
-| [260451](https://github.com/nullcpy/archive/releases/tag/260451) | 2026-11-03 | `573.0.0.44.88` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260451/messenger-devanced-v573.0.0.44.88-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260451/messenger-devanced-v573.0.0.44.88-arm-v7a.apk) |
-| [260408](https://github.com/nullcpy/archive/releases/tag/260408) | 2026-10-29 | `573.0.0.44.88` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260408/messenger-devanced-v573.0.0.44.88-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260408/messenger-devanced-v573.0.0.44.88-arm-v7a.apk) |
-| [260402](https://github.com/nullcpy/archive/releases/tag/260402) | 2026-10-28 | `573.0.0.44.88` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260402/messenger-devanced-v573.0.0.44.88-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260402/messenger-devanced-v573.0.0.44.88-arm-v7a.apk) |
-| [260359](https://github.com/nullcpy/archive/releases/tag/260359) | 2026-10-24 | `573.0.0.44.88` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260359/messenger-devanced-v573.0.0.44.88-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260359/messenger-devanced-v573.0.0.44.88-arm-v7a.apk) |
 

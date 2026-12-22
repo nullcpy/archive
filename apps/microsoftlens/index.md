@@ -8,7 +8,7 @@ title: "Microsoft Lens"
 
 ### Standard
 
-<details><summary><b>Applied patches: 2</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 2</b> . 2 build(s)</summary>
 <ul>
 <li>Hide OneDrive migration</li>
 <li>Prevent native JVM invalidation</li>
@@ -17,6 +17,7 @@ title: "Microsoft Lens"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260820](https://github.com/nullcpy/archive/releases/tag/260820) | 2026-12-22 | `16.0.19628.20008` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260820/microsoft-lens-devanced-v16.0.19628.20008-arm64-v8a.apk) |
 | [260451](https://github.com/nullcpy/archive/releases/tag/260451) | 2026-11-03 | `16.0.19628.20008` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260451/microsoft-lens-devanced-v16.0.19628.20008-arm64-v8a.apk) |
 
 <details><summary><b>Applied patches: 1</b> . 1 build(s)</summary>
