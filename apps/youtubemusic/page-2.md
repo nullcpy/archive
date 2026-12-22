@@ -421,7 +421,7 @@ title: "YouTube Music"
 
 ### Experimental
 
-<details><summary><b>Applied patches: 75</b> . 3 build(s)</summary>
+<details><summary><b>Applied patches: 75</b> . 4 build(s)</summary>
 <ul>
 <li>A-B loop</li>
 <li>Android Auto</li>
@@ -503,6 +503,7 @@ title: "YouTube Music"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260817](https://github.com/nullcpy/archive/releases/tag/260817) | 2026-12-22 | `9.51.51` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260817/youtube-music-morphe-experimental-v9.51.51-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260817/youtube-music-morphe-experimental-v9.51.51-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260817/youtube-music-morphe-experimental-module-v9.51.51-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260817/youtube-music-morphe-experimental-module-v9.51.51-arm-v7a.zip) |
 | [260815](https://github.com/nullcpy/archive/releases/tag/260815) 🧪 | 2026-12-22 | `9.51.51` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260815/youtube-music-morphe-experimental-v9.51.51-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260815/youtube-music-morphe-experimental-v9.51.51-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260815/youtube-music-morphe-experimental-module-v9.51.51-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260815/youtube-music-morphe-experimental-module-v9.51.51-arm-v7a.zip) |
 | [260811](https://github.com/nullcpy/archive/releases/tag/260811) 🧪 | 2026-12-21 | `9.51.51` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260811/youtube-music-morphe-experimental-v9.51.51-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260811/youtube-music-morphe-experimental-v9.51.51-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260811/youtube-music-morphe-experimental-module-v9.51.51-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260811/youtube-music-morphe-experimental-module-v9.51.51-arm-v7a.zip) |
 | [260809](https://github.com/nullcpy/archive/releases/tag/260809) 🧪 | 2026-12-21 | `9.51.51` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260809/youtube-music-morphe-experimental-v9.51.51-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260809/youtube-music-morphe-experimental-v9.51.51-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260809/youtube-music-morphe-experimental-module-v9.51.51-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260809/youtube-music-morphe-experimental-module-v9.51.51-arm-v7a.zip) |
