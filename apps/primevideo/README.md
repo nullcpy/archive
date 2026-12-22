@@ -4,7 +4,7 @@
 
 ### Android TV
 
-<details><summary><b>Applied patches: 5</b> . 26 build(s)</summary>
+<details><summary><b>Applied patches: 5</b> . 27 build(s)</summary>
 <ul>
 <li>Bundle native ad-strip hook</li>
 <li>Disable auto-updates</li>
@@ -16,6 +16,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260818](https://github.com/nullcpy/archive/releases/tag/260818) | 2026-12-22 | `6.24.7+v16.0.0.332-allAbis` | APK: [arm](https://github.com/nullcpy/archive/releases/download/260818/prime-video-ajstrick81-android-tv-v6.24.7+v16.0.0.332-allAbis-arm-v7a.apk) |
 | [260763](https://github.com/nullcpy/archive/releases/tag/260763) | 2026-12-16 | `6.24.7+v16.0.0.332-allAbis` | APK: [arm](https://github.com/nullcpy/archive/releases/download/260763/prime-video-ajstrick81-android-tv-v6.24.7+v16.0.0.332-allAbis-arm-v7a.apk) |
 | [260747](https://github.com/nullcpy/archive/releases/tag/260747) | 2026-12-14 | `6.24.7+v16.0.0.332-allAbis` | APK: [arm](https://github.com/nullcpy/archive/releases/download/260747/prime-video-ajstrick81-android-tv-v6.24.7+v16.0.0.332-allAbis-arm-v7a.apk) |
 | [260743](https://github.com/nullcpy/archive/releases/tag/260743) | 2026-12-13 | `6.24.7+v16.0.0.332-allAbis` | APK: [arm](https://github.com/nullcpy/archive/releases/download/260743/prime-video-ajstrick81-android-tv-v6.24.7+v16.0.0.332-allAbis-arm-v7a.apk) |

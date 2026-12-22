@@ -4,7 +4,7 @@
 
 ### Android TV
 
-<details><summary><b>Applied patches: 2</b> . 22 build(s)</summary>
+<details><summary><b>Applied patches: 2</b> . 23 build(s)</summary>
 <ul>
 <li>Disable auto-updates</li>
 <li>Skip ads</li>
@@ -13,6 +13,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260818](https://github.com/nullcpy/archive/releases/tag/260818) | 2026-12-22 | `7.10.102` | APK: [all](https://github.com/nullcpy/archive/releases/download/260818/peacock-ajstrick81-android-tv-v7.10.102-all.apk) |
 | [260763](https://github.com/nullcpy/archive/releases/tag/260763) | 2026-12-16 | `7.10.102` | APK: [all](https://github.com/nullcpy/archive/releases/download/260763/peacock-ajstrick81-android-tv-v7.10.102-all.apk) |
 | [260747](https://github.com/nullcpy/archive/releases/tag/260747) | 2026-12-14 | `7.10.102` | APK: [all](https://github.com/nullcpy/archive/releases/download/260747/peacock-ajstrick81-android-tv-v7.10.102-all.apk) |
 | [260743](https://github.com/nullcpy/archive/releases/tag/260743) | 2026-12-13 | `7.10.102` | APK: [all](https://github.com/nullcpy/archive/releases/download/260743/peacock-ajstrick81-android-tv-v7.10.102-all.apk) |
