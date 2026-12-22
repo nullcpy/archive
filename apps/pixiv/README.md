@@ -1,5 +1,22 @@
 # pixiv
 
+## DeVanced
+
+### Standard
+
+<details><summary><b>Applied patches: 2</b> . 3 build(s)</summary>
+<ul>
+<li>Hide ads</li>
+<li>Remove popular search time limit</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260820](https://github.com/nullcpy/archive/releases/tag/260820) | 2026-12-22 | `6.202.1` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260820/pixiv-devanced-v6.202.1-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260820/pixiv-devanced-v6.202.1-arm-v7a.apk) |
+| [260451](https://github.com/nullcpy/archive/releases/tag/260451) | 2026-11-03 | `6.202.1` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260451/pixiv-devanced-v6.202.1-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260451/pixiv-devanced-v6.202.1-arm-v7a.apk) |
+| [260359](https://github.com/nullcpy/archive/releases/tag/260359) | 2026-10-24 | `6.196.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260359/pixiv-devanced-v6.196.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260359/pixiv-devanced-v6.196.0-arm-v7a.apk) |
+
 ## Piracola
 
 ### Standard
@@ -29,20 +46,4 @@
 | [260724](https://github.com/nullcpy/archive/releases/tag/260724) | 2026-12-11 | `6.207.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260724/pixiv-piracola-v6.207.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260724/pixiv-piracola-v6.207.0-arm-v7a.apk) |
 | [260559](https://github.com/nullcpy/archive/releases/tag/260559) | 2026-11-17 | `6.203.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260559/pixiv-piracola-v6.203.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260559/pixiv-piracola-v6.203.0-arm-v7a.apk) |
 | [260521](https://github.com/nullcpy/archive/releases/tag/260521) | 2026-11-13 | `6.203.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260521/pixiv-piracola-v6.203.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260521/pixiv-piracola-v6.203.0-arm-v7a.apk) |
-
-## DeVanced
-
-### Standard
-
-<details><summary><b>Applied patches: 2</b> . 2 build(s)</summary>
-<ul>
-<li>Hide ads</li>
-<li>Remove popular search time limit</li>
-</ul>
-</details>
-
-| Build | Date | Version | Download |
-|---|---|---|---|
-| [260451](https://github.com/nullcpy/archive/releases/tag/260451) | 2026-11-03 | `6.202.1` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260451/pixiv-devanced-v6.202.1-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260451/pixiv-devanced-v6.202.1-arm-v7a.apk) |
-| [260359](https://github.com/nullcpy/archive/releases/tag/260359) | 2026-10-24 | `6.196.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260359/pixiv-devanced-v6.196.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260359/pixiv-devanced-v6.196.0-arm-v7a.apk) |
 
