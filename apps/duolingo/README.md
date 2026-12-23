@@ -4,7 +4,7 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 2</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 2</b> . 2 build(s)</summary>
 <ul>
 <li>Disable tracking</li>
 <li>Enable Premium</li>
@@ -13,6 +13,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260828](https://github.com/nullcpy/archive/releases/tag/260828) | 2026-12-23 | `6.110.2` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260828/duolingo-hyzor-v6.110.2-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260828/duolingo-hyzor-v6.110.2-arm-v7a.apk) |
 | [260703](https://github.com/nullcpy/archive/releases/tag/260703) | 2026-12-08 | `6.107.4` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260703/duolingo-hyzor-v6.107.4-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260703/duolingo-hyzor-v6.107.4-arm-v7a.apk) |
 
 <details><summary><b>Applied patches: 1</b> . 3 build(s)</summary>
