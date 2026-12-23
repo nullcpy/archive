@@ -8,6 +8,84 @@ title: "Twitch"
 
 ### Standard
 
+<details><summary><b>Applied patches: 69</b> . 1 build(s)</summary>
+<ul>
+<li>App font</li>
+<li>Audio button in picture-in-picture</li>
+<li>Audio interruptions</li>
+<li>Auto-claim channel points</li>
+<li>Auto-claim Drops</li>
+<li>Avoid stitched ads</li>
+<li>Background audio</li>
+<li>Black theme</li>
+<li>Block client ads</li>
+<li>Block display ads</li>
+<li>Block update prompts</li>
+<li>Chat appearance</li>
+<li>Chat filters</li>
+<li>Chat overlay</li>
+<li>Chat timestamps</li>
+<li>Clean share links</li>
+<li>Compact chat</li>
+<li>Compact stream info</li>
+<li>Default playback speed</li>
+<li>Disable analytics</li>
+<li>Disable autoplay</li>
+<li>Disable low latency</li>
+<li>Don't save searches</li>
+<li>Double tap to seek</li>
+<li>Download clips</li>
+<li>Emote and badge info</li>
+<li>Fill screen</li>
+<li>Fix notifications</li>
+<li>Fix startup hangs</li>
+<li>Fix web page errors</li>
+<li>Force ExoPlayer</li>
+<li>Force landscape</li>
+<li>Google sign-in</li>
+<li>Guest chat</li>
+<li>Hide chat header and input</li>
+<li>Hide content label</li>
+<li>Hide cookie notice</li>
+<li>Hide follow and notification buttons</li>
+<li>Hide Home's tab row</li>
+<li>Hide shared chat label</li>
+<li>Hide streams</li>
+<li>Highlight first-time chatters</li>
+<li>Hold backspace</li>
+<li>Hold for 2x speed</li>
+<li>Keep Drops banner</li>
+<li>Latency badge</li>
+<li>Lurk icon</li>
+<li>Mute live ads</li>
+<li>Navigation bar</li>
+<li>No automatic feed refresh</li>
+<li>No automatic picture-in-picture</li>
+<li>Player gestures</li>
+<li>Refresh stream</li>
+<li>Reload chat history</li>
+<li>Remember playback speed</li>
+<li>Remove tracking permissions</li>
+<li>Show deleted messages</li>
+<li>Show exact counts</li>
+<li>Sleep timer</li>
+<li>Startup tab</li>
+<li>Stop raid redirects</li>
+<li>Tablet layout</li>
+<li>Tabletop mode</li>
+<li>Third-party badges</li>
+<li>Third-party emotes</li>
+<li>Use native player</li>
+<li>Use the camera cutout area</li>
+<li>VOD chapters</li>
+<li>Watch without signing in</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260825](https://github.com/nullcpy/archive/releases/tag/260825) | 2026-12-23 | `32.5.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260825/twitch-lurk-v32.5.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260825/twitch-lurk-v32.5.0-arm-v7a.apk) |
+
 <details><summary><b>Applied patches: 67</b> . 1 build(s)</summary>
 <ul>
 <li>Audio button in picture-in-picture</li>
