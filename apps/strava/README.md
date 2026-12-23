@@ -4,7 +4,7 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 10</b> . 6 build(s)</summary>
+<details><summary><b>Applied patches: 10</b> . 7 build(s)</summary>
 <ul>
 <li>Add 'Give Kudos' button to 'Group Activity'</li>
 <li>Add activity export</li>
@@ -21,6 +21,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260825](https://github.com/nullcpy/archive/releases/tag/260825) | 2026-12-23 | `477.14` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260825/strava-devanced-v477.14-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260825/strava-devanced-v477.14-arm-v7a.apk) |
 | [260820](https://github.com/nullcpy/archive/releases/tag/260820) | 2026-12-22 | `477.14` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260820/strava-devanced-v477.14-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260820/strava-devanced-v477.14-arm-v7a.apk) |
 | [260465](https://github.com/nullcpy/archive/releases/tag/260465) | 2026-11-04 | `477.14` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260465/strava-devanced-v477.14-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260465/strava-devanced-v477.14-arm-v7a.apk) |
 | [260451](https://github.com/nullcpy/archive/releases/tag/260451) | 2026-11-03 | `477.14` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260451/strava-devanced-v477.14-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260451/strava-devanced-v477.14-arm-v7a.apk) |
