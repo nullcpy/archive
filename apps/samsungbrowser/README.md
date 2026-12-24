@@ -4,7 +4,7 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 16</b> . 6 build(s)</summary>
+<details><summary><b>Applied patches: 16</b> . 7 build(s)</summary>
 <ul>
 <li>AMOLED Black &amp; Bottom Bar Transparency</li>
 <li>Auto-close unused tabs: After 1 day</li>
@@ -27,6 +27,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260832](https://github.com/nullcpy/archive/releases/tag/260832) | 2026-12-24 | `31.0.2.62` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260832/samsung-browser-sbrowserx-v31.0.2.62-arm64-v8a.apk) |
 | [260818](https://github.com/nullcpy/archive/releases/tag/260818) | 2026-12-22 | `31.0.2.62` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260818/samsung-browser-sbrowserx-v31.0.2.62-arm64-v8a.apk) |
 | [260793](https://github.com/nullcpy/archive/releases/tag/260793) | 2026-12-19 | `31.0.2.62` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260793/samsung-browser-sbrowserx-v31.0.2.62-arm64-v8a.apk) |
 | [260743](https://github.com/nullcpy/archive/releases/tag/260743) | 2026-12-13 | `31.0.2.41` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260743/samsung-browser-sbrowserx-v31.0.2.41-arm64-v8a.apk) |
