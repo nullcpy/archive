@@ -4,7 +4,7 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 5</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 5</b> . 2 build(s)</summary>
 <ul>
 <li>Enable dark mode</li>
 <li>Hide Try PRO button</li>
@@ -16,6 +16,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260835](https://github.com/nullcpy/archive/releases/tag/260835) | 2026-12-24 | `31.2.6` | APK: [all](https://github.com/nullcpy/archive/releases/download/260835/picsart-waggbr-v31.2.6-all.apk) |
 | [260780](https://github.com/nullcpy/archive/releases/tag/260780) | 2026-12-18 | `31.2.6` | APK: [all](https://github.com/nullcpy/archive/releases/download/260780/picsart-waggbr-v31.2.6-all.apk) |
 
 <details><summary><b>Applied patches: 4</b> . 1 build(s)</summary>
