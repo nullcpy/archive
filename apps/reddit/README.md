@@ -4,7 +4,7 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 101</b> . 2 build(s)</summary>
+<details><summary><b>Applied patches: 101</b> . 3 build(s)</summary>
 <ul>
 <li>Always show Hide</li>
 <li>App icon</li>
@@ -112,6 +112,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260837](https://github.com/nullcpy/archive/releases/tag/260837) 🧪 | 2026-12-24 | `2026.40.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260837/reddit-morphe-v2026.40.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260837/reddit-morphe-v2026.40.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260837/reddit-morphe-module-v2026.40.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260837/reddit-morphe-module-v2026.40.0-arm-v7a.zip) |
 | [260829](https://github.com/nullcpy/archive/releases/tag/260829) 🧪 | 2026-12-23 | `2026.40.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260829/reddit-morphe-v2026.40.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260829/reddit-morphe-v2026.40.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260829/reddit-morphe-module-v2026.40.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260829/reddit-morphe-module-v2026.40.0-arm-v7a.zip) |
 | [260826](https://github.com/nullcpy/archive/releases/tag/260826) 🧪 | 2026-12-23 | `2026.40.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260826/reddit-morphe-v2026.40.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260826/reddit-morphe-v2026.40.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260826/reddit-morphe-module-v2026.40.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260826/reddit-morphe-module-v2026.40.0-arm-v7a.zip) |
 
