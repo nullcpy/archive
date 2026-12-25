@@ -4,7 +4,7 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 5</b> . 2 build(s)</summary>
+<details><summary><b>Applied patches: 5</b> . 3 build(s)</summary>
 <ul>
 <li>Disable telemetry</li>
 <li>Enable non-One UI ROM support</li>
@@ -16,6 +16,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260840](https://github.com/nullcpy/archive/releases/tag/260840) | 2026-12-25 | `15.9.01.7` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260840/samsung-gallery-bearinmindcat-v15.9.01.7-arm64-v8a.apk) |
 | [260784](https://github.com/nullcpy/archive/releases/tag/260784) | 2026-12-18 | `15.9.01.7` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260784/samsung-gallery-bearinmindcat-v15.9.01.7-arm64-v8a.apk) |
 | [260752](https://github.com/nullcpy/archive/releases/tag/260752) | 2026-12-14 | `15.9.01.7` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260752/samsung-gallery-bearinmindcat-v15.9.01.7-arm64-v8a.apk) |
 

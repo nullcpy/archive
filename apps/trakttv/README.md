@@ -4,7 +4,7 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 3</b> . 3 build(s)</summary>
+<details><summary><b>Applied patches: 3</b> . 4 build(s)</summary>
 <ul>
 <li>Disable tracking</li>
 <li>Fix sign-in</li>
@@ -14,6 +14,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260840](https://github.com/nullcpy/archive/releases/tag/260840) | 2026-12-25 | `3.34.1` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260840/trakt-tv-hyzor-v3.34.1-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260840/trakt-tv-hyzor-v3.34.1-arm-v7a.apk) |
 | [260828](https://github.com/nullcpy/archive/releases/tag/260828) | 2026-12-23 | `3.34.1` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260828/trakt-tv-hyzor-v3.34.1-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260828/trakt-tv-hyzor-v3.34.1-arm-v7a.apk) |
 | [260734](https://github.com/nullcpy/archive/releases/tag/260734) | 2026-12-12 | `3.32.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260734/trakt-tv-hyzor-v3.32.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260734/trakt-tv-hyzor-v3.32.0-arm-v7a.apk) |
 | [260658](https://github.com/nullcpy/archive/releases/tag/260658) | 2026-12-01 | `3.31.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260658/trakt-tv-hyzor-v3.31.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260658/trakt-tv-hyzor-v3.31.0-arm-v7a.apk) |
