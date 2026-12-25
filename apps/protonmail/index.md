@@ -8,6 +8,28 @@ title: "Proton Mail"
 
 ### Standard
 
+<details><summary><b>Applied patches: 13</b> . 1 build(s)</summary>
+<ul>
+<li>AMOLED dark theme</li>
+<li>Custom accent color</li>
+<li>Hide layout components</li>
+<li>Hide upgrade promotions</li>
+<li>Keep list position</li>
+<li>M3E loading indicator</li>
+<li>Material 3 switches</li>
+<li>Per-account notifications</li>
+<li>Remove 'Sent from' signature</li>
+<li>Remove free accounts limit</li>
+<li>Scheduled Trash and Spam deletion</li>
+<li>Swipe to switch accounts</li>
+<li>Unlock custom time picker</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260842](https://github.com/nullcpy/archive/releases/tag/260842) | 2026-12-25 | `7.12.14` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260842/proton-mail-hxreborn-v7.12.14-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260842/proton-mail-hxreborn-v7.12.14-arm-v7a.apk) |
+
 <details><summary><b>Applied patches: 12</b> . 17 build(s)</summary>
 <ul>
 <li>AMOLED dark theme</li>

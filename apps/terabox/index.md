@@ -8,6 +8,30 @@ title: "TeraBox"
 
 ### Standard
 
+<details><summary><b>Applied patches: 15</b> . 1 build(s)</summary>
+<ul>
+<li>Download generated files</li>
+<li>Fix transfers over VPN</li>
+<li>GmsCore support</li>
+<li>Hide ads</li>
+<li>Hide consent form</li>
+<li>Hide home shortcuts</li>
+<li>Hide pending backup card</li>
+<li>Hide promotions</li>
+<li>Hide video recommendations</li>
+<li>Multi-line file names</li>
+<li>Remove recent panel</li>
+<li>Show backup count</li>
+<li>Sort by original date</li>
+<li>Start page</li>
+<li>Unlock Premium Plus</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260842](https://github.com/nullcpy/archive/releases/tag/260842) | 2026-12-25 | `4.31.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260842/terabox-hxreborn-v4.31.0-arm64-v8a.apk) |
+
 <details><summary><b>Applied patches: 14</b> . 4 build(s)</summary>
 <ul>
 <li>Download generated files</li>
