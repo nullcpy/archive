@@ -8,6 +8,111 @@ title: "Reddit"
 
 ### Experimental
 
+<details><summary><b>Applied patches: 95</b> . 2 build(s)</summary>
+<ul>
+<li>Always show Hide</li>
+<li>App icon</li>
+<li>AutoModerator comments</li>
+<li>Chat bubbles</li>
+<li>Collapse all comments</li>
+<li>Collapsed page headers</li>
+<li>Colorize comment indent lines</li>
+<li>Comment emoji reply</li>
+<li>Content-type filter</li>
+<li>Copy text</li>
+<li>Custom Feeds sidebar row</li>
+<li>Custom font</li>
+<li>Customize navigation bar</li>
+<li>Customize post layout</li>
+<li>Default video quality</li>
+<li>Disable bottom bar auto-hide</li>
+<li>Disable home feed auto-refresh</li>
+<li>Disable modern home</li>
+<li>Disable post detail swipe</li>
+<li>Disable refresh on back to exit</li>
+<li>Disable screenshot popup</li>
+<li>Disable swipe to delete notifications</li>
+<li>Disable trackers</li>
+<li>Double-tap to upvote</li>
+<li>Downloads</li>
+<li>Enable debugging</li>
+<li>Feed auto-scroll</li>
+<li>Feed media max height</li>
+<li>Finer text size</li>
+<li>Fix NSFW warnings and unintended reveals</li>
+<li>Flair filters</li>
+<li>Force system font</li>
+<li>Full width feed media</li>
+<li>Full-screen reply</li>
+<li>Hide ads</li>
+<li>Hide Answers preview</li>
+<li>Hide Ask button</li>
+<li>Hide comment flairs and badges</li>
+<li>Hide communities shelf</li>
+<li>Hide community highlights</li>
+<li>Hide community menu badge</li>
+<li>Hide exit hint</li>
+<li>Hide home tabs</li>
+<li>Hide in-app toasts</li>
+<li>Hide interactive posts</li>
+<li>Hide media viewer components</li>
+<li>Hide navigation buttons</li>
+<li>Hide People also search for section</li>
+<li>Hide post buttons</li>
+<li>Hide Related Posts section</li>
+<li>Hide sidebar components</li>
+<li>Hide suspension banner</li>
+<li>Hide Trending shelves</li>
+<li>Hide Videos for you shelf</li>
+<li>Hide viewed posts</li>
+<li>High quality avatars</li>
+<li>High-contrast navigation buttons</li>
+<li>Home feed tabs</li>
+<li>Immersive mode</li>
+<li>Keep feed position</li>
+<li>Keep media viewer in subreddit</li>
+<li>Keyword filters</li>
+<li>Media viewer black background</li>
+<li>Media viewer fade</li>
+<li>Navigation label size</li>
+<li>Open links directly</li>
+<li>Open links externally</li>
+<li>Open system share sheet</li>
+<li>Permanently disable NSFW content</li>
+<li>Post quick buttons</li>
+<li>Post side panel</li>
+<li>Private browsing mode</li>
+<li>Redgifs audio</li>
+<li>Remember collapsed comments</li>
+<li>Remove subreddit dialog</li>
+<li>Rounded post cards</li>
+<li>Sanitize sharing links</li>
+<li>Saved tab in Home</li>
+<li>Search hidden profiles</li>
+<li>See-through status bar</li>
+<li>Settings assistant</li>
+<li>Settings in sidebar</li>
+<li>Share post content</li>
+<li>Show flairs in home feed</li>
+<li>Show post text in feed</li>
+<li>Snap feed scrolling</li>
+<li>Spoof signature</li>
+<li>Start as guest</li>
+<li>Subreddit filters</li>
+<li>Swipe up for comments</li>
+<li>Tablet grid feed</li>
+<li>Theme</li>
+<li>Video picture-in-picture</li>
+<li>Video playback speed</li>
+<li>Volume key navigation</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260773](https://github.com/nullcpy/archive/releases/tag/260773) 🧪 | 2026-12-17 | `2026.50.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260773/reddit-morphe-experimental-v2026.50.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260773/reddit-morphe-experimental-v2026.50.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260773/reddit-morphe-experimental-module-v2026.50.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260773/reddit-morphe-experimental-module-v2026.50.0-arm-v7a.zip) |
+| [260765](https://github.com/nullcpy/archive/releases/tag/260765) 🧪 | 2026-12-16 | `2026.50.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260765/reddit-morphe-experimental-v2026.50.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260765/reddit-morphe-experimental-v2026.50.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260765/reddit-morphe-experimental-module-v2026.50.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260765/reddit-morphe-experimental-module-v2026.50.0-arm-v7a.zip) |
+
 <details><summary><b>Applied patches: 94</b> . 3 build(s)</summary>
 <ul>
 <li>Always show Hide</li>
@@ -1638,58 +1743,6 @@ title: "Reddit"
 | Build | Date | Version | Download |
 |---|---|---|---|
 | [260565](https://github.com/nullcpy/archive/releases/tag/260565) 🧪 | 2026-11-18 | `2026.46.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260565/reddit-morphe-experimental-v2026.46.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260565/reddit-morphe-experimental-v2026.46.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260565/reddit-morphe-experimental-module-v2026.46.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260565/reddit-morphe-experimental-module-v2026.46.0-arm-v7a.zip) |
-
-<details><summary><b>Applied patches: 30</b> . 14 build(s)</summary>
-<ul>
-<li>App icon</li>
-<li>Copy text</li>
-<li>Custom font</li>
-<li>Customize post layout</li>
-<li>Disable modern home</li>
-<li>Disable screenshot popup</li>
-<li>Download location</li>
-<li>Feed media max height</li>
-<li>Force system font</li>
-<li>Full width feed media</li>
-<li>Hide ads</li>
-<li>Hide Ask button</li>
-<li>Hide communities shelf</li>
-<li>Hide media viewer components</li>
-<li>Hide navigation buttons</li>
-<li>Hide sidebar components</li>
-<li>Hide Trending shelves</li>
-<li>High quality avatars</li>
-<li>Keep feed position</li>
-<li>Media viewer black background</li>
-<li>Media viewer fade</li>
-<li>Open links directly</li>
-<li>Open links externally</li>
-<li>Redgifs audio</li>
-<li>Remember collapsed comments</li>
-<li>Remove subreddit dialog</li>
-<li>Sanitize sharing links</li>
-<li>Show flairs in home feed</li>
-<li>Spoof signature</li>
-<li>Start as guest</li>
-</ul>
-</details>
-
-| Build | Date | Version | Download |
-|---|---|---|---|
-| [260558](https://github.com/nullcpy/archive/releases/tag/260558) 🧪 | 2026-11-17 | `2026.46.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260558/reddit-morphe-experimental-v2026.46.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260558/reddit-morphe-experimental-v2026.46.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260558/reddit-morphe-experimental-module-v2026.46.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260558/reddit-morphe-experimental-module-v2026.46.0-arm-v7a.zip) |
-| [260551](https://github.com/nullcpy/archive/releases/tag/260551) | 2026-11-16 | `2026.46.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260551/reddit-morphe-experimental-v2026.46.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260551/reddit-morphe-experimental-v2026.46.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260551/reddit-morphe-experimental-module-v2026.46.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260551/reddit-morphe-experimental-module-v2026.46.0-arm-v7a.zip) |
-| [260549](https://github.com/nullcpy/archive/releases/tag/260549) 🧪 | 2026-11-16 | `2026.46.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260549/reddit-morphe-experimental-v2026.46.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260549/reddit-morphe-experimental-v2026.46.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260549/reddit-morphe-experimental-module-v2026.46.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260549/reddit-morphe-experimental-module-v2026.46.0-arm-v7a.zip) |
-| [260547](https://github.com/nullcpy/archive/releases/tag/260547) 🧪 | 2026-11-16 | `2026.46.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260547/reddit-morphe-experimental-v2026.46.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260547/reddit-morphe-experimental-v2026.46.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260547/reddit-morphe-experimental-module-v2026.46.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260547/reddit-morphe-experimental-module-v2026.46.0-arm-v7a.zip) |
-| [260539](https://github.com/nullcpy/archive/releases/tag/260539) 🧪 | 2026-11-15 | `2026.46.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260539/reddit-morphe-experimental-v2026.46.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260539/reddit-morphe-experimental-v2026.46.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260539/reddit-morphe-experimental-module-v2026.46.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260539/reddit-morphe-experimental-module-v2026.46.0-arm-v7a.zip) |
-| [260530](https://github.com/nullcpy/archive/releases/tag/260530) 🧪 | 2026-11-14 | `2026.46.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260530/reddit-morphe-experimental-v2026.46.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260530/reddit-morphe-experimental-v2026.46.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260530/reddit-morphe-experimental-module-v2026.46.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260530/reddit-morphe-experimental-module-v2026.46.0-arm-v7a.zip) |
-| [260522](https://github.com/nullcpy/archive/releases/tag/260522) 🧪 | 2026-11-13 | `2026.46.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260522/reddit-morphe-experimental-v2026.46.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260522/reddit-morphe-experimental-v2026.46.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260522/reddit-morphe-experimental-module-v2026.46.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260522/reddit-morphe-experimental-module-v2026.46.0-arm-v7a.zip) |
-| [260514](https://github.com/nullcpy/archive/releases/tag/260514) 🧪 | 2026-11-12 | `2026.45.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260514/reddit-morphe-experimental-v2026.45.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260514/reddit-morphe-experimental-v2026.45.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260514/reddit-morphe-experimental-module-v2026.45.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260514/reddit-morphe-experimental-module-v2026.45.0-arm-v7a.zip) |
-| [260507](https://github.com/nullcpy/archive/releases/tag/260507) 🧪 | 2026-11-11 | `2026.45.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260507/reddit-morphe-experimental-v2026.45.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260507/reddit-morphe-experimental-v2026.45.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260507/reddit-morphe-experimental-module-v2026.45.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260507/reddit-morphe-experimental-module-v2026.45.0-arm-v7a.zip) |
-| [260503](https://github.com/nullcpy/archive/releases/tag/260503) | 2026-11-10 | `2026.45.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260503/reddit-morphe-experimental-v2026.45.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260503/reddit-morphe-experimental-v2026.45.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260503/reddit-morphe-experimental-module-v2026.45.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260503/reddit-morphe-experimental-module-v2026.45.0-arm-v7a.zip) |
-| [260501](https://github.com/nullcpy/archive/releases/tag/260501) 🧪 | 2026-11-10 | `2026.45.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260501/reddit-morphe-experimental-v2026.45.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260501/reddit-morphe-experimental-v2026.45.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260501/reddit-morphe-experimental-module-v2026.45.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260501/reddit-morphe-experimental-module-v2026.45.0-arm-v7a.zip) |
-| [260495](https://github.com/nullcpy/archive/releases/tag/260495) 🧪 | 2026-11-09 | `2026.45.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260495/reddit-morphe-experimental-v2026.45.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260495/reddit-morphe-experimental-v2026.45.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260495/reddit-morphe-experimental-module-v2026.45.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260495/reddit-morphe-experimental-module-v2026.45.0-arm-v7a.zip) |
-| [260489](https://github.com/nullcpy/archive/releases/tag/260489) 🧪 | 2026-11-08 | `2026.45.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260489/reddit-morphe-experimental-v2026.45.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260489/reddit-morphe-experimental-v2026.45.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260489/reddit-morphe-experimental-module-v2026.45.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260489/reddit-morphe-experimental-module-v2026.45.0-arm-v7a.zip) |
-| [260480](https://github.com/nullcpy/archive/releases/tag/260480) 🧪 | 2026-11-07 | `2026.45.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260480/reddit-morphe-experimental-v2026.45.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260480/reddit-morphe-experimental-v2026.45.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260480/reddit-morphe-experimental-module-v2026.45.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260480/reddit-morphe-experimental-module-v2026.45.0-arm-v7a.zip) |
 
 [← newer builds](https://nullcpy.github.io/archive/apps/reddit/page-2.html) . [older builds →](https://nullcpy.github.io/archive/apps/reddit/page-4.html)
 
