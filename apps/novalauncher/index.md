@@ -8,7 +8,7 @@ title: "Nova Launcher"
 
 ### Standard
 
-<details><summary><b>Applied patches: 3</b> . 2 build(s)</summary>
+<details><summary><b>Applied patches: 3</b> . 3 build(s)</summary>
 <ul>
 <li>Disable telemetry</li>
 <li>Enable Prime</li>
@@ -18,6 +18,7 @@ title: "Nova Launcher"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260840](https://github.com/nullcpy/archive/releases/tag/260840) | 2026-12-25 | `90800` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260840/nova-launcher-hyzor-v90800-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260840/nova-launcher-hyzor-v90800-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260840/nova-launcher-hyzor-module-v90800-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260840/nova-launcher-hyzor-module-v90800-arm-v7a.zip) |
 | [260804](https://github.com/nullcpy/archive/releases/tag/260804) | 2026-12-20 | `90800` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260804/nova-launcher-hyzor-v90800-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260804/nova-launcher-hyzor-v90800-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260804/nova-launcher-hyzor-module-v90800-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260804/nova-launcher-hyzor-module-v90800-arm-v7a.zip) |
 | [260802](https://github.com/nullcpy/archive/releases/tag/260802) | 2026-12-20 | `90700` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260802/nova-launcher-hyzor-v90700-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260802/nova-launcher-hyzor-v90700-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260802/nova-launcher-hyzor-module-v90700-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260802/nova-launcher-hyzor-module-v90700-arm-v7a.zip) |
 

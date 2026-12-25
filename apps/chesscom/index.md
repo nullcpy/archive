@@ -8,7 +8,7 @@ title: "Chess.com"
 
 ### Standard
 
-<details><summary><b>Applied patches: 20</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 20</b> . 2 build(s)</summary>
 <ul>
 <li>Accent color</li>
 <li>AMOLED black</li>
@@ -35,6 +35,7 @@ title: "Chess.com"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260840](https://github.com/nullcpy/archive/releases/tag/260840) | 2026-12-25 | `4.10.38-googleplay` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260840/chess-com-hyzor-v4.10.38-googleplay-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260840/chess-com-hyzor-v4.10.38-googleplay-arm-v7a.apk) |
 | [260828](https://github.com/nullcpy/archive/releases/tag/260828) | 2026-12-23 | `4.10.38-googleplay` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260828/chess-com-hyzor-v4.10.38-googleplay-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260828/chess-com-hyzor-v4.10.38-googleplay-arm-v7a.apk) |
 
 <details><summary><b>Applied patches: 19</b> . 4 build(s)</summary>
