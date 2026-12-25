@@ -4,7 +4,7 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 3</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 3</b> . 2 build(s)</summary>
 <ul>
 <li>GmsCore support</li>
 <li>Remove rating prompts</li>
@@ -14,6 +14,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260842](https://github.com/nullcpy/archive/releases/tag/260842) | 2026-12-25 | `4.3.0` | APK: [all](https://github.com/nullcpy/archive/releases/download/260842/ilovepdf-hxreborn-v4.3.0-all.apk) |
 | [260807](https://github.com/nullcpy/archive/releases/tag/260807) | 2026-12-21 | `4.3.0` | APK: [all](https://github.com/nullcpy/archive/releases/download/260807/ilovepdf-hxreborn-v4.3.0-all.apk) |
 
 <details><summary><b>Applied patches: 2</b> . 4 build(s)</summary>
