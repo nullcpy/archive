@@ -8,7 +8,7 @@ title: "TeraBox"
 
 ### Standard
 
-<details><summary><b>Applied patches: 15</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 15</b> . 2 build(s)</summary>
 <ul>
 <li>Download generated files</li>
 <li>Fix transfers over VPN</li>
@@ -30,6 +30,7 @@ title: "TeraBox"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260849](https://github.com/nullcpy/archive/releases/tag/260849) | 2026-12-26 | `4.31.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260849/terabox-hxreborn-v4.31.0-arm64-v8a.apk) |
 | [260842](https://github.com/nullcpy/archive/releases/tag/260842) | 2026-12-25 | `4.31.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260842/terabox-hxreborn-v4.31.0-arm64-v8a.apk) |
 
 <details><summary><b>Applied patches: 14</b> . 4 build(s)</summary>

@@ -8,6 +8,23 @@ title: "ChatGPT"
 
 ### Standard
 
+<details><summary><b>Applied patches: 8</b> . 1 build(s)</summary>
+<ul>
+<li>Copy answers as plain text (ChatGPT)</li>
+<li>Disable Play Store updates (ChatGPT)</li>
+<li>Export chats as Markdown (ChatGPT)</li>
+<li>Hide ads (ChatGPT)</li>
+<li>Hide upgrade prompts (ChatGPT)</li>
+<li>Open links in your browser (ChatGPT)</li>
+<li>Remove screenshot detection (ChatGPT)</li>
+<li>Remove telemetry (ChatGPT)</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260849](https://github.com/nullcpy/archive/releases/tag/260849) | 2026-12-26 | `1.2026.349` | APK: [all](https://github.com/nullcpy/archive/releases/download/260849/chatgpt-lokesh-v1.2026.349-all.apk) |
+
 <details><summary><b>Applied patches: 5</b> . 1 build(s)</summary>
 <ul>
 <li>Export chats as Markdown (ChatGPT)</li>

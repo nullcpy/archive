@@ -8,7 +8,7 @@ title: "KWGT"
 
 ### Standard
 
-<details><summary><b>Applied patches: 2</b> . 4 build(s)</summary>
+<details><summary><b>Applied patches: 2</b> . 5 build(s)</summary>
 <ul>
 <li>GmsCore support</li>
 <li>Unlock Pro</li>
@@ -17,6 +17,7 @@ title: "KWGT"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260849](https://github.com/nullcpy/archive/releases/tag/260849) | 2026-12-26 | `3.82b621115` | APK: [all](https://github.com/nullcpy/archive/releases/download/260849/kwgt-hxreborn-v3.82b621115-all.apk) |
 | [260842](https://github.com/nullcpy/archive/releases/tag/260842) | 2026-12-25 | `3.82b621115` | APK: [all](https://github.com/nullcpy/archive/releases/download/260842/kwgt-hxreborn-v3.82b621115-all.apk) |
 | [260793](https://github.com/nullcpy/archive/releases/tag/260793) | 2026-12-19 | `3.82b621115` | APK: [all](https://github.com/nullcpy/archive/releases/download/260793/kwgt-hxreborn-v3.82b621115-all.apk) |
 | [260775](https://github.com/nullcpy/archive/releases/tag/260775) | 2026-12-17 | `3.82b621115` | APK: [all](https://github.com/nullcpy/archive/releases/download/260775/kwgt-hxreborn-v3.82b621115-all.apk) |
