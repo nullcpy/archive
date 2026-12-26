@@ -4,7 +4,7 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 4</b> . 16 build(s)</summary>
+<details><summary><b>Applied patches: 4</b> . 17 build(s)</summary>
 <ul>
 <li>Enable guest sign-in</li>
 <li>GmsCore support</li>
@@ -15,6 +15,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260849](https://github.com/nullcpy/archive/releases/tag/260849) | 2026-12-26 | `1.28.2` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260849/albo-save-organize-hxreborn-v1.28.2-arm64-v8a.apk) |
 | [260842](https://github.com/nullcpy/archive/releases/tag/260842) | 2026-12-25 | `1.28.2` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260842/albo-save-organize-hxreborn-v1.28.2-arm64-v8a.apk) |
 | [260807](https://github.com/nullcpy/archive/releases/tag/260807) | 2026-12-21 | `1.28.2` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260807/albo-save-organize-hxreborn-v1.28.2-arm64-v8a.apk) |
 | [260793](https://github.com/nullcpy/archive/releases/tag/260793) | 2026-12-19 | `1.28.2` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260793/albo-save-organize-hxreborn-v1.28.2-arm64-v8a.apk) |
