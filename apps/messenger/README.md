@@ -4,7 +4,7 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 7</b> . 8 build(s)</summary>
+<details><summary><b>Applied patches: 7</b> . 9 build(s)</summary>
 <ul>
 <li>Disable typing indicator</li>
 <li>Hide Facebook buttons</li>
@@ -18,6 +18,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260851](https://github.com/nullcpy/archive/releases/tag/260851) | 2026-12-26 | `586.0.0.55.92` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260851/messenger-devanced-v586.0.0.55.92-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260851/messenger-devanced-v586.0.0.55.92-arm-v7a.apk) |
 | [260845](https://github.com/nullcpy/archive/releases/tag/260845) | 2026-12-25 | `586.0.0.55.92` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260845/messenger-devanced-v586.0.0.55.92-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260845/messenger-devanced-v586.0.0.55.92-arm-v7a.apk) |
 | [260825](https://github.com/nullcpy/archive/releases/tag/260825) | 2026-12-23 | `586.0.0.55.92` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260825/messenger-devanced-v586.0.0.55.92-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260825/messenger-devanced-v586.0.0.55.92-arm-v7a.apk) |
 | [260820](https://github.com/nullcpy/archive/releases/tag/260820) | 2026-12-22 | `586.0.0.55.92` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260820/messenger-devanced-v586.0.0.55.92-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260820/messenger-devanced-v586.0.0.55.92-arm-v7a.apk) |
