@@ -8,6 +8,26 @@ title: "Gmail"
 
 ### Standard
 
+<details><summary><b>Applied patches: 11</b> . 1 build(s)</summary>
+<ul>
+<li>Black theme</li>
+<li>Block remote images</li>
+<li>Extra compact list</li>
+<li>Hide ads</li>
+<li>Hide AI</li>
+<li>Hide upsells</li>
+<li>Mark as read in notifications</li>
+<li>Open to All inboxes</li>
+<li>Remove telemetry</li>
+<li>Strip link trackers</li>
+<li>Turn off Smart Compose</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260853](https://github.com/nullcpy/archive/releases/tag/260853) | 2026-12-26 | `2026.11.02.1012472355.Release` | APK: [all](https://github.com/nullcpy/archive/releases/download/260853/gmail-bearinmindcat-v2026.11.02.1012472355.Release-all.apk) |
+
 <details><summary><b>Applied patches: 10</b> . 1 build(s)</summary>
 <ul>
 <li>Block remote images</li>
@@ -62,4 +82,28 @@ title: "Gmail"
 |---|---|---|---|
 | [260652](https://github.com/nullcpy/archive/releases/tag/260652) | 2026-11-30 | `2026.11.02.1012472355.Release` | APK: [all](https://github.com/nullcpy/archive/releases/download/260652/gmail-bearinmindcat-v2026.11.02.1012472355.Release-all.apk) |
 | [260635](https://github.com/nullcpy/archive/releases/tag/260635) | 2026-11-28 | `2026.11.02.1012472355.Release` | APK: [all](https://github.com/nullcpy/archive/releases/download/260635/gmail-bearinmindcat-v2026.11.02.1012472355.Release-all.apk) |
+
+### Clone
+
+<details><summary><b>Applied patches: 13</b> . 1 build(s)</summary>
+<ul>
+<li>Add microG-RE support</li>
+<li>Black theme</li>
+<li>Block remote images</li>
+<li>Extra compact list</li>
+<li>Hide ads</li>
+<li>Hide AI</li>
+<li>Hide upsells</li>
+<li>Mark as read in notifications</li>
+<li>Open to All inboxes</li>
+<li>Remove telemetry</li>
+<li>Skip Play Protect screen</li>
+<li>Strip link trackers</li>
+<li>Turn off Smart Compose</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260853](https://github.com/nullcpy/archive/releases/tag/260853) | 2026-12-26 | `2026.11.02.1012472355.Release` | APK: [all](https://github.com/nullcpy/archive/releases/download/260853/gmail-bearinmindcat-clone-v2026.11.02.1012472355.Release-all.apk) |
 

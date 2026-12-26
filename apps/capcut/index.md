@@ -4,6 +4,29 @@ title: "CapCut"
 
 # CapCut
 
+## kveld9
+
+### Standard
+
+<details><summary><b>Applied patches: 10</b> . 1 build(s)</summary>
+<ul>
+<li>Block Telemetry &amp; Trackers</li>
+<li>Bypass Effects Region Restriction</li>
+<li>Bypass GeoBlock Region Restriction</li>
+<li>Bypass Signature Check</li>
+<li>Remove Watermark</li>
+<li>Skip Unsafe-Package Warning</li>
+<li>Unlock Premium</li>
+<li>Unlock Premium Templates</li>
+<li>Unlock Ultra HD Export</li>
+<li>VPN &amp; Proxy Compatibility</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260853](https://github.com/nullcpy/archive/releases/tag/260853) | 2026-12-26 | `20.7.0` | APK: [all](https://github.com/nullcpy/archive/releases/download/260853/capcut-kveld9-v20.7.0-all.apk) |
+
 ## durgesh0505
 
 ### Standard
