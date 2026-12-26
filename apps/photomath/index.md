@@ -8,7 +8,7 @@ title: "Photomath"
 
 ### Standard
 
-<details><summary><b>Applied patches: 3</b> . 8 build(s)</summary>
+<details><summary><b>Applied patches: 3</b> . 9 build(s)</summary>
 <ul>
 <li>Hide update popup</li>
 <li>Spoof device ID</li>
@@ -18,6 +18,7 @@ title: "Photomath"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260851](https://github.com/nullcpy/archive/releases/tag/260851) | 2026-12-26 | `8.48.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260851/photomath-devanced-v8.48.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260851/photomath-devanced-v8.48.0-arm-v7a.apk) |
 | [260845](https://github.com/nullcpy/archive/releases/tag/260845) | 2026-12-25 | `8.48.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260845/photomath-devanced-v8.48.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260845/photomath-devanced-v8.48.0-arm-v7a.apk) |
 | [260825](https://github.com/nullcpy/archive/releases/tag/260825) | 2026-12-23 | `8.48.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260825/photomath-devanced-v8.48.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260825/photomath-devanced-v8.48.0-arm-v7a.apk) |
 | [260820](https://github.com/nullcpy/archive/releases/tag/260820) | 2026-12-22 | `8.48.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260820/photomath-devanced-v8.48.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260820/photomath-devanced-v8.48.0-arm-v7a.apk) |

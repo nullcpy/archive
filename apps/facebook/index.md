@@ -8,7 +8,7 @@ title: "Facebook"
 
 ### Standard
 
-<details><summary><b>Applied patches: 15</b> . 4 build(s)</summary>
+<details><summary><b>Applied patches: 15</b> . 5 build(s)</summary>
 <ul>
 <li>AMOLED dark theme</li>
 <li>Clean Home feed</li>
@@ -30,6 +30,7 @@ title: "Facebook"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260851](https://github.com/nullcpy/archive/releases/tag/260851) | 2026-12-26 | `580.0.0.51.74` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260851/facebook-devanced-v580.0.0.51.74-arm64-v8a.apk) |
 | [260845](https://github.com/nullcpy/archive/releases/tag/260845) | 2026-12-25 | `580.0.0.51.74` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260845/facebook-devanced-v580.0.0.51.74-arm64-v8a.apk) |
 | [260465](https://github.com/nullcpy/archive/releases/tag/260465) | 2026-11-04 | `580.0.0.51.74` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260465/facebook-devanced-v580.0.0.51.74-arm64-v8a.apk) |
 | [260402](https://github.com/nullcpy/archive/releases/tag/260402) | 2026-10-28 | `580.0.0.51.74` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260402/facebook-devanced-v580.0.0.51.74-arm64-v8a.apk) |
