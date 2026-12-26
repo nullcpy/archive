@@ -8,6 +8,25 @@ title: "Gmail"
 
 ### Standard
 
+<details><summary><b>Applied patches: 10</b> . 1 build(s)</summary>
+<ul>
+<li>Block remote images</li>
+<li>Extra compact list</li>
+<li>Hide ads</li>
+<li>Hide AI</li>
+<li>Hide upsells</li>
+<li>Mark as read in notifications</li>
+<li>Open to All inboxes</li>
+<li>Remove telemetry</li>
+<li>Strip link trackers</li>
+<li>Turn off Smart Compose</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260852](https://github.com/nullcpy/archive/releases/tag/260852) | 2026-12-26 | `2026.11.02.1012472355.Release` | APK: [all](https://github.com/nullcpy/archive/releases/download/260852/gmail-bearinmindcat-v2026.11.02.1012472355.Release-all.apk) |
+
 <details><summary><b>Applied patches: 9</b> . 1 build(s)</summary>
 <ul>
 <li>Block remote images</li>

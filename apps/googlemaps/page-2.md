@@ -10,6 +10,94 @@ title: "Google Maps"
 
 #### MicroG
 
+<details><summary><b>Applied patches: 36</b> . 1 build(s)</summary>
+<ul>
+<li>120 refresh rate</li>
+<li>Account sheet cleanup</li>
+<li>Add microG-RE support</li>
+<li>Any media app</li>
+<li>Avoid Flock cameras</li>
+<li>Better offline maps</li>
+<li>Black theme</li>
+<li>Blue pin</li>
+<li>Bypass Play Services checks</li>
+<li>Change app name</li>
+<li>Change package name</li>
+<li>Customization screen</li>
+<li>Don't duck media for voice guidance</li>
+<li>Flock cameras</li>
+<li>Follow playing media</li>
+<li>Hide ads and clutter</li>
+<li>Hide reviews</li>
+<li>Legacy icon</li>
+<li>Light map</li>
+<li>Location provider toggle</li>
+<li>Map region</li>
+<li>Media panel can be closed</li>
+<li>Offline saved places</li>
+<li>Power saving mode</li>
+<li>Proxy</li>
+<li>Rectangle shapes</li>
+<li>Remove permissions</li>
+<li>Remove sign-in prompts</li>
+<li>Remove telemetry</li>
+<li>Review counts in navigation search</li>
+<li>Speed cameras</li>
+<li>Speeding chime</li>
+<li>Trim account menu</li>
+<li>Waze alerts</li>
+<li>WhatsApp button</li>
+<li>Zoom controls in navigation</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260840](https://github.com/nullcpy/archive/releases/tag/260840) | 2026-12-25 | `26.44.06.1006895251` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260840/google-maps-bearinmindcat-ungoogled-microg-v26.44.06.1006895251-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260840/google-maps-bearinmindcat-ungoogled-microg-v26.44.06.1006895251-arm-v7a.apk) |
+
+<details><summary><b>Applied patches: 34</b> . 1 build(s)</summary>
+<ul>
+<li>120 refresh rate</li>
+<li>Account sheet cleanup</li>
+<li>Add microG-RE support</li>
+<li>Any media app</li>
+<li>Avoid Flock cameras</li>
+<li>Better offline maps</li>
+<li>Black theme</li>
+<li>Blue pin</li>
+<li>Bypass Play Services checks</li>
+<li>Change app name</li>
+<li>Change package name</li>
+<li>Customization screen</li>
+<li>Don't duck media for voice guidance</li>
+<li>Flock cameras</li>
+<li>Follow playing media</li>
+<li>Hide ads and clutter</li>
+<li>Legacy icon</li>
+<li>Light map</li>
+<li>Location provider toggle</li>
+<li>Map region</li>
+<li>Media panel can be closed</li>
+<li>Offline saved places</li>
+<li>Power saving mode</li>
+<li>Proxy</li>
+<li>Rectangle shapes</li>
+<li>Remove permissions</li>
+<li>Remove sign-in prompts</li>
+<li>Remove telemetry</li>
+<li>Review counts in navigation search</li>
+<li>Speed cameras</li>
+<li>Speeding chime</li>
+<li>Trim account menu</li>
+<li>Waze alerts</li>
+<li>Zoom controls in navigation</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260818](https://github.com/nullcpy/archive/releases/tag/260818) | 2026-12-22 | `26.44.06.1006895251` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260818/google-maps-bearinmindcat-ungoogled-microg-v26.44.06.1006895251-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260818/google-maps-bearinmindcat-ungoogled-microg-v26.44.06.1006895251-arm-v7a.apk) |
+
 <details><summary><b>Applied patches: 33</b> . 9 build(s)</summary>
 <ul>
 <li>120 refresh rate</li>

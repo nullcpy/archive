@@ -8,7 +8,7 @@ title: "Waze"
 
 ### Standard
 
-<details><summary><b>Applied patches: 28</b> . 4 build(s)</summary>
+<details><summary><b>Applied patches: 28</b> . 5 build(s)</summary>
 <ul>
 <li>Alert distances</li>
 <li>All moods</li>
@@ -43,6 +43,7 @@ title: "Waze"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260852](https://github.com/nullcpy/archive/releases/tag/260852) | 2026-12-26 | `5.27.5.0` | APK: [all](https://github.com/nullcpy/archive/releases/download/260852/waze-bearinmindcat-v5.27.5.0-all.apk) |
 | [260840](https://github.com/nullcpy/archive/releases/tag/260840) | 2026-12-25 | `5.27.5.0` | APK: [all](https://github.com/nullcpy/archive/releases/download/260840/waze-bearinmindcat-v5.27.5.0-all.apk) |
 | [260652](https://github.com/nullcpy/archive/releases/tag/260652) | 2026-11-30 | `5.27.5.0` | APK: [all](https://github.com/nullcpy/archive/releases/download/260652/waze-bearinmindcat-v5.27.5.0-all.apk) |
 | [260632](https://github.com/nullcpy/archive/releases/tag/260632) | 2026-11-28 | `5.27.5.0` | APK: [all](https://github.com/nullcpy/archive/releases/download/260632/waze-bearinmindcat-v5.27.5.0-all.apk) |
