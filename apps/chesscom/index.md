@@ -8,6 +8,36 @@ title: "Chess.com"
 
 ### Standard
 
+<details><summary><b>Applied patches: 21</b> . 1 build(s)</summary>
+<ul>
+<li>Accent color</li>
+<li>AMOLED black</li>
+<li>Arcade animations</li>
+<li>Arrows in games</li>
+<li>Board colors</li>
+<li>Customize bottom bar</li>
+<li>Customize Home screen</li>
+<li>Disable tracking</li>
+<li>Hide Premium-only content</li>
+<li>hyzor's Patches settings</li>
+<li>Lichess Puzzles</li>
+<li>Limits as toasts</li>
+<li>No ads</li>
+<li>No rating prompts</li>
+<li>Stockfish analysis</li>
+<li>Time controls under a minute</li>
+<li>Unlimited Game Review</li>
+<li>Unlimited Play Coach</li>
+<li>Unlock all bots</li>
+<li>Unlock all themes</li>
+<li>Unlock Premium content</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260861](https://github.com/nullcpy/archive/releases/tag/260861) | 2026-12-27 | `4.10.40-googleplay` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260861/chess-com-hyzor-v4.10.40-googleplay-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260861/chess-com-hyzor-v4.10.40-googleplay-arm-v7a.apk) |
+
 <details><summary><b>Applied patches: 20</b> . 2 build(s)</summary>
 <ul>
 <li>Accent color</li>

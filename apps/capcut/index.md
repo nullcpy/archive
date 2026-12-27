@@ -4,32 +4,35 @@ title: "CapCut"
 
 # CapCut
 
-## kveld9
+## durgesh0505
 
 ### Standard
 
-<details><summary><b>Applied patches: 10</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 17</b> . 1 build(s)</summary>
 <ul>
+<li>Allow Functional Network Hosts</li>
+<li>Block All Login Screens</li>
 <li>Block Telemetry &amp; Trackers</li>
 <li>Bypass Effects Region Restriction</li>
 <li>Bypass GeoBlock Region Restriction</li>
 <li>Bypass Signature Check</li>
+<li>Bypass Unsafe Package Modal</li>
+<li>Disable Forced Update</li>
+<li>Hide VPN and Proxy Flags</li>
+<li>Neutralize Play Billing</li>
+<li>Remove Ads</li>
+<li>Remove Login Prompts</li>
 <li>Remove Watermark</li>
-<li>Skip Unsafe-Package Warning</li>
-<li>Unlock Premium</li>
+<li>Spoof Region to USA</li>
 <li>Unlock Premium Templates</li>
 <li>Unlock Ultra HD Export</li>
-<li>VPN &amp; Proxy Compatibility</li>
+<li>Unlock Ultra Plan</li>
 </ul>
 </details>
 
 | Build | Date | Version | Download |
 |---|---|---|---|
-| [260853](https://github.com/nullcpy/archive/releases/tag/260853) | 2026-12-26 | `20.7.0` | APK: [all](https://github.com/nullcpy/archive/releases/download/260853/capcut-kveld9-v20.7.0-all.apk) |
-
-## durgesh0505
-
-### Standard
+| [260861](https://github.com/nullcpy/archive/releases/tag/260861) | 2026-12-27 | `20.7.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260861/capcut-durgesh0505-v20.7.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260861/capcut-durgesh0505-v20.7.0-arm-v7a.apk) |
 
 <details><summary><b>Applied patches: 18</b> . 1 build(s)</summary>
 <ul>
@@ -57,4 +60,27 @@ title: "CapCut"
 | Build | Date | Version | Download |
 |---|---|---|---|
 | [260635](https://github.com/nullcpy/archive/releases/tag/260635) | 2026-11-28 | `20.0.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260635/capcut-durgesh0505-v20.0.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260635/capcut-durgesh0505-v20.0.0-arm-v7a.apk) |
+
+## kveld9
+
+### Standard
+
+<details><summary><b>Applied patches: 10</b> . 1 build(s)</summary>
+<ul>
+<li>Block Telemetry &amp; Trackers</li>
+<li>Bypass Effects Region Restriction</li>
+<li>Bypass GeoBlock Region Restriction</li>
+<li>Bypass Signature Check</li>
+<li>Remove Watermark</li>
+<li>Skip Unsafe-Package Warning</li>
+<li>Unlock Premium</li>
+<li>Unlock Premium Templates</li>
+<li>Unlock Ultra HD Export</li>
+<li>VPN &amp; Proxy Compatibility</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260853](https://github.com/nullcpy/archive/releases/tag/260853) | 2026-12-26 | `20.7.0` | APK: [all](https://github.com/nullcpy/archive/releases/download/260853/capcut-kveld9-v20.7.0-all.apk) |
 

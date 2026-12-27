@@ -8,7 +8,7 @@ title: "Proton Mail"
 
 ### Standard
 
-<details><summary><b>Applied patches: 13</b> . 2 build(s)</summary>
+<details><summary><b>Applied patches: 13</b> . 3 build(s)</summary>
 <ul>
 <li>AMOLED dark theme</li>
 <li>Custom accent color</li>
@@ -28,6 +28,7 @@ title: "Proton Mail"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260861](https://github.com/nullcpy/archive/releases/tag/260861) | 2026-12-27 | `7.12.14` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260861/proton-mail-hxreborn-v7.12.14-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260861/proton-mail-hxreborn-v7.12.14-arm-v7a.apk) |
 | [260849](https://github.com/nullcpy/archive/releases/tag/260849) | 2026-12-26 | `7.12.14` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260849/proton-mail-hxreborn-v7.12.14-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260849/proton-mail-hxreborn-v7.12.14-arm-v7a.apk) |
 | [260842](https://github.com/nullcpy/archive/releases/tag/260842) | 2026-12-25 | `7.12.14` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260842/proton-mail-hxreborn-v7.12.14-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260842/proton-mail-hxreborn-v7.12.14-arm-v7a.apk) |
 
