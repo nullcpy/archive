@@ -4,7 +4,7 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 77</b> . 2 build(s)</summary>
+<details><summary><b>Applied patches: 77</b> . 3 build(s)</summary>
 <ul>
 <li>A-B loop</li>
 <li>Android Auto</li>
@@ -88,6 +88,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260864](https://github.com/nullcpy/archive/releases/tag/260864) 🧪 | 2026-12-27 | `9.40.51` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260864/youtube-music-morphe-v9.40.51-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260864/youtube-music-morphe-v9.40.51-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260864/youtube-music-morphe-module-v9.40.51-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260864/youtube-music-morphe-module-v9.40.51-arm-v7a.zip) |
 | [260862](https://github.com/nullcpy/archive/releases/tag/260862) 🧪 | 2026-12-27 | `9.35.54` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260862/youtube-music-morphe-v9.35.54-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260862/youtube-music-morphe-v9.35.54-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260862/youtube-music-morphe-module-v9.35.54-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260862/youtube-music-morphe-module-v9.35.54-arm-v7a.zip) |
 | [260850](https://github.com/nullcpy/archive/releases/tag/260850) 🧪 | 2026-12-26 | `9.35.54` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260850/youtube-music-morphe-v9.35.54-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260850/youtube-music-morphe-v9.35.54-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260850/youtube-music-morphe-module-v9.35.54-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260850/youtube-music-morphe-module-v9.35.54-arm-v7a.zip) |
 
