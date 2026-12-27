@@ -1,5 +1,37 @@
 # Threads
 
+## chiggi
+
+### Standard
+
+<details><summary><b>Applied patches: 2</b> . 2 build(s)</summary>
+<ul>
+<li>Hide ads</li>
+<li>Remove AD_ID permission</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260861](https://github.com/nullcpy/archive/releases/tag/260861) | 2026-12-27 | `434.0.0.41.74` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260861/threads-chiggi-v434.0.0.41.74-arm64-v8a.apk) |
+| [260493](https://github.com/nullcpy/archive/releases/tag/260493) | 2026-11-09 | `434.0.0.41.74` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260493/threads-chiggi-v434.0.0.41.74-arm64-v8a.apk) |
+
+### Clone
+
+<details><summary><b>Applied patches: 4</b> . 2 build(s)</summary>
+<ul>
+<li>Change app name</li>
+<li>Change package name</li>
+<li>Hide ads</li>
+<li>Remove AD_ID permission</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260861](https://github.com/nullcpy/archive/releases/tag/260861) | 2026-12-27 | `434.0.0.41.74` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260861/threads-chiggi-clone-v434.0.0.41.74-arm64-v8a.apk) |
+| [260493](https://github.com/nullcpy/archive/releases/tag/260493) | 2026-11-09 | `434.0.0.41.74` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260493/threads-chiggi-clone-v434.0.0.41.74-arm64-v8a.apk) |
+
 ## HushThreads
 
 ### Standard
@@ -161,34 +193,4 @@
 | Build | Date | Version | Download |
 |---|---|---|---|
 | [260474](https://github.com/nullcpy/archive/releases/tag/260474) | 2026-11-06 | `454.0.0.54.79` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260474/threads-hushthreads-v454.0.0.54.79-arm64-v8a.apk) |
-
-## chiggi
-
-### Standard
-
-<details><summary><b>Applied patches: 2</b> . 1 build(s)</summary>
-<ul>
-<li>Hide ads</li>
-<li>Remove AD_ID permission</li>
-</ul>
-</details>
-
-| Build | Date | Version | Download |
-|---|---|---|---|
-| [260493](https://github.com/nullcpy/archive/releases/tag/260493) | 2026-11-09 | `434.0.0.41.74` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260493/threads-chiggi-v434.0.0.41.74-arm64-v8a.apk) |
-
-### Clone
-
-<details><summary><b>Applied patches: 4</b> . 1 build(s)</summary>
-<ul>
-<li>Change app name</li>
-<li>Change package name</li>
-<li>Hide ads</li>
-<li>Remove AD_ID permission</li>
-</ul>
-</details>
-
-| Build | Date | Version | Download |
-|---|---|---|---|
-| [260493](https://github.com/nullcpy/archive/releases/tag/260493) | 2026-11-09 | `434.0.0.41.74` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260493/threads-chiggi-clone-v434.0.0.41.74-arm64-v8a.apk) |
 
