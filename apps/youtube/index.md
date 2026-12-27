@@ -8,7 +8,7 @@ title: "YouTube"
 
 ### Standard
 
-<details><summary><b>Applied patches: 147</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 147</b> . 2 build(s)</summary>
 <ul>
 <li>Add to queue</li>
 <li>AI channel filter</li>
@@ -162,6 +162,7 @@ title: "YouTube"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260864](https://github.com/nullcpy/archive/releases/tag/260864) 🧪 | 2026-12-27 | `21.40.166` | APK: [all](https://github.com/nullcpy/archive/releases/download/260864/youtube-morphe-v21.40.166-all.apk) · Module: [all](https://github.com/nullcpy/archive/releases/download/260864/youtube-morphe-module-v21.40.166-all.zip) |
 | [260862](https://github.com/nullcpy/archive/releases/tag/260862) 🧪 | 2026-12-27 | `21.35.448` | APK: [all](https://github.com/nullcpy/archive/releases/download/260862/youtube-morphe-v21.35.448-all.apk) · Module: [all](https://github.com/nullcpy/archive/releases/download/260862/youtube-morphe-module-v21.35.448-all.zip) |
 
 <details><summary><b>Applied patches: 145</b> . 1 build(s)</summary>
