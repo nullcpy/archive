@@ -4,6 +4,20 @@
 
 ### Standard
 
+<details><summary><b>Applied patches: 5</b> . 1 build(s)</summary>
+<ul>
+<li>Disable telemetry</li>
+<li>Enable Prime</li>
+<li>Remove AI and promotions</li>
+<li>Remove internet &amp; tracking permissions</li>
+<li>Remove location permissions</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260866](https://github.com/nullcpy/archive/releases/tag/260866) | 2026-12-27 | `90900` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260866/nova-launcher-hyzor-v90900-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260866/nova-launcher-hyzor-v90900-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260866/nova-launcher-hyzor-module-v90900-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260866/nova-launcher-hyzor-module-v90900-arm-v7a.zip) |
+
 <details><summary><b>Applied patches: 4</b> . 1 build(s)</summary>
 <ul>
 <li>Disable telemetry</li>
