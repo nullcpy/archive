@@ -4,6 +4,76 @@
 
 ### Standard
 
+<details><summary><b>Applied patches: 61</b> . 1 build(s)</summary>
+<ul>
+<li>Disable Play Store updates</li>
+<li>NewX: Client-side bookmark folders</li>
+<li>NewX: Clone</li>
+<li>NewX: Compact header</li>
+<li>NewX: Crash logs</li>
+<li>NewX: Custom font</li>
+<li>NewX: Custom sharing domain</li>
+<li>NewX: Customize drawer items</li>
+<li>NewX: Customize inline actions</li>
+<li>NewX: Customize navigation bar</li>
+<li>NewX: Customize profile tabs</li>
+<li>NewX: Customize timeline tabs</li>
+<li>NewX: Daily time limit</li>
+<li>NewX: Default video speed</li>
+<li>NewX: Disable automatic timeline refresh</li>
+<li>NewX: Disable video player scrolling</li>
+<li>NewX: Enable quality-of-life feature flags</li>
+<li>NewX: Feature switch overrides</li>
+<li>NewX: Fewer post icons</li>
+<li>NewX: Filter For You by topic</li>
+<li>NewX: Filter posts by keyword</li>
+<li>NewX: Gallery profile Photos tab</li>
+<li>NewX: Glass navigation bar</li>
+<li>NewX: Hidden features</li>
+<li>NewX: Hide AI-generated posts</li>
+<li>NewX: Hide Discover more</li>
+<li>NewX: Hide engagement bait</li>
+<li>NewX: Hide new posts pill</li>
+<li>NewX: Hide posts by verified account type</li>
+<li>NewX: Hide premium upsell</li>
+<li>NewX: Hide profile Grok button</li>
+<li>NewX: Hide Videos for you</li>
+<li>NewX: Hide who to follow</li>
+<li>NewX: Inline download button</li>
+<li>NewX: Keep your place on Home</li>
+<li>NewX: Less tracking</li>
+<li>NewX: Nag shield</li>
+<li>NewX: Open canonical URLs</li>
+<li>NewX: Permanent share links</li>
+<li>NewX: Quieter notifications</li>
+<li>NewX: Redirect downloads to chosen folder</li>
+<li>NewX: Remove ads</li>
+<li>NewX: Remove Grok's text scanner</li>
+<li>NewX: Remove identity checks</li>
+<li>NewX: Remove share tracking parameters</li>
+<li>NewX: Rename History</li>
+<li>NewX: Restore pinned home tab</li>
+<li>NewX: Restore timeline position</li>
+<li>NewX: Restore Twitter branding</li>
+<li>NewX: Set default media tab</li>
+<li>NewX: Set default profile post sorting</li>
+<li>NewX: Set default reply sorting</li>
+<li>NewX: Show sensitive media</li>
+<li>NewX: Simpler composer</li>
+<li>NewX: Stop auto-playing the next video</li>
+<li>NewX: Theme</li>
+<li>NewX: Translator</li>
+<li>NewX: Twitter bird logo</li>
+<li>NewX: Unlock color customization</li>
+<li>NewX: Unlock downloads</li>
+<li>NewX: Update notice</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260863](https://github.com/nullcpy/archive/releases/tag/260863) | 2026-12-27 | `12.54.3-prod.01` | APK: [all](https://github.com/nullcpy/archive/releases/download/260863/twitter-larry-v12.54.3-prod.01-all.apk) |
+
 <details><summary><b>Applied patches: 54</b> . 1 build(s)</summary>
 <ul>
 <li>Disable Play Store updates</li>
@@ -888,65 +958,6 @@
 | [260794](https://github.com/nullcpy/archive/releases/tag/260794) 🧪 | 2026-12-19 | `12.53.0-prod.01` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260794/twitter-piko-newx-v12.53.0-prod.01-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260794/twitter-piko-newx-v12.53.0-prod.01-arm-v7a.apk) |
 | [260744](https://github.com/nullcpy/archive/releases/tag/260744) 🧪 | 2026-12-13 | `12.50.0-prod.01` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260744/twitter-piko-newx-v12.50.0-prod.01-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260744/twitter-piko-newx-v12.50.0-prod.01-arm-v7a.apk) |
 | [260729](https://github.com/nullcpy/archive/releases/tag/260729) 🧪 | 2026-12-12 | `12.50.0-prod.01` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260729/twitter-piko-newx-v12.50.0-prod.01-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260729/twitter-piko-newx-v12.50.0-prod.01-arm-v7a.apk) |
-
-<details><summary><b>Applied patches: 49</b> . 2 build(s)</summary>
-<ul>
-<li>Disable Play Store updates</li>
-<li>NewX: Client-side bookmark folders</li>
-<li>NewX: Crash logs</li>
-<li>NewX: Custom font</li>
-<li>NewX: Custom sharing domain</li>
-<li>NewX: Customize drawer items</li>
-<li>NewX: Customize inline actions</li>
-<li>NewX: Customize media menu items</li>
-<li>NewX: Customize navigation bar</li>
-<li>NewX: Customize post menu items</li>
-<li>NewX: Customize profile tabs</li>
-<li>NewX: Customize timeline tabs</li>
-<li>NewX: Disable automatic timeline refresh</li>
-<li>NewX: Disable blur effects</li>
-<li>NewX: Disable video player scrolling</li>
-<li>NewX: Enable quality-of-life feature flags</li>
-<li>NewX: Feature switch overrides</li>
-<li>NewX: Filter For You by topic</li>
-<li>NewX: Filter posts by keyword</li>
-<li>NewX: Gallery profile Photos tab</li>
-<li>NewX: Hide AI-generated posts</li>
-<li>NewX: Hide compose button</li>
-<li>NewX: Hide Discover more</li>
-<li>NewX: Hide new posts pill</li>
-<li>NewX: Hide post author actions</li>
-<li>NewX: Hide post reply bar</li>
-<li>NewX: Hide posts by verified account type</li>
-<li>NewX: Hide premium upsell</li>
-<li>NewX: Hide Spaces bar</li>
-<li>NewX: Hide timeline tabs bar</li>
-<li>NewX: Hide Videos for you</li>
-<li>NewX: Hide who to follow</li>
-<li>NewX: Inline download button</li>
-<li>NewX: Open canonical URLs</li>
-<li>NewX: Permanent share links</li>
-<li>NewX: Redirect downloads to chosen folder</li>
-<li>NewX: Remove ads</li>
-<li>NewX: Remove share tracking parameters</li>
-<li>NewX: Restore pinned home tab</li>
-<li>NewX: Restore timeline position</li>
-<li>NewX: Set default media tab</li>
-<li>NewX: Set default profile post sorting</li>
-<li>NewX: Set default reply sorting</li>
-<li>NewX: Show poll results</li>
-<li>NewX: Show sensitive media</li>
-<li>NewX: Theme</li>
-<li>NewX: Translator</li>
-<li>NewX: Unlock color customization</li>
-<li>NewX: Unlock downloads</li>
-</ul>
-</details>
-
-| Build | Date | Version | Download |
-|---|---|---|---|
-| [260689](https://github.com/nullcpy/archive/releases/tag/260689) | 2026-12-06 | `12.48.1-prod.01` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260689/twitter-piko-newx-v12.48.1-prod.01-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260689/twitter-piko-newx-v12.48.1-prod.01-arm-v7a.apk) |
-| [260684](https://github.com/nullcpy/archive/releases/tag/260684) 🧪 | 2026-12-06 | `12.48.1-prod.01` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260684/twitter-piko-newx-v12.48.1-prod.01-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260684/twitter-piko-newx-v12.48.1-prod.01-arm-v7a.apk) |
 
 [older builds →](https://github.com/nullcpy/archive/blob/main/apps/twitter/2.md)
 
