@@ -4,46 +4,11 @@ title: "Google Photos"
 
 # Google Photos
 
-## rushiranpise
-
-### Standard
-
-<details><summary><b>Applied patches: 6</b> . 1 build(s)</summary>
-<ul>
-<li>AMOLED dark theme</li>
-<li>Change package name</li>
-<li>Enable DCIM folders backup control</li>
-<li>Fix DCIM folder classification</li>
-<li>MicroG support</li>
-<li>Spoof features</li>
-</ul>
-</details>
-
-| Build | Date | Version | Download |
-|---|---|---|---|
-| [260869](https://github.com/nullcpy/archive/releases/tag/260869) | 2026-12-28 | `7.98.0.1007591100` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260869/google-photos-rushiranpise-v7.98.0.1007591100-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260869/google-photos-rushiranpise-v7.98.0.1007591100-arm-v7a.apk) |
-
-<details><summary><b>Applied patches: 6</b> . 2 build(s)</summary>
-<ul>
-<li>AMOLED dark theme</li>
-<li>Change package name</li>
-<li>Enable DCIM folders backup control</li>
-<li>Fix DCIM folder classification</li>
-<li>GmsCore support</li>
-<li>Spoof features</li>
-</ul>
-</details>
-
-| Build | Date | Version | Download |
-|---|---|---|---|
-| [260768](https://github.com/nullcpy/archive/releases/tag/260768) | 2026-12-16 | `7.98.0.1007591100` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260768/google-photos-rushiranpise-v7.98.0.1007591100-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260768/google-photos-rushiranpise-v7.98.0.1007591100-arm-v7a.apk) |
-| [260401](https://github.com/nullcpy/archive/releases/tag/260401) | 2026-10-28 | `7.98.0.1001971222` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260401/google-photos-rushiranpise-v7.98.0.1001971222-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260401/google-photos-rushiranpise-v7.98.0.1001971222-arm-v7a.apk) |
-
 ## k4z3x0r
 
 ### Standard
 
-<details><summary><b>Applied patches: 33</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 33</b> . 2 build(s)</summary>
 <ul>
 <li>120Hz gallery refresh &amp; keep viewer awake</li>
 <li>AMOLED pure black dark theme</li>
@@ -83,6 +48,7 @@ title: "Google Photos"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260871](https://github.com/nullcpy/archive/releases/tag/260871) | 2026-12-28 | `8.4.0.1038368332` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260871/google-photos-k4z3x0r-v8.4.0.1038368332-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260871/google-photos-k4z3x0r-v8.4.0.1038368332-arm-v7a.apk) |
 | [260869](https://github.com/nullcpy/archive/releases/tag/260869) | 2026-12-28 | `8.4.0.1038368332` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260869/google-photos-k4z3x0r-v8.4.0.1038368332-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260869/google-photos-k4z3x0r-v8.4.0.1038368332-arm-v7a.apk) |
 
 <details><summary><b>Applied patches: 32</b> . 3 build(s)</summary>
@@ -219,7 +185,7 @@ title: "Google Photos"
 
 ### Clone
 
-<details><summary><b>Applied patches: 34</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 34</b> . 2 build(s)</summary>
 <ul>
 <li>120Hz gallery refresh &amp; keep viewer awake</li>
 <li>AMOLED pure black dark theme</li>
@@ -260,6 +226,7 @@ title: "Google Photos"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260871](https://github.com/nullcpy/archive/releases/tag/260871) | 2026-12-28 | `8.4.0.1038368332` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260871/google-photos-k4z3x0r-clone-v8.4.0.1038368332-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260871/google-photos-k4z3x0r-clone-v8.4.0.1038368332-arm-v7a.apk) |
 | [260869](https://github.com/nullcpy/archive/releases/tag/260869) | 2026-12-28 | `8.4.0.1038368332` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260869/google-photos-k4z3x0r-clone-v8.4.0.1038368332-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260869/google-photos-k4z3x0r-clone-v8.4.0.1038368332-arm-v7a.apk) |
 
 <details><summary><b>Applied patches: 33</b> . 3 build(s)</summary>
@@ -352,6 +319,41 @@ title: "Google Photos"
 | [260778](https://github.com/nullcpy/archive/releases/tag/260778) | 2026-12-17 | `8.4.0.1038368332` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260778/google-photos-k4z3x0r-clone-v8.4.0.1038368332-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260778/google-photos-k4z3x0r-clone-v8.4.0.1038368332-arm-v7a.apk) |
 | [260768](https://github.com/nullcpy/archive/releases/tag/260768) | 2026-12-16 | `8.4.0.1038368332` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260768/google-photos-k4z3x0r-clone-v8.4.0.1038368332-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260768/google-photos-k4z3x0r-clone-v8.4.0.1038368332-arm-v7a.apk) |
 | [260766](https://github.com/nullcpy/archive/releases/tag/260766) | 2026-12-16 | `8.3.0.1035852144` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260766/google-photos-k4z3x0r-clone-v8.3.0.1035852144-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260766/google-photos-k4z3x0r-clone-v8.3.0.1035852144-arm-v7a.apk) |
+
+## rushiranpise
+
+### Standard
+
+<details><summary><b>Applied patches: 6</b> . 1 build(s)</summary>
+<ul>
+<li>AMOLED dark theme</li>
+<li>Change package name</li>
+<li>Enable DCIM folders backup control</li>
+<li>Fix DCIM folder classification</li>
+<li>MicroG support</li>
+<li>Spoof features</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260869](https://github.com/nullcpy/archive/releases/tag/260869) | 2026-12-28 | `7.98.0.1007591100` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260869/google-photos-rushiranpise-v7.98.0.1007591100-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260869/google-photos-rushiranpise-v7.98.0.1007591100-arm-v7a.apk) |
+
+<details><summary><b>Applied patches: 6</b> . 2 build(s)</summary>
+<ul>
+<li>AMOLED dark theme</li>
+<li>Change package name</li>
+<li>Enable DCIM folders backup control</li>
+<li>Fix DCIM folder classification</li>
+<li>GmsCore support</li>
+<li>Spoof features</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260768](https://github.com/nullcpy/archive/releases/tag/260768) | 2026-12-16 | `7.98.0.1007591100` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260768/google-photos-rushiranpise-v7.98.0.1007591100-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260768/google-photos-rushiranpise-v7.98.0.1007591100-arm-v7a.apk) |
+| [260401](https://github.com/nullcpy/archive/releases/tag/260401) | 2026-10-28 | `7.98.0.1001971222` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260401/google-photos-rushiranpise-v7.98.0.1001971222-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260401/google-photos-rushiranpise-v7.98.0.1001971222-arm-v7a.apk) |
 
 ## DeVanced
 
