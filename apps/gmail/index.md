@@ -8,6 +8,28 @@ title: "Gmail"
 
 ### Standard
 
+<details><summary><b>Applied patches: 13</b> . 1 build(s)</summary>
+<ul>
+<li>Black theme</li>
+<li>Block remote images</li>
+<li>Extra compact list</li>
+<li>Hide ads</li>
+<li>Hide AI</li>
+<li>Hide Compose button</li>
+<li>Hide sender pictures</li>
+<li>Hide upsells</li>
+<li>Mark as read in notifications</li>
+<li>Open to All inboxes</li>
+<li>Remove telemetry</li>
+<li>Strip link trackers</li>
+<li>Turn off Smart Compose</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260872](https://github.com/nullcpy/archive/releases/tag/260872) | 2026-12-28 | `2026.11.02.1012472355.Release` | APK: [all](https://github.com/nullcpy/archive/releases/download/260872/gmail-bearinmindcat-v2026.11.02.1012472355.Release-all.apk) |
+
 <details><summary><b>Applied patches: 11</b> . 1 build(s)</summary>
 <ul>
 <li>Black theme</li>
@@ -84,6 +106,30 @@ title: "Gmail"
 | [260635](https://github.com/nullcpy/archive/releases/tag/260635) | 2026-11-28 | `2026.11.02.1012472355.Release` | APK: [all](https://github.com/nullcpy/archive/releases/download/260635/gmail-bearinmindcat-v2026.11.02.1012472355.Release-all.apk) |
 
 ### Clone
+
+<details><summary><b>Applied patches: 15</b> . 1 build(s)</summary>
+<ul>
+<li>Add microG-RE support</li>
+<li>Black theme</li>
+<li>Block remote images</li>
+<li>Extra compact list</li>
+<li>Hide ads</li>
+<li>Hide AI</li>
+<li>Hide Compose button</li>
+<li>Hide sender pictures</li>
+<li>Hide upsells</li>
+<li>Mark as read in notifications</li>
+<li>Open to All inboxes</li>
+<li>Remove telemetry</li>
+<li>Skip Play Protect screen</li>
+<li>Strip link trackers</li>
+<li>Turn off Smart Compose</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260872](https://github.com/nullcpy/archive/releases/tag/260872) | 2026-12-28 | `2026.11.02.1012472355.Release` | APK: [all](https://github.com/nullcpy/archive/releases/download/260872/gmail-bearinmindcat-clone-v2026.11.02.1012472355.Release-all.apk) |
 
 <details><summary><b>Applied patches: 13</b> . 1 build(s)</summary>
 <ul>
