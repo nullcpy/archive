@@ -4,7 +4,7 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 1</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 1</b> . 2 build(s)</summary>
 <ul>
 <li>Unlock Word</li>
 </ul>
@@ -12,6 +12,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260869](https://github.com/nullcpy/archive/releases/tag/260869) | 2026-12-28 | `16.0.20228.20090` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260869/microsoft-word-rushiranpise-v16.0.20228.20090-arm64-v8a.apk) |
 | [260768](https://github.com/nullcpy/archive/releases/tag/260768) | 2026-12-16 | `16.0.20228.20090` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260768/microsoft-word-rushiranpise-v16.0.20228.20090-arm64-v8a.apk) |
 
 <details><summary><b>Applied patches: 1</b> . 1 build(s)</summary>

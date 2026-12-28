@@ -1,8 +1,85 @@
 # Google Photos
 
+## rushiranpise
+
+### Standard
+
+<details><summary><b>Applied patches: 6</b> . 1 build(s)</summary>
+<ul>
+<li>AMOLED dark theme</li>
+<li>Change package name</li>
+<li>Enable DCIM folders backup control</li>
+<li>Fix DCIM folder classification</li>
+<li>MicroG support</li>
+<li>Spoof features</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260869](https://github.com/nullcpy/archive/releases/tag/260869) | 2026-12-28 | `7.98.0.1007591100` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260869/google-photos-rushiranpise-v7.98.0.1007591100-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260869/google-photos-rushiranpise-v7.98.0.1007591100-arm-v7a.apk) |
+
+<details><summary><b>Applied patches: 6</b> . 2 build(s)</summary>
+<ul>
+<li>AMOLED dark theme</li>
+<li>Change package name</li>
+<li>Enable DCIM folders backup control</li>
+<li>Fix DCIM folder classification</li>
+<li>GmsCore support</li>
+<li>Spoof features</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260768](https://github.com/nullcpy/archive/releases/tag/260768) | 2026-12-16 | `7.98.0.1007591100` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260768/google-photos-rushiranpise-v7.98.0.1007591100-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260768/google-photos-rushiranpise-v7.98.0.1007591100-arm-v7a.apk) |
+| [260401](https://github.com/nullcpy/archive/releases/tag/260401) | 2026-10-28 | `7.98.0.1001971222` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260401/google-photos-rushiranpise-v7.98.0.1001971222-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260401/google-photos-rushiranpise-v7.98.0.1001971222-arm-v7a.apk) |
+
 ## k4z3x0r
 
 ### Standard
+
+<details><summary><b>Applied patches: 33</b> . 1 build(s)</summary>
+<ul>
+<li>120Hz gallery refresh &amp; keep viewer awake</li>
+<li>AMOLED pure black dark theme</li>
+<li>Biometric &amp; PBKDF2 PIN app lock</li>
+<li>Clean share, EXIF scrub, link sanitizer &amp; profiles</li>
+<li>Customize bottom nav, floating dock &amp; Story fonts</li>
+<li>DCIM Camera roll &amp; per-folder backup control</li>
+<li>Fix wallpaper &amp; permission crashes</li>
+<li>GmsCore / MicroG-RE support</li>
+<li>Hide AI &amp; Gemini tools</li>
+<li>Hide Google One, storage &amp; print store promos</li>
+<li>Hide Memories nags &amp; top stories carousel</li>
+<li>Immich and WebDAV Configuration Preview</li>
+<li>Lift 200 MiB media cap to 10 GiB (4K)</li>
+<li>Live EXIF &amp; camera info viewer HUD</li>
+<li>Local face clustering &amp; private album filters</li>
+<li>Local, SD card &amp; USB OTG media scanner</li>
+<li>MX-style edge brightness &amp; volume viewer gestures</li>
+<li>Photos Aurora Settings Hub</li>
+<li>Photos Phenotype &amp; Dynamic Flag Lab</li>
+<li>Photos zero-telemetry privacy shield</li>
+<li>Pro AI video boost, stabilization &amp; relighting</li>
+<li>Proactive on-device AI &amp; MDD prefetcher</li>
+<li>RAW retention &amp; Locked Folder readiness</li>
+<li>Recents thumbnail &amp; capture privacy shield</li>
+<li>Restore Creations &amp; Made-for-You archive</li>
+<li>Safe Delete &amp; Cloud-Sync 2-tap warning guard</li>
+<li>Smart 4K upload cap, grace window &amp; power guard</li>
+<li>Spoof Pixel device profile</li>
+<li>Storage hygiene, cache &amp; screenshot auto-expiry</li>
+<li>Timeline folder filter &amp; filename EXIF date restorer</li>
+<li>TV Cast 2-tap guard &amp; double-back exit</li>
+<li>Video speed, loop, autoplay &amp; grid preview guard</li>
+<li>Viewer brightness, OLED night dimmer &amp; Ultra HDR SDR</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260869](https://github.com/nullcpy/archive/releases/tag/260869) | 2026-12-28 | `8.4.0.1038368332` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260869/google-photos-k4z3x0r-v8.4.0.1038368332-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260869/google-photos-k4z3x0r-v8.4.0.1038368332-arm-v7a.apk) |
 
 <details><summary><b>Applied patches: 32</b> . 3 build(s)</summary>
 <ul>
@@ -137,6 +214,49 @@
 | [260750](https://github.com/nullcpy/archive/releases/tag/260750) | 2026-12-14 | `8.3.0.1035852144` | APK: [all](https://github.com/nullcpy/archive/releases/download/260750/google-photos-k4z3x0r-v8.3.0.1035852144-all.apk) |
 
 ### Clone
+
+<details><summary><b>Applied patches: 34</b> . 1 build(s)</summary>
+<ul>
+<li>120Hz gallery refresh &amp; keep viewer awake</li>
+<li>AMOLED pure black dark theme</li>
+<li>Biometric &amp; PBKDF2 PIN app lock</li>
+<li>Clean share, EXIF scrub, link sanitizer &amp; profiles</li>
+<li>Customize bottom nav, floating dock &amp; Story fonts</li>
+<li>DCIM Camera roll &amp; per-folder backup control</li>
+<li>Fix wallpaper &amp; permission crashes</li>
+<li>GmsCore / MicroG-RE support</li>
+<li>Hide AI &amp; Gemini tools</li>
+<li>Hide Google One, storage &amp; print store promos</li>
+<li>Hide Memories nags &amp; top stories carousel</li>
+<li>Immich and WebDAV Configuration Preview</li>
+<li>Install beside stock Photos (Clone)</li>
+<li>Lift 200 MiB media cap to 10 GiB (4K)</li>
+<li>Live EXIF &amp; camera info viewer HUD</li>
+<li>Local face clustering &amp; private album filters</li>
+<li>Local, SD card &amp; USB OTG media scanner</li>
+<li>MX-style edge brightness &amp; volume viewer gestures</li>
+<li>Photos Aurora Settings Hub</li>
+<li>Photos Phenotype &amp; Dynamic Flag Lab</li>
+<li>Photos zero-telemetry privacy shield</li>
+<li>Pro AI video boost, stabilization &amp; relighting</li>
+<li>Proactive on-device AI &amp; MDD prefetcher</li>
+<li>RAW retention &amp; Locked Folder readiness</li>
+<li>Recents thumbnail &amp; capture privacy shield</li>
+<li>Restore Creations &amp; Made-for-You archive</li>
+<li>Safe Delete &amp; Cloud-Sync 2-tap warning guard</li>
+<li>Smart 4K upload cap, grace window &amp; power guard</li>
+<li>Spoof Pixel device profile</li>
+<li>Storage hygiene, cache &amp; screenshot auto-expiry</li>
+<li>Timeline folder filter &amp; filename EXIF date restorer</li>
+<li>TV Cast 2-tap guard &amp; double-back exit</li>
+<li>Video speed, loop, autoplay &amp; grid preview guard</li>
+<li>Viewer brightness, OLED night dimmer &amp; Ultra HDR SDR</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260869](https://github.com/nullcpy/archive/releases/tag/260869) | 2026-12-28 | `8.4.0.1038368332` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260869/google-photos-k4z3x0r-clone-v8.4.0.1038368332-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260869/google-photos-k4z3x0r-clone-v8.4.0.1038368332-arm-v7a.apk) |
 
 <details><summary><b>Applied patches: 33</b> . 3 build(s)</summary>
 <ul>
@@ -288,26 +408,6 @@
 | [260849](https://github.com/nullcpy/archive/releases/tag/260849) | 2026-12-26 | `8.4.0.1038368332` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260849/google-photos-kasimeka-v8.4.0.1038368332-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260849/google-photos-kasimeka-v8.4.0.1038368332-arm-v7a.apk) |
 | [260847](https://github.com/nullcpy/archive/releases/tag/260847) | 2026-12-25 | `8.4.0.1038368332` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260847/google-photos-kasimeka-v8.4.0.1038368332-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260847/google-photos-kasimeka-v8.4.0.1038368332-arm-v7a.apk) |
 | [260810](https://github.com/nullcpy/archive/releases/tag/260810) | 2026-12-21 | `8.3.0.1032258758` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260810/google-photos-kasimeka-v8.3.0.1032258758-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260810/google-photos-kasimeka-v8.3.0.1032258758-arm-v7a.apk) |
-
-## rushiranpise
-
-### Standard
-
-<details><summary><b>Applied patches: 6</b> . 2 build(s)</summary>
-<ul>
-<li>AMOLED dark theme</li>
-<li>Change package name</li>
-<li>Enable DCIM folders backup control</li>
-<li>Fix DCIM folder classification</li>
-<li>GmsCore support</li>
-<li>Spoof features</li>
-</ul>
-</details>
-
-| Build | Date | Version | Download |
-|---|---|---|---|
-| [260768](https://github.com/nullcpy/archive/releases/tag/260768) | 2026-12-16 | `7.98.0.1007591100` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260768/google-photos-rushiranpise-v7.98.0.1007591100-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260768/google-photos-rushiranpise-v7.98.0.1007591100-arm-v7a.apk) |
-| [260401](https://github.com/nullcpy/archive/releases/tag/260401) | 2026-10-28 | `7.98.0.1001971222` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260401/google-photos-rushiranpise-v7.98.0.1001971222-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260401/google-photos-rushiranpise-v7.98.0.1001971222-arm-v7a.apk) |
 
 ## AkashSriram
 
