@@ -4,7 +4,7 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 3</b> . 4 build(s)</summary>
+<details><summary><b>Applied patches: 3</b> . 5 build(s)</summary>
 <ul>
 <li>Disable tracking</li>
 <li>Hide ads</li>
@@ -14,6 +14,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260871](https://github.com/nullcpy/archive/releases/tag/260871) | 2026-12-28 | `10.8` | APK: [all](https://github.com/nullcpy/archive/releases/download/260871/moon-reader-hxreborn-v10.8-all.apk) |
 | [260793](https://github.com/nullcpy/archive/releases/tag/260793) | 2026-12-19 | `10.8` | APK: [all](https://github.com/nullcpy/archive/releases/download/260793/moon-reader-hxreborn-v10.8-all.apk) |
 | [260775](https://github.com/nullcpy/archive/releases/tag/260775) | 2026-12-17 | `10.8` | APK: [all](https://github.com/nullcpy/archive/releases/download/260775/moon-reader-hxreborn-v10.8-all.apk) |
 | [260666](https://github.com/nullcpy/archive/releases/tag/260666) | 2026-12-03 | `10.8` | APK: [all](https://github.com/nullcpy/archive/releases/download/260666/moon-reader-hxreborn-v10.8-all.apk) |

@@ -4,7 +4,7 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 15</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 15</b> . 2 build(s)</summary>
 <ul>
 <li>Download generated files</li>
 <li>Fix transfers over VPN</li>
@@ -26,6 +26,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260871](https://github.com/nullcpy/archive/releases/tag/260871) | 2026-12-28 | `4.31.0` | APK: [all](https://github.com/nullcpy/archive/releases/download/260871/terabox-hxreborn-v4.31.0-all.apk) |
 | [260865](https://github.com/nullcpy/archive/releases/tag/260865) | 2026-12-27 | `4.31.0` | APK: [all](https://github.com/nullcpy/archive/releases/download/260865/terabox-hxreborn-v4.31.0-all.apk) |
 
 <details><summary><b>Applied patches: 15</b> . 3 build(s)</summary>

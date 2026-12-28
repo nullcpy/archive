@@ -4,7 +4,7 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 2</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 2</b> . 2 build(s)</summary>
 <ul>
 <li>Disable tracking</li>
 <li>Unlock premium</li>
@@ -13,6 +13,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260871](https://github.com/nullcpy/archive/releases/tag/260871) | 2026-12-28 | `4.54.00` | APK: [all](https://github.com/nullcpy/archive/releases/download/260871/x-plore-file-manager-hxreborn-v4.54.00-all.apk) |
 | [260807](https://github.com/nullcpy/archive/releases/tag/260807) | 2026-12-21 | `4.54.00` | APK: [all](https://github.com/nullcpy/archive/releases/download/260807/x-plore-file-manager-hxreborn-v4.54.00-all.apk) |
 
 <details><summary><b>Applied patches: 1</b> . 9 build(s)</summary>
