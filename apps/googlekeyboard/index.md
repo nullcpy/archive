@@ -8,7 +8,7 @@ title: "Google Keyboard"
 
 ### Standard
 
-<details><summary><b>Applied patches: 46</b> . 4 build(s)</summary>
+<details><summary><b>Applied patches: 46</b> . 5 build(s)</summary>
 <ul>
 <li>Add Gboard Signature Bypass</li>
 <li>Advanced Voice Typing</li>
@@ -61,6 +61,7 @@ title: "Google Keyboard"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260873](https://github.com/nullcpy/archive/releases/tag/260873) | 2026-12-28 | `18.8.3.1022711984-release-arm64-v8a` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260873/google-keyboard-jasonwu1994-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260873/google-keyboard-jasonwu1994-module-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a.zip) |
 | [260868](https://github.com/nullcpy/archive/releases/tag/260868) 🧪 | 2026-12-28 | `18.8.3.1022711984-release-arm64-v8a` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260868/google-keyboard-jasonwu1994-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260868/google-keyboard-jasonwu1994-module-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a.zip) |
 | [260860](https://github.com/nullcpy/archive/releases/tag/260860) 🧪 | 2026-12-27 | `18.8.3.1022711984-release-arm64-v8a` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260860/google-keyboard-jasonwu1994-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260860/google-keyboard-jasonwu1994-module-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a.zip) |
 | [260851](https://github.com/nullcpy/archive/releases/tag/260851) | 2026-12-26 | `18.8.3.1022711984-release-arm64-v8a` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260851/google-keyboard-jasonwu1994-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260851/google-keyboard-jasonwu1994-module-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a.zip) |
