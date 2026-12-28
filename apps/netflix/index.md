@@ -8,7 +8,7 @@ title: "Netflix"
 
 ### Android TV
 
-<details><summary><b>Applied patches: 4</b> . 12 build(s)</summary>
+<details><summary><b>Applied patches: 4</b> . 13 build(s)</summary>
 <ul>
 <li>Clone Netflix</li>
 <li>Disable Netflix CertCheck</li>
@@ -19,6 +19,7 @@ title: "Netflix"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260869](https://github.com/nullcpy/archive/releases/tag/260869) | 2026-12-28 | `13.2.2` | APK: [arm](https://github.com/nullcpy/archive/releases/download/260869/netflix-ajstrick81-android-tv-v13.2.2-arm-v7a.apk) |
 | [260867](https://github.com/nullcpy/archive/releases/tag/260867) | 2026-12-27 | `13.2.2` | APK: [arm](https://github.com/nullcpy/archive/releases/download/260867/netflix-ajstrick81-android-tv-v13.2.2-arm-v7a.apk) |
 | [260846](https://github.com/nullcpy/archive/releases/tag/260846) | 2026-12-25 | `13.2.2` | APK: [arm](https://github.com/nullcpy/archive/releases/download/260846/netflix-ajstrick81-android-tv-v13.2.2-arm-v7a.apk) |
 | [260818](https://github.com/nullcpy/archive/releases/tag/260818) | 2026-12-22 | `13.2.2` | APK: [arm](https://github.com/nullcpy/archive/releases/download/260818/netflix-ajstrick81-android-tv-v13.2.2-arm-v7a.apk) |

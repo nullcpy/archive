@@ -8,7 +8,7 @@ title: "Telegram"
 
 ### Google Play
 
-<details><summary><b>Applied patches: 14</b> . 2 build(s)</summary>
+<details><summary><b>Applied patches: 14</b> . 3 build(s)</summary>
 <ul>
 <li>Anti-delete messages</li>
 <li>Anti-disappearing media</li>
@@ -29,6 +29,7 @@ title: "Telegram"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260869](https://github.com/nullcpy/archive/releases/tag/260869) | 2026-12-28 | `12.10.1` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260869/telegram-rushiranpise-google-play-v12.10.1-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260869/telegram-rushiranpise-google-play-v12.10.1-arm-v7a.apk) |
 | [260768](https://github.com/nullcpy/archive/releases/tag/260768) | 2026-12-16 | `12.10.1` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260768/telegram-rushiranpise-google-play-v12.10.1-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260768/telegram-rushiranpise-google-play-v12.10.1-arm-v7a.apk) |
 | [260401](https://github.com/nullcpy/archive/releases/tag/260401) | 2026-10-28 | `12.10.1` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260401/telegram-rushiranpise-google-play-v12.10.1-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260401/telegram-rushiranpise-google-play-v12.10.1-arm-v7a.apk) |
 
