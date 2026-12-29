@@ -8,6 +8,19 @@ title: "Internet Speed Meter Lite"
 
 ### Standard
 
+<details><summary><b>Applied patches: 4</b> . 1 build(s)</summary>
+<ul>
+<li>Disable tracking</li>
+<li>Fix speed missing from status bar</li>
+<li>Remove ads</li>
+<li>Unlock premium</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260878](https://github.com/nullcpy/archive/releases/tag/260878) | 2026-12-29 | `1.7.0-lite` | APK: [all](https://github.com/nullcpy/archive/releases/download/260878/internet-speed-meter-lite-hxreborn-v1.7.0-lite-all.apk) |
+
 <details><summary><b>Applied patches: 3</b> . 31 build(s)</summary>
 <ul>
 <li>Disable tracking</li>

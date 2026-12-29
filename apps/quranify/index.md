@@ -8,7 +8,7 @@ title: "Quranify"
 
 ### Standard
 
-<details><summary><b>Applied patches: 1</b> . 10 build(s)</summary>
+<details><summary><b>Applied patches: 1</b> . 11 build(s)</summary>
 <ul>
 <li>Unlock premium</li>
 </ul>
@@ -16,6 +16,7 @@ title: "Quranify"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260878](https://github.com/nullcpy/archive/releases/tag/260878) | 2026-12-29 | `2.4.1` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260878/quranify-hxreborn-v2.4.1-arm64-v8a.apk) |
 | [260871](https://github.com/nullcpy/archive/releases/tag/260871) | 2026-12-28 | `2.4.1` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260871/quranify-hxreborn-v2.4.1-arm64-v8a.apk) |
 | [260842](https://github.com/nullcpy/archive/releases/tag/260842) | 2026-12-25 | `2.4.1` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260842/quranify-hxreborn-v2.4.1-arm64-v8a.apk) |
 | [260807](https://github.com/nullcpy/archive/releases/tag/260807) | 2026-12-21 | `2.4.1` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260807/quranify-hxreborn-v2.4.1-arm64-v8a.apk) |
