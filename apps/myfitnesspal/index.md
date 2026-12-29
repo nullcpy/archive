@@ -8,7 +8,7 @@ title: "MyFitnessPal"
 
 ### Standard
 
-<details><summary><b>Applied patches: 3</b> . 2 build(s)</summary>
+<details><summary><b>Applied patches: 3</b> . 3 build(s)</summary>
 <ul>
 <li>Disable ads</li>
 <li>Disable telemetry</li>
@@ -18,6 +18,7 @@ title: "MyFitnessPal"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260879](https://github.com/nullcpy/archive/releases/tag/260879) | 2026-12-29 | `26.50.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260879/myfitnesspal-heval99-v26.50.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260879/myfitnesspal-heval99-v26.50.0-arm-v7a.apk) |
 | [260753](https://github.com/nullcpy/archive/releases/tag/260753) | 2026-12-15 | `26.49.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260753/myfitnesspal-heval99-v26.49.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260753/myfitnesspal-heval99-v26.49.0-arm-v7a.apk) |
 | [260673](https://github.com/nullcpy/archive/releases/tag/260673) | 2026-12-04 | `26.47.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260673/myfitnesspal-heval99-v26.47.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260673/myfitnesspal-heval99-v26.47.0-arm-v7a.apk) |
 

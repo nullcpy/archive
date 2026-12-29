@@ -8,7 +8,7 @@ title: "TradingView"
 
 ### Standard
 
-<details><summary><b>Applied patches: 19</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 19</b> . 2 build(s)</summary>
 <ul>
 <li>Disable analytics</li>
 <li>Fix Google sign-in</li>
@@ -34,6 +34,7 @@ title: "TradingView"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260879](https://github.com/nullcpy/archive/releases/tag/260879) | 2026-12-29 | `1.20.87.2.1002610` | APK: [all](https://github.com/nullcpy/archive/releases/download/260879/tradingview-hxreborn-v1.20.87.2.1002610-all.apk) |
 | [260878](https://github.com/nullcpy/archive/releases/tag/260878) | 2026-12-29 | `1.20.87.2.1002610` | APK: [all](https://github.com/nullcpy/archive/releases/download/260878/tradingview-hxreborn-v1.20.87.2.1002610-all.apk) |
 
 <details><summary><b>Applied patches: 18</b> . 1 build(s)</summary>
