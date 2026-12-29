@@ -4,6 +4,49 @@
 
 ### Standard
 
+<details><summary><b>Applied patches: 34</b> . 1 build(s)</summary>
+<ul>
+<li>Accent color</li>
+<li>App theme</li>
+<li>Background listening</li>
+<li>Clock and battery page indicators</li>
+<li>Colored quotes</li>
+<li>Copy with source</li>
+<li>Custom fonts</li>
+<li>Dictionary section</li>
+<li>Dictionary word colors</li>
+<li>Full book descriptions</li>
+<li>Import log-named text files</li>
+<li>Library full screen</li>
+<li>Library view modes</li>
+<li>Lock screen on Read chapter aloud</li>
+<li>Material 3 controls</li>
+<li>More sleep timer choices</li>
+<li>Omit words and symbols</li>
+<li>Open only books and documents</li>
+<li>Page counter in long chapters</li>
+<li>Page thumbnails</li>
+<li>Pause Read aloud for short sounds</li>
+<li>Quotes and notes section</li>
+<li>Read aloud from selection</li>
+<li>Read aloud notification controls</li>
+<li>Read chapter aloud</li>
+<li>Read footnotes aloud</li>
+<li>Remove nags</li>
+<li>Search bookmarks and quotes</li>
+<li>Search selection in book</li>
+<li>Skip headers and footers</li>
+<li>Speech pitch slider</li>
+<li>Speech rate slider</li>
+<li>Spoken sentence highlight color</li>
+<li>Stop Read aloud at book end</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260878](https://github.com/nullcpy/archive/releases/tag/260878) | 2026-12-29 | `26.11.06+2360` | APK: [all](https://github.com/nullcpy/archive/releases/download/260878/readera-hxreborn-v26.11.06+2360-all.apk) |
+
 <details><summary><b>Applied patches: 31</b> . 9 build(s)</summary>
 <ul>
 <li>Accent color</li>
