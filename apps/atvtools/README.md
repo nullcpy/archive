@@ -4,6 +4,16 @@
 
 ### Standard
 
+<details><summary><b>Applied patches: 1</b> . 1 build(s)</summary>
+<ul>
+<li>Unlock premium</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260882](https://github.com/nullcpy/archive/releases/tag/260882) | 2026-12-30 | `1.3.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260882/atvtools-hxreborn-v1.3.2-all.apk) |
+
 <details><summary><b>Applied patches: 1</b> . 5 build(s)</summary>
 <ul>
 <li>Unlock premium</li>
