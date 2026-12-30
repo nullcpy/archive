@@ -8,7 +8,7 @@ title: "Gmail"
 
 ### Standard
 
-<details><summary><b>Applied patches: 14</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 14</b> . 2 build(s)</summary>
 <ul>
 <li>Black theme</li>
 <li>Block remote images</li>
@@ -29,6 +29,7 @@ title: "Gmail"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260887](https://github.com/nullcpy/archive/releases/tag/260887) | 2026-12-30 | `2026.11.02.1012472355.Release` | APK: [all](https://github.com/nullcpy/archive/releases/download/260887/gmail-bearinmindcat-v2026.11.02.1012472355.Release-all.apk) |
 | [260873](https://github.com/nullcpy/archive/releases/tag/260873) | 2026-12-28 | `2026.11.02.1012472355.Release` | APK: [all](https://github.com/nullcpy/archive/releases/download/260873/gmail-bearinmindcat-v2026.11.02.1012472355.Release-all.apk) |
 
 <details><summary><b>Applied patches: 13</b> . 1 build(s)</summary>
@@ -130,7 +131,7 @@ title: "Gmail"
 
 ### Clone
 
-<details><summary><b>Applied patches: 16</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 16</b> . 2 build(s)</summary>
 <ul>
 <li>Add microG-RE support</li>
 <li>Black theme</li>
@@ -153,6 +154,7 @@ title: "Gmail"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260887](https://github.com/nullcpy/archive/releases/tag/260887) | 2026-12-30 | `2026.11.02.1012472355.Release` | APK: [all](https://github.com/nullcpy/archive/releases/download/260887/gmail-bearinmindcat-clone-v2026.11.02.1012472355.Release-all.apk) |
 | [260873](https://github.com/nullcpy/archive/releases/tag/260873) | 2026-12-28 | `2026.11.02.1012472355.Release` | APK: [all](https://github.com/nullcpy/archive/releases/download/260873/gmail-bearinmindcat-clone-v2026.11.02.1012472355.Release-all.apk) |
 
 <details><summary><b>Applied patches: 15</b> . 1 build(s)</summary>

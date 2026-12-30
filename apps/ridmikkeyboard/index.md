@@ -8,7 +8,7 @@ title: "Ridmik Keyboard"
 
 ### Standard
 
-<details><summary><b>Applied patches: 3</b> . 2 build(s)</summary>
+<details><summary><b>Applied patches: 3</b> . 3 build(s)</summary>
 <ul>
 <li>Disable cut and paste on long press</li>
 <li>Disable space bar cursor control</li>
@@ -18,6 +18,7 @@ title: "Ridmik Keyboard"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260887](https://github.com/nullcpy/archive/releases/tag/260887) | 2026-12-30 | `21.1.0` | APK: [all](https://github.com/nullcpy/archive/releases/download/260887/ridmik-keyboard-hxreborn-v21.1.0-all.apk) |
 | [260879](https://github.com/nullcpy/archive/releases/tag/260879) | 2026-12-29 | `21.1.0` | APK: [all](https://github.com/nullcpy/archive/releases/download/260879/ridmik-keyboard-hxreborn-v21.1.0-all.apk) |
 | [260878](https://github.com/nullcpy/archive/releases/tag/260878) | 2026-12-29 | `21.1.0` | APK: [all](https://github.com/nullcpy/archive/releases/download/260878/ridmik-keyboard-hxreborn-v21.1.0-all.apk) |
 

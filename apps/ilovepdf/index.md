@@ -8,7 +8,7 @@ title: "iLovePDF"
 
 ### Standard
 
-<details><summary><b>Applied patches: 4</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 4</b> . 2 build(s)</summary>
 <ul>
 <li>GmsCore support</li>
 <li>Pick pictures from the gallery</li>
@@ -19,6 +19,7 @@ title: "iLovePDF"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260887](https://github.com/nullcpy/archive/releases/tag/260887) | 2026-12-30 | `4.3.0` | APK: [all](https://github.com/nullcpy/archive/releases/download/260887/ilovepdf-hxreborn-v4.3.0-all.apk) |
 | [260878](https://github.com/nullcpy/archive/releases/tag/260878) | 2026-12-29 | `4.3.0` | APK: [all](https://github.com/nullcpy/archive/releases/download/260878/ilovepdf-hxreborn-v4.3.0-all.apk) |
 
 <details><summary><b>Applied patches: 3</b> . 5 build(s)</summary>
