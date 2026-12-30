@@ -4,7 +4,7 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 8</b> . 4 build(s)</summary>
+<details><summary><b>Applied patches: 8</b> . 5 build(s)</summary>
 <ul>
 <li>Copy answers as plain text (ChatGPT)</li>
 <li>Disable Play Store updates (ChatGPT)</li>
@@ -19,6 +19,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260885](https://github.com/nullcpy/archive/releases/tag/260885) | 2026-12-30 | `1.2026.356` | APK: [all](https://github.com/nullcpy/archive/releases/download/260885/chatgpt-lokesh-v1.2026.356-all.apk) |
 | [260876](https://github.com/nullcpy/archive/releases/tag/260876) | 2026-12-29 | `1.2026.356` | APK: [all](https://github.com/nullcpy/archive/releases/download/260876/chatgpt-lokesh-v1.2026.356-all.apk) |
 | [260872](https://github.com/nullcpy/archive/releases/tag/260872) | 2026-12-28 | `1.2026.356` | APK: [all](https://github.com/nullcpy/archive/releases/download/260872/chatgpt-lokesh-v1.2026.356-all.apk) |
 | [260856](https://github.com/nullcpy/archive/releases/tag/260856) | 2026-12-26 | `1.2026.356` | APK: [all](https://github.com/nullcpy/archive/releases/download/260856/chatgpt-lokesh-v1.2026.356-all.apk) |
