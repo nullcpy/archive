@@ -4,7 +4,7 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 1</b> . 6 build(s)</summary>
+<details><summary><b>Applied patches: 1</b> . 7 build(s)</summary>
 <ul>
 <li>Unlock premium</li>
 </ul>
@@ -12,6 +12,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260887](https://github.com/nullcpy/archive/releases/tag/260887) | 2026-12-30 | `6.14.1build540` | APK: [all](https://github.com/nullcpy/archive/releases/download/260887/musicolet-hxreborn-v6.14.1build540-all.apk) |
 | [260878](https://github.com/nullcpy/archive/releases/tag/260878) | 2026-12-29 | `6.14.1build540` | APK: [all](https://github.com/nullcpy/archive/releases/download/260878/musicolet-hxreborn-v6.14.1build540-all.apk) |
 | [260871](https://github.com/nullcpy/archive/releases/tag/260871) | 2026-12-28 | `6.14.1build540` | APK: [all](https://github.com/nullcpy/archive/releases/download/260871/musicolet-hxreborn-v6.14.1build540-all.apk) |
 | [260793](https://github.com/nullcpy/archive/releases/tag/260793) | 2026-12-19 | `6.14.1build540` | APK: [all](https://github.com/nullcpy/archive/releases/download/260793/musicolet-hxreborn-v6.14.1build540-all.apk) |

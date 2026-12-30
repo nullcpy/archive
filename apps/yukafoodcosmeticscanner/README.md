@@ -4,7 +4,7 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 2</b> . 9 build(s)</summary>
+<details><summary><b>Applied patches: 2</b> . 10 build(s)</summary>
 <ul>
 <li>Hide Search tab</li>
 <li>Unlock premium</li>
@@ -13,6 +13,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260887](https://github.com/nullcpy/archive/releases/tag/260887) | 2026-12-30 | `5.9.1` | APK: [all](https://github.com/nullcpy/archive/releases/download/260887/yuka-food-cosmetic-scanner-hxreborn-v5.9.1-all.apk) |
 | [260878](https://github.com/nullcpy/archive/releases/tag/260878) | 2026-12-29 | `5.9.1` | APK: [all](https://github.com/nullcpy/archive/releases/download/260878/yuka-food-cosmetic-scanner-hxreborn-v5.9.1-all.apk) |
 | [260871](https://github.com/nullcpy/archive/releases/tag/260871) | 2026-12-28 | `5.9.1` | APK: [all](https://github.com/nullcpy/archive/releases/download/260871/yuka-food-cosmetic-scanner-hxreborn-v5.9.1-all.apk) |
 | [260861](https://github.com/nullcpy/archive/releases/tag/260861) | 2026-12-27 | `5.9.1` | APK: [all](https://github.com/nullcpy/archive/releases/download/260861/yuka-food-cosmetic-scanner-hxreborn-v5.9.1-all.apk) |

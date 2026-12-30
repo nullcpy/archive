@@ -4,6 +4,32 @@
 
 ### Standard
 
+<details><summary><b>Applied patches: 17</b> . 1 build(s)</summary>
+<ul>
+<li>Always show entire message</li>
+<li>AMOLED dark theme</li>
+<li>Choose launcher icon</li>
+<li>Custom accent color</li>
+<li>Hide layout components</li>
+<li>Hide upgrade promotions</li>
+<li>Keep list position</li>
+<li>Keep text size while writing</li>
+<li>M3E loading indicator</li>
+<li>Material 3 switches</li>
+<li>Per-account notifications</li>
+<li>Remove 'Sent from' signature</li>
+<li>Remove free accounts limit</li>
+<li>Scheduled Trash and Spam deletion</li>
+<li>Show newest message first</li>
+<li>Swipe to switch accounts</li>
+<li>Unlock custom time picker</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260887](https://github.com/nullcpy/archive/releases/tag/260887) | 2026-12-30 | `7.12.16` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260887/proton-mail-hxreborn-v7.12.16-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260887/proton-mail-hxreborn-v7.12.16-arm-v7a.apk) |
+
 <details><summary><b>Applied patches: 16</b> . 2 build(s)</summary>
 <ul>
 <li>Always show entire message</li>
