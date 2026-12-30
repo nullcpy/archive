@@ -8,7 +8,7 @@ title: "Google Photos"
 
 ### Standard
 
-<details><summary><b>Applied patches: 33</b> . 2 build(s)</summary>
+<details><summary><b>Applied patches: 33</b> . 3 build(s)</summary>
 <ul>
 <li>120Hz gallery refresh &amp; keep viewer awake</li>
 <li>AMOLED pure black dark theme</li>
@@ -48,6 +48,7 @@ title: "Google Photos"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260885](https://github.com/nullcpy/archive/releases/tag/260885) | 2026-12-30 | `8.4.0.1038368332` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260885/google-photos-k4z3x0r-v8.4.0.1038368332-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260885/google-photos-k4z3x0r-v8.4.0.1038368332-arm-v7a.apk) |
 | [260871](https://github.com/nullcpy/archive/releases/tag/260871) | 2026-12-28 | `8.4.0.1038368332` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260871/google-photos-k4z3x0r-v8.4.0.1038368332-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260871/google-photos-k4z3x0r-v8.4.0.1038368332-arm-v7a.apk) |
 | [260869](https://github.com/nullcpy/archive/releases/tag/260869) | 2026-12-28 | `8.4.0.1038368332` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260869/google-photos-k4z3x0r-v8.4.0.1038368332-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260869/google-photos-k4z3x0r-v8.4.0.1038368332-arm-v7a.apk) |
 
@@ -185,7 +186,7 @@ title: "Google Photos"
 
 ### Clone
 
-<details><summary><b>Applied patches: 34</b> . 2 build(s)</summary>
+<details><summary><b>Applied patches: 34</b> . 3 build(s)</summary>
 <ul>
 <li>120Hz gallery refresh &amp; keep viewer awake</li>
 <li>AMOLED pure black dark theme</li>
@@ -226,6 +227,7 @@ title: "Google Photos"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260885](https://github.com/nullcpy/archive/releases/tag/260885) | 2026-12-30 | `8.4.0.1038368332` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260885/google-photos-k4z3x0r-clone-v8.4.0.1038368332-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260885/google-photos-k4z3x0r-clone-v8.4.0.1038368332-arm-v7a.apk) |
 | [260871](https://github.com/nullcpy/archive/releases/tag/260871) | 2026-12-28 | `8.4.0.1038368332` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260871/google-photos-k4z3x0r-clone-v8.4.0.1038368332-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260871/google-photos-k4z3x0r-clone-v8.4.0.1038368332-arm-v7a.apk) |
 | [260869](https://github.com/nullcpy/archive/releases/tag/260869) | 2026-12-28 | `8.4.0.1038368332` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260869/google-photos-k4z3x0r-clone-v8.4.0.1038368332-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260869/google-photos-k4z3x0r-clone-v8.4.0.1038368332-arm-v7a.apk) |
 

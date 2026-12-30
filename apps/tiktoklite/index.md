@@ -8,7 +8,7 @@ title: "TikTok Lite"
 
 ### Standard
 
-<details><summary><b>Applied patches: 20</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 20</b> . 2 build(s)</summary>
 <ul>
 <li>Always show publish date</li>
 <li>Block contact list access</li>
@@ -35,6 +35,7 @@ title: "TikTok Lite"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260885](https://github.com/nullcpy/archive/releases/tag/260885) | 2026-12-30 | `47.8.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260885/tiktok-lite-hushfeed-v47.8.2-all.apk) |
 | [260844](https://github.com/nullcpy/archive/releases/tag/260844) | 2026-12-25 | `47.8.2` | APK: [all](https://github.com/nullcpy/archive/releases/download/260844/tiktok-lite-hushfeed-v47.8.2-all.apk) |
 
 ## kurageno8156
