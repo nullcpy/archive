@@ -4,7 +4,7 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 52</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 52</b> . 2 build(s)</summary>
 <ul>
 <li>Disable Play Store updates</li>
 <li>NewX: Client-side bookmark folders</li>
@@ -63,6 +63,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260891](https://github.com/nullcpy/archive/releases/tag/260891) 🧪 | 2026-12-31 | `12.54.3-prod.01` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260891/twitter-piko-v12.54.3-prod.01-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260891/twitter-piko-v12.54.3-prod.01-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260891/twitter-piko-module-v12.54.3-prod.01-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260891/twitter-piko-module-v12.54.3-prod.01-arm-v7a.zip) |
 | [260886](https://github.com/nullcpy/archive/releases/tag/260886) 🧪 | 2026-12-30 | `12.54.3-prod.01` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260886/twitter-piko-v12.54.3-prod.01-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260886/twitter-piko-v12.54.3-prod.01-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260886/twitter-piko-module-v12.54.3-prod.01-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260886/twitter-piko-module-v12.54.3-prod.01-arm-v7a.zip) |
 
 <details><summary><b>Applied patches: 74</b> . 13 build(s)</summary>
@@ -384,7 +385,7 @@
 
 ### Material You
 
-<details><summary><b>Applied patches: 52</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 52</b> . 2 build(s)</summary>
 <ul>
 <li>Disable Play Store updates</li>
 <li>NewX: Client-side bookmark folders</li>
@@ -443,6 +444,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260891](https://github.com/nullcpy/archive/releases/tag/260891) 🧪 | 2026-12-31 | `12.54.3-prod.01` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260891/twitter-piko-material-you-v12.54.3-prod.01-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260891/twitter-piko-material-you-v12.54.3-prod.01-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260891/twitter-piko-material-you-module-v12.54.3-prod.01-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260891/twitter-piko-material-you-module-v12.54.3-prod.01-arm-v7a.zip) |
 | [260886](https://github.com/nullcpy/archive/releases/tag/260886) 🧪 | 2026-12-30 | `12.54.3-prod.01` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260886/twitter-piko-material-you-v12.54.3-prod.01-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260886/twitter-piko-material-you-v12.54.3-prod.01-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260886/twitter-piko-material-you-module-v12.54.3-prod.01-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260886/twitter-piko-material-you-module-v12.54.3-prod.01-arm-v7a.zip) |
 
 <details><summary><b>Applied patches: 76</b> . 13 build(s)</summary>
@@ -727,7 +729,7 @@
 
 ### NewX
 
-<details><summary><b>Applied patches: 52</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 52</b> . 2 build(s)</summary>
 <ul>
 <li>Disable Play Store updates</li>
 <li>NewX: Client-side bookmark folders</li>
@@ -786,6 +788,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260891](https://github.com/nullcpy/archive/releases/tag/260891) 🧪 | 2026-12-31 | `12.54.3-prod.01` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260891/twitter-piko-newx-v12.54.3-prod.01-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260891/twitter-piko-newx-v12.54.3-prod.01-arm-v7a.apk) |
 | [260886](https://github.com/nullcpy/archive/releases/tag/260886) 🧪 | 2026-12-30 | `12.54.3-prod.01` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260886/twitter-piko-newx-v12.54.3-prod.01-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260886/twitter-piko-newx-v12.54.3-prod.01-arm-v7a.apk) |
 
 [older builds →](https://github.com/nullcpy/archive/blob/main/apps/twitter/2.md)
