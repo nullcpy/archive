@@ -8,6 +8,105 @@ title: "Reddit"
 
 ### Experimental
 
+<details><summary><b>Applied patches: 41</b> . 3 build(s)</summary>
+<ul>
+<li>App icon</li>
+<li>Copy text</li>
+<li>Custom font</li>
+<li>Customize post layout</li>
+<li>Disable modern home</li>
+<li>Disable screenshot popup</li>
+<li>Download location</li>
+<li>Feed auto-scroll</li>
+<li>Feed media max height</li>
+<li>Flair filters</li>
+<li>Force system font</li>
+<li>Full width feed media</li>
+<li>Hide ads</li>
+<li>Hide Ask button</li>
+<li>Hide communities shelf</li>
+<li>Hide home tabs</li>
+<li>Hide interactive posts</li>
+<li>Hide media viewer components</li>
+<li>Hide navigation buttons</li>
+<li>Hide post buttons</li>
+<li>Hide sidebar components</li>
+<li>Hide Trending shelves</li>
+<li>Hide Videos for you shelf</li>
+<li>High quality avatars</li>
+<li>Keep feed position</li>
+<li>Keyword filters</li>
+<li>Media viewer black background</li>
+<li>Media viewer fade</li>
+<li>Open links directly</li>
+<li>Open links externally</li>
+<li>Open system share sheet</li>
+<li>Post side panel</li>
+<li>Redgifs audio</li>
+<li>Remember collapsed comments</li>
+<li>Remove subreddit dialog</li>
+<li>Sanitize sharing links</li>
+<li>Share post content</li>
+<li>Show flairs in home feed</li>
+<li>Spoof signature</li>
+<li>Start as guest</li>
+<li>Tablet grid feed</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260590](https://github.com/nullcpy/archive/releases/tag/260590) 🧪 | 2026-11-22 | `2026.47.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260590/reddit-morphe-experimental-v2026.47.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260590/reddit-morphe-experimental-v2026.47.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260590/reddit-morphe-experimental-module-v2026.47.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260590/reddit-morphe-experimental-module-v2026.47.0-arm-v7a.zip) |
+| [260586](https://github.com/nullcpy/archive/releases/tag/260586) 🧪 | 2026-11-21 | `2026.47.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260586/reddit-morphe-experimental-v2026.47.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260586/reddit-morphe-experimental-v2026.47.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260586/reddit-morphe-experimental-module-v2026.47.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260586/reddit-morphe-experimental-module-v2026.47.0-arm-v7a.zip) |
+| [260580](https://github.com/nullcpy/archive/releases/tag/260580) 🧪 | 2026-11-20 | `2026.47.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260580/reddit-morphe-experimental-v2026.47.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260580/reddit-morphe-experimental-v2026.47.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260580/reddit-morphe-experimental-module-v2026.47.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260580/reddit-morphe-experimental-module-v2026.47.0-arm-v7a.zip) |
+
+<details><summary><b>Applied patches: 38</b> . 1 build(s)</summary>
+<ul>
+<li>App icon</li>
+<li>Copy text</li>
+<li>Custom font</li>
+<li>Customize post layout</li>
+<li>Disable modern home</li>
+<li>Disable screenshot popup</li>
+<li>Download location</li>
+<li>Feed auto-scroll</li>
+<li>Feed media max height</li>
+<li>Flair filters</li>
+<li>Force system font</li>
+<li>Full width feed media</li>
+<li>Hide ads</li>
+<li>Hide Ask button</li>
+<li>Hide communities shelf</li>
+<li>Hide interactive posts</li>
+<li>Hide media viewer components</li>
+<li>Hide navigation buttons</li>
+<li>Hide sidebar components</li>
+<li>Hide Trending shelves</li>
+<li>High quality avatars</li>
+<li>Keep feed position</li>
+<li>Keyword filters</li>
+<li>Media viewer black background</li>
+<li>Media viewer fade</li>
+<li>Open links directly</li>
+<li>Open links externally</li>
+<li>Open system share sheet</li>
+<li>Post side panel</li>
+<li>Redgifs audio</li>
+<li>Remember collapsed comments</li>
+<li>Remove subreddit dialog</li>
+<li>Sanitize sharing links</li>
+<li>Share post content</li>
+<li>Show flairs in home feed</li>
+<li>Spoof signature</li>
+<li>Start as guest</li>
+<li>Tablet grid feed</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260573](https://github.com/nullcpy/archive/releases/tag/260573) 🧪 | 2026-11-19 | `2026.46.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260573/reddit-morphe-experimental-v2026.46.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260573/reddit-morphe-experimental-v2026.46.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260573/reddit-morphe-experimental-module-v2026.46.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260573/reddit-morphe-experimental-module-v2026.46.0-arm-v7a.zip) |
+
 <details><summary><b>Applied patches: 34</b> . 1 build(s)</summary>
 <ul>
 <li>App icon</li>
@@ -160,29 +259,6 @@ title: "Reddit"
 | [260362](https://github.com/nullcpy/archive/releases/tag/260362) 🧪 | 2026-10-24 | `2026.42.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260362/reddit-morphe-experimental-v2026.42.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260362/reddit-morphe-experimental-v2026.42.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260362/reddit-morphe-experimental-module-v2026.42.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260362/reddit-morphe-experimental-module-v2026.42.0-arm-v7a.zip) |
 | [260360](https://github.com/nullcpy/archive/releases/tag/260360) 🧪 | 2026-10-24 | `2026.42.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260360/reddit-morphe-experimental-v2026.42.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260360/reddit-morphe-experimental-v2026.42.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260360/reddit-morphe-experimental-module-v2026.42.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260360/reddit-morphe-experimental-module-v2026.42.0-arm-v7a.zip) |
 | [260350](https://github.com/nullcpy/archive/releases/tag/260350) 🧪 | 2026-10-23 | `2026.42.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260350/reddit-morphe-experimental-v2026.42.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260350/reddit-morphe-experimental-v2026.42.0-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260350/reddit-morphe-experimental-module-v2026.42.0-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260350/reddit-morphe-experimental-module-v2026.42.0-arm-v7a.zip) |
-
-## adobo
-
-### Standard
-
-<details><summary><b>Applied patches: 9</b> . 2 build(s)</summary>
-<ul>
-<li>Colorize comment indent lines</li>
-<li>Disable home screen redirect</li>
-<li>Disable screenshot banner</li>
-<li>Hide community menu badge</li>
-<li>Hide post view counts</li>
-<li>Hide related posts</li>
-<li>Open external links directly</li>
-<li>Remove ads and telemetry</li>
-<li>Sanitize share links</li>
-</ul>
-</details>
-
-| Build | Date | Version | Download |
-|---|---|---|---|
-| [260587](https://github.com/nullcpy/archive/releases/tag/260587) | 2026-11-21 | `2026.47.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260587/reddit-adobo-v2026.47.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260587/reddit-adobo-v2026.47.0-arm-v7a.apk) |
-| [260374](https://github.com/nullcpy/archive/releases/tag/260374) | 2026-10-25 | `2026.43.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260374/reddit-adobo-v2026.43.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260374/reddit-adobo-v2026.43.0-arm-v7a.apk) |
 
 [← newer builds](https://nullcpy.github.io/archive/apps/reddit/page-3.html)
 

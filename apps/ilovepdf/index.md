@@ -8,6 +8,20 @@ title: "iLovePDF"
 
 ### Standard
 
+<details><summary><b>Applied patches: 5</b> . 1 build(s)</summary>
+<ul>
+<li>Disable Play Store updates</li>
+<li>GmsCore support</li>
+<li>Pick pictures from the gallery</li>
+<li>Remove rating prompts</li>
+<li>Unlock premium</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260895](https://github.com/nullcpy/archive/releases/tag/260895) | 2026-12-31 | `4.3.0` | APK: [all](https://github.com/nullcpy/archive/releases/download/260895/ilovepdf-hxreborn-v4.3.0-all.apk) |
+
 <details><summary><b>Applied patches: 4</b> . 2 build(s)</summary>
 <ul>
 <li>GmsCore support</li>
