@@ -8,7 +8,7 @@ title: "Instagram"
 
 ### Standard
 
-<details><summary><b>Applied patches: 72</b> . 5 build(s)</summary>
+<details><summary><b>Applied patches: 72</b> . 6 build(s)</summary>
 <ul>
 <li>Add settings</li>
 <li>Change app icon</li>
@@ -87,6 +87,7 @@ title: "Instagram"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260891](https://github.com/nullcpy/archive/releases/tag/260891) 🧪 | 2026-12-31 | `458.0.0.58.163` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260891/instagram-piko-v458.0.0.58.163-arm64-v8a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260891/instagram-piko-module-v458.0.0.58.163-arm64-v8a.zip) |
 | [260886](https://github.com/nullcpy/archive/releases/tag/260886) 🧪 | 2026-12-30 | `458.0.0.58.163` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260886/instagram-piko-v458.0.0.58.163-arm64-v8a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260886/instagram-piko-module-v458.0.0.58.163-arm64-v8a.zip) |
 | [260874](https://github.com/nullcpy/archive/releases/tag/260874) 🧪 | 2026-12-29 | `458.0.0.58.163` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260874/instagram-piko-v458.0.0.58.163-arm64-v8a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260874/instagram-piko-module-v458.0.0.58.163-arm64-v8a.zip) |
 | [260835](https://github.com/nullcpy/archive/releases/tag/260835) | 2026-12-24 | `458.0.0.58.163` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260835/instagram-piko-v458.0.0.58.163-arm64-v8a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260835/instagram-piko-module-v458.0.0.58.163-arm64-v8a.zip) |
@@ -931,7 +932,7 @@ title: "Instagram"
 
 ### Clone
 
-<details><summary><b>Applied patches: 73</b> . 5 build(s)</summary>
+<details><summary><b>Applied patches: 73</b> . 6 build(s)</summary>
 <ul>
 <li>Add settings</li>
 <li>Change app icon</li>
@@ -1011,6 +1012,7 @@ title: "Instagram"
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [260891](https://github.com/nullcpy/archive/releases/tag/260891) 🧪 | 2026-12-31 | `458.0.0.58.163` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260891/instagram-piko-clone-v458.0.0.58.163-arm64-v8a.apk) |
 | [260886](https://github.com/nullcpy/archive/releases/tag/260886) 🧪 | 2026-12-30 | `458.0.0.58.163` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260886/instagram-piko-clone-v458.0.0.58.163-arm64-v8a.apk) |
 | [260874](https://github.com/nullcpy/archive/releases/tag/260874) 🧪 | 2026-12-29 | `458.0.0.58.163` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260874/instagram-piko-clone-v458.0.0.58.163-arm64-v8a.apk) |
 | [260835](https://github.com/nullcpy/archive/releases/tag/260835) | 2026-12-24 | `458.0.0.58.163` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260835/instagram-piko-clone-v458.0.0.58.163-arm64-v8a.apk) |
@@ -1797,73 +1799,6 @@ title: "Instagram"
 | Build | Date | Version | Download |
 |---|---|---|---|
 | [260377](https://github.com/nullcpy/archive/releases/tag/260377) 🧪 | 2026-10-25 | `452.1.0.53.64` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260377/instagram-piko-clone-v452.1.0.53.64-arm64-v8a.apk) |
-
-<details><summary><b>Applied patches: 58</b> . 1 build(s)</summary>
-<ul>
-<li>Add settings</li>
-<li>Change like animation</li>
-<li>Change version code</li>
-<li>Clone</li>
-<li>Copy comment</li>
-<li>Custom font</li>
-<li>Custom sharing domain</li>
-<li>Customise story ring size</li>
-<li>Customise story timestamp</li>
-<li>Customize navigation bar</li>
-<li>Disable ads</li>
-<li>Disable comments</li>
-<li>Disable discover people</li>
-<li>Disable double tap like</li>
-<li>Disable explore</li>
-<li>Disable highlights</li>
-<li>Disable Reels scrolling</li>
-<li>Disable stories</li>
-<li>Disable story flipping</li>
-<li>Disable swipe to create</li>
-<li>Disable typing status</li>
-<li>Disable video autoplay</li>
-<li>Download media</li>
-<li>Download voice message</li>
-<li>External downloader</li>
-<li>Filter stories</li>
-<li>Focus Lock</li>
-<li>Friendship status indicator</li>
-<li>Hidden chats</li>
-<li>Hide feed posts</li>
-<li>Hide group creation button on sharesheet</li>
-<li>Hide hidden requests</li>
-<li>Hide notes tray</li>
-<li>Hide Reels follow button</li>
-<li>Hide reshare button</li>
-<li>Hide save buttons</li>
-<li>Hide share button</li>
-<li>Hide stories tray</li>
-<li>Hide story follow button</li>
-<li>Hide suggested content</li>
-<li>Improve image viewing</li>
-<li>Inbox lock</li>
-<li>Limit feed to following profiles</li>
-<li>Loop story</li>
-<li>Mark as read after reply</li>
-<li>Mark chat as read manually</li>
-<li>More options on post</li>
-<li>More options on profile</li>
-<li>Open links externally</li>
-<li>Recommended flags</li>
-<li>Remove empty bottom space</li>
-<li>Sanitize share links</li>
-<li>Save deleted messages</li>
-<li>Save Instants</li>
-<li>Save media comment</li>
-<li>Theme</li>
-<li>Unlock developer options</li>
-<li>View story mentions</li>
-</ul>
-</details>
-
-| Build | Date | Version | Download |
-|---|---|---|---|
-| [260368](https://github.com/nullcpy/archive/releases/tag/260368) 🧪 | 2026-10-25 | `452.1.0.53.64` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260368/instagram-piko-clone-v452.1.0.53.64-arm64-v8a.apk) |
 
 [older builds →](https://nullcpy.github.io/archive/apps/instagram/page-2.html)
 
