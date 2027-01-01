@@ -8,6 +8,17 @@ title: "Projectivy Launcher"
 
 ### Android TV
 
+<details><summary><b>Applied patches: 2</b> . 1 build(s)</summary>
+<ul>
+<li>Disable tracking</li>
+<li>Unlock Premium</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [270004](https://github.com/nullcpy/archive/releases/tag/270004) | 2027-01-01 | `4.74` | APK: [arm](https://github.com/nullcpy/archive/releases/download/270004/projectivy-launcher-hyzor-android-tv-v4.74-arm-v7a.apk) |
+
 <details><summary><b>Applied patches: 2</b> . 2 build(s)</summary>
 <ul>
 <li>Disable tracking</li>
