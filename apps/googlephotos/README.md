@@ -1,31 +1,10 @@
 # Google Photos
 
-## kasimeka
-
-### Standard
-
-<details><summary><b>Applied patches: 5</b> . 4 build(s)</summary>
-<ul>
-<li>AMOLED dark theme</li>
-<li>GmsCore support</li>
-<li>Storage toolkit</li>
-<li>Timeline folder filter</li>
-<li>Unlimited backup</li>
-</ul>
-</details>
-
-| Build | Date | Version | Download |
-|---|---|---|---|
-| [270006](https://github.com/nullcpy/archive/releases/tag/270006) | 2027-01-01 | `8.4.0.1038368332` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/270006/google-photos-kasimeka-v8.4.0.1038368332-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/270006/google-photos-kasimeka-v8.4.0.1038368332-arm-v7a.apk) |
-| [260849](https://github.com/nullcpy/archive/releases/tag/260849) | 2026-12-26 | `8.4.0.1038368332` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260849/google-photos-kasimeka-v8.4.0.1038368332-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260849/google-photos-kasimeka-v8.4.0.1038368332-arm-v7a.apk) |
-| [260847](https://github.com/nullcpy/archive/releases/tag/260847) | 2026-12-25 | `8.4.0.1038368332` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260847/google-photos-kasimeka-v8.4.0.1038368332-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260847/google-photos-kasimeka-v8.4.0.1038368332-arm-v7a.apk) |
-| [260810](https://github.com/nullcpy/archive/releases/tag/260810) | 2026-12-21 | `8.3.0.1032258758` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260810/google-photos-kasimeka-v8.3.0.1032258758-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260810/google-photos-kasimeka-v8.3.0.1032258758-arm-v7a.apk) |
-
 ## k4z3x0r
 
 ### Standard
 
-<details><summary><b>Applied patches: 33</b> . 5 build(s)</summary>
+<details><summary><b>Applied patches: 33</b> . 6 build(s)</summary>
 <ul>
 <li>120Hz gallery refresh &amp; keep viewer awake</li>
 <li>AMOLED pure black dark theme</li>
@@ -65,6 +44,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [270008](https://github.com/nullcpy/archive/releases/tag/270008) | 2027-01-01 | `8.4.0.1038368332` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/270008/google-photos-k4z3x0r-v8.4.0.1038368332-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/270008/google-photos-k4z3x0r-v8.4.0.1038368332-arm-v7a.apk) |
 | [270004](https://github.com/nullcpy/archive/releases/tag/270004) | 2027-01-01 | `8.4.0.1038368332` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/270004/google-photos-k4z3x0r-v8.4.0.1038368332-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/270004/google-photos-k4z3x0r-v8.4.0.1038368332-arm-v7a.apk) |
 | [260897](https://github.com/nullcpy/archive/releases/tag/260897) | 2026-12-31 | `8.4.0.1038368332` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260897/google-photos-k4z3x0r-v8.4.0.1038368332-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260897/google-photos-k4z3x0r-v8.4.0.1038368332-arm-v7a.apk) |
 | [260885](https://github.com/nullcpy/archive/releases/tag/260885) | 2026-12-30 | `8.4.0.1038368332` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260885/google-photos-k4z3x0r-v8.4.0.1038368332-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260885/google-photos-k4z3x0r-v8.4.0.1038368332-arm-v7a.apk) |
@@ -205,7 +185,7 @@
 
 ### Clone
 
-<details><summary><b>Applied patches: 34</b> . 5 build(s)</summary>
+<details><summary><b>Applied patches: 34</b> . 6 build(s)</summary>
 <ul>
 <li>120Hz gallery refresh &amp; keep viewer awake</li>
 <li>AMOLED pure black dark theme</li>
@@ -246,6 +226,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [270008](https://github.com/nullcpy/archive/releases/tag/270008) | 2027-01-01 | `8.4.0.1038368332` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/270008/google-photos-k4z3x0r-clone-v8.4.0.1038368332-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/270008/google-photos-k4z3x0r-clone-v8.4.0.1038368332-arm-v7a.apk) |
 | [270004](https://github.com/nullcpy/archive/releases/tag/270004) | 2027-01-01 | `8.4.0.1038368332` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/270004/google-photos-k4z3x0r-clone-v8.4.0.1038368332-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/270004/google-photos-k4z3x0r-clone-v8.4.0.1038368332-arm-v7a.apk) |
 | [260897](https://github.com/nullcpy/archive/releases/tag/260897) | 2026-12-31 | `8.4.0.1038368332` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260897/google-photos-k4z3x0r-clone-v8.4.0.1038368332-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260897/google-photos-k4z3x0r-clone-v8.4.0.1038368332-arm-v7a.apk) |
 | [260885](https://github.com/nullcpy/archive/releases/tag/260885) | 2026-12-30 | `8.4.0.1038368332` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260885/google-photos-k4z3x0r-clone-v8.4.0.1038368332-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260885/google-photos-k4z3x0r-clone-v8.4.0.1038368332-arm-v7a.apk) |
@@ -342,6 +323,27 @@
 | [260778](https://github.com/nullcpy/archive/releases/tag/260778) | 2026-12-17 | `8.4.0.1038368332` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260778/google-photos-k4z3x0r-clone-v8.4.0.1038368332-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260778/google-photos-k4z3x0r-clone-v8.4.0.1038368332-arm-v7a.apk) |
 | [260768](https://github.com/nullcpy/archive/releases/tag/260768) | 2026-12-16 | `8.4.0.1038368332` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260768/google-photos-k4z3x0r-clone-v8.4.0.1038368332-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260768/google-photos-k4z3x0r-clone-v8.4.0.1038368332-arm-v7a.apk) |
 | [260766](https://github.com/nullcpy/archive/releases/tag/260766) | 2026-12-16 | `8.3.0.1035852144` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260766/google-photos-k4z3x0r-clone-v8.3.0.1035852144-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260766/google-photos-k4z3x0r-clone-v8.3.0.1035852144-arm-v7a.apk) |
+
+## kasimeka
+
+### Standard
+
+<details><summary><b>Applied patches: 5</b> . 4 build(s)</summary>
+<ul>
+<li>AMOLED dark theme</li>
+<li>GmsCore support</li>
+<li>Storage toolkit</li>
+<li>Timeline folder filter</li>
+<li>Unlimited backup</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [270006](https://github.com/nullcpy/archive/releases/tag/270006) | 2027-01-01 | `8.4.0.1038368332` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/270006/google-photos-kasimeka-v8.4.0.1038368332-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/270006/google-photos-kasimeka-v8.4.0.1038368332-arm-v7a.apk) |
+| [260849](https://github.com/nullcpy/archive/releases/tag/260849) | 2026-12-26 | `8.4.0.1038368332` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260849/google-photos-kasimeka-v8.4.0.1038368332-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260849/google-photos-kasimeka-v8.4.0.1038368332-arm-v7a.apk) |
+| [260847](https://github.com/nullcpy/archive/releases/tag/260847) | 2026-12-25 | `8.4.0.1038368332` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260847/google-photos-kasimeka-v8.4.0.1038368332-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260847/google-photos-kasimeka-v8.4.0.1038368332-arm-v7a.apk) |
+| [260810](https://github.com/nullcpy/archive/releases/tag/260810) | 2026-12-21 | `8.3.0.1032258758` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260810/google-photos-kasimeka-v8.3.0.1032258758-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260810/google-photos-kasimeka-v8.3.0.1032258758-arm-v7a.apk) |
 
 ## DeVanced
 
