@@ -4,6 +4,39 @@
 
 ### Standard
 
+<details><summary><b>Applied patches: 24</b> . 1 build(s)</summary>
+<ul>
+<li>AMOLED dark theme</li>
+<li>Connect on Wi-Fi</li>
+<li>Custom accent color</li>
+<li>Disable telemetry</li>
+<li>Enable guest mode</li>
+<li>Floating navigation bar</li>
+<li>Hide country</li>
+<li>Hide real IP address</li>
+<li>Hide update and feedback prompts</li>
+<li>Hide upgrade promotions</li>
+<li>Material 3 switches</li>
+<li>Pause VPN</li>
+<li>Reconnect when stuck</li>
+<li>Remove server change delay</li>
+<li>Show free server locations</li>
+<li>Sort servers by latency</li>
+<li>Split tunneling rules</li>
+<li>Unlock connection preferences</li>
+<li>Unlock custom DNS</li>
+<li>Unlock LAN connections</li>
+<li>Unlock NetShield</li>
+<li>Unlock profiles</li>
+<li>Unlock split tunneling</li>
+<li>Warn when VPN disconnects</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [270009](https://github.com/nullcpy/archive/releases/tag/270009) | 2027-01-01 | `5.22.38.0` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/270009/proton-vpn-hxreborn-v5.22.38.0-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/270009/proton-vpn-hxreborn-v5.22.38.0-arm-v7a.apk) |
+
 <details><summary><b>Applied patches: 23</b> . 2 build(s)</summary>
 <ul>
 <li>AMOLED dark theme</li>
