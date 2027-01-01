@@ -4,7 +4,7 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 21</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 21</b> . 2 build(s)</summary>
 <ul>
 <li>Accent color</li>
 <li>AMOLED black</li>
@@ -32,6 +32,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [270004](https://github.com/nullcpy/archive/releases/tag/270004) | 2027-01-01 | `4.10.42-googleplay` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/270004/chess-com-hyzor-v4.10.42-googleplay-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/270004/chess-com-hyzor-v4.10.42-googleplay-arm-v7a.apk) |
 | [260861](https://github.com/nullcpy/archive/releases/tag/260861) | 2026-12-27 | `4.10.40-googleplay` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260861/chess-com-hyzor-v4.10.40-googleplay-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260861/chess-com-hyzor-v4.10.40-googleplay-arm-v7a.apk) |
 
 <details><summary><b>Applied patches: 20</b> . 2 build(s)</summary>
