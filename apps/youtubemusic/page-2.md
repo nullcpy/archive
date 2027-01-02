@@ -8,622 +8,6 @@ title: "YouTube Music"
 
 ### Standard
 
-<details><summary><b>Applied patches: 71</b> . 3 build(s)</summary>
-<ul>
-<li>A-B loop</li>
-<li>Android Auto</li>
-<li>Android Auto third-party apps</li>
-<li>Animated artwork</li>
-<li>App refresh rate</li>
-<li>Apple Music player</li>
-<li>Ask Music</li>
-<li>Casting</li>
-<li>Change header</li>
-<li>Change miniplayer color</li>
-<li>Change start page</li>
-<li>Check watch history domain name resolution</li>
-<li>Crossfade</li>
-<li>Custom branding</li>
-<li>Custom font</li>
-<li>Disable audio ducking</li>
-<li>Disable auto captions</li>
-<li>Disable dislike redirection</li>
-<li>Disable DRC audio</li>
-<li>Disable QUIC protocol</li>
-<li>Disable swipe to change track</li>
-<li>Discord Rich Presence</li>
-<li>Downloads</li>
-<li>Enable audio/video switch</li>
-<li>Enable debugging</li>
-<li>Enable exclusive audio playback</li>
-<li>Enable forced miniplayer</li>
-<li>Enable swipe to dismiss miniplayer</li>
-<li>Force original audio</li>
-<li>Force portrait orientation</li>
-<li>Glass menus</li>
-<li>GmsCore support <code>module omit</code></li>
-<li>Gradient effects</li>
-<li>Hide ads</li>
-<li>Hide flyout menu components</li>
-<li>Hide layout components</li>
-<li>Hide music action buttons</li>
-<li>Jam queue sharing</li>
-<li>Media notification controls</li>
-<li>Miniplayer previous and next buttons</li>
-<li>Navigation bar</li>
-<li>No automatic mix</li>
-<li>Open system share sheet</li>
-<li>Pause when muted</li>
-<li>Play album songs</li>
-<li>Playback speed</li>
-<li>Player view count</li>
-<li>Playlist tags</li>
-<li>Playlist track tap action</li>
-<li>PoToken provider</li>
-<li>Queue likes filter</li>
-<li>Remember repeat state</li>
-<li>Remember shuffle state</li>
-<li>Remember video quality</li>
-<li>Remove background playback restrictions</li>
-<li>Remove viewer discretion dialog</li>
-<li>Return YouTube Dislike</li>
-<li>Sanitize sharing links</li>
-<li>Scrobbling</li>
-<li>Settings assistant</li>
-<li>Settings menu filter</li>
-<li>Shuffle only unplayed album tracks</li>
-<li>Skip silence</li>
-<li>Smart downloads</li>
-<li>SoundProof</li>
-<li>SponsorBlock</li>
-<li>Spoof app version</li>
-<li>Spoof video streams</li>
-<li>Theme</li>
-<li>Third-party lyrics</li>
-<li>Video effects</li>
-</ul>
-</details>
-
-| Build | Date | Version | Download |
-|---|---|---|---|
-| [260760](https://github.com/nullcpy/archive/releases/tag/260760) 🧪 | 2026-12-16 | `9.35.54` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260760/youtube-music-morphe-v9.35.54-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260760/youtube-music-morphe-v9.35.54-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260760/youtube-music-morphe-module-v9.35.54-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260760/youtube-music-morphe-module-v9.35.54-arm-v7a.zip) |
-| [260758](https://github.com/nullcpy/archive/releases/tag/260758) 🧪 | 2026-12-15 | `9.35.54` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260758/youtube-music-morphe-v9.35.54-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260758/youtube-music-morphe-v9.35.54-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260758/youtube-music-morphe-module-v9.35.54-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260758/youtube-music-morphe-module-v9.35.54-arm-v7a.zip) |
-| [260754](https://github.com/nullcpy/archive/releases/tag/260754) 🧪 | 2026-12-15 | `9.35.54` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260754/youtube-music-morphe-v9.35.54-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260754/youtube-music-morphe-v9.35.54-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260754/youtube-music-morphe-module-v9.35.54-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260754/youtube-music-morphe-module-v9.35.54-arm-v7a.zip) |
-
-<details><summary><b>Applied patches: 68</b> . 5 build(s)</summary>
-<ul>
-<li>A-B loop</li>
-<li>Android Auto</li>
-<li>Android Auto third-party apps</li>
-<li>Animated artwork</li>
-<li>App refresh rate</li>
-<li>Casting</li>
-<li>Change header</li>
-<li>Change miniplayer color</li>
-<li>Change start page</li>
-<li>Check watch history domain name resolution</li>
-<li>Crossfade</li>
-<li>Custom branding</li>
-<li>Custom font</li>
-<li>Disable audio ducking</li>
-<li>Disable auto captions</li>
-<li>Disable dislike redirection</li>
-<li>Disable DRC audio</li>
-<li>Disable QUIC protocol</li>
-<li>Disable swipe to change track</li>
-<li>Discord Rich Presence</li>
-<li>Downloads</li>
-<li>Enable audio/video switch</li>
-<li>Enable debugging</li>
-<li>Enable exclusive audio playback</li>
-<li>Enable forced miniplayer</li>
-<li>Enable swipe to dismiss miniplayer</li>
-<li>Force original audio</li>
-<li>Force portrait orientation</li>
-<li>Glass menus</li>
-<li>GmsCore support <code>module omit</code></li>
-<li>Gradient effects</li>
-<li>Hide ads</li>
-<li>Hide flyout menu components</li>
-<li>Hide layout components</li>
-<li>Hide music action buttons</li>
-<li>Jam queue sharing</li>
-<li>Media notification controls</li>
-<li>Miniplayer previous and next buttons</li>
-<li>Navigation bar</li>
-<li>No automatic mix</li>
-<li>Open system share sheet</li>
-<li>Pause when muted</li>
-<li>Play album songs</li>
-<li>Playback speed</li>
-<li>Playlist tags</li>
-<li>Playlist track tap action</li>
-<li>PoToken provider</li>
-<li>Queue likes filter</li>
-<li>Remember repeat state</li>
-<li>Remember shuffle state</li>
-<li>Remember video quality</li>
-<li>Remove background playback restrictions</li>
-<li>Remove viewer discretion dialog</li>
-<li>Return YouTube Dislike</li>
-<li>Sanitize sharing links</li>
-<li>Scrobbling</li>
-<li>Settings assistant</li>
-<li>Settings menu filter</li>
-<li>Shuffle only unplayed album tracks</li>
-<li>Skip silence</li>
-<li>Smart downloads</li>
-<li>SoundProof</li>
-<li>SponsorBlock</li>
-<li>Spoof app version</li>
-<li>Spoof video streams</li>
-<li>Theme</li>
-<li>Third-party lyrics</li>
-<li>Video effects</li>
-</ul>
-</details>
-
-| Build | Date | Version | Download |
-|---|---|---|---|
-| [260750](https://github.com/nullcpy/archive/releases/tag/260750) | 2026-12-14 | `9.35.54` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260750/youtube-music-morphe-v9.35.54-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260750/youtube-music-morphe-v9.35.54-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260750/youtube-music-morphe-module-v9.35.54-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260750/youtube-music-morphe-module-v9.35.54-arm-v7a.zip) |
-| [260749](https://github.com/nullcpy/archive/releases/tag/260749) 🧪 | 2026-12-14 | `9.35.54` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260749/youtube-music-morphe-v9.35.54-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260749/youtube-music-morphe-v9.35.54-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260749/youtube-music-morphe-module-v9.35.54-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260749/youtube-music-morphe-module-v9.35.54-arm-v7a.zip) |
-| [260748](https://github.com/nullcpy/archive/releases/tag/260748) 🧪 | 2026-12-14 | `9.35.54` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260748/youtube-music-morphe-v9.35.54-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260748/youtube-music-morphe-v9.35.54-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260748/youtube-music-morphe-module-v9.35.54-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260748/youtube-music-morphe-module-v9.35.54-arm-v7a.zip) |
-| [260740](https://github.com/nullcpy/archive/releases/tag/260740) 🧪 | 2026-12-13 | `9.35.54` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260740/youtube-music-morphe-v9.35.54-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260740/youtube-music-morphe-v9.35.54-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260740/youtube-music-morphe-module-v9.35.54-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260740/youtube-music-morphe-module-v9.35.54-arm-v7a.zip) |
-| [260731](https://github.com/nullcpy/archive/releases/tag/260731) 🧪 | 2026-12-12 | `9.35.54` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260731/youtube-music-morphe-v9.35.54-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260731/youtube-music-morphe-v9.35.54-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260731/youtube-music-morphe-module-v9.35.54-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260731/youtube-music-morphe-module-v9.35.54-arm-v7a.zip) |
-
-<details><summary><b>Applied patches: 67</b> . 2 build(s)</summary>
-<ul>
-<li>A-B loop</li>
-<li>Android Auto</li>
-<li>Android Auto third-party apps</li>
-<li>Animated artwork</li>
-<li>App refresh rate</li>
-<li>Casting</li>
-<li>Change header</li>
-<li>Change miniplayer color</li>
-<li>Change start page</li>
-<li>Check watch history domain name resolution</li>
-<li>Crossfade</li>
-<li>Custom branding</li>
-<li>Custom font</li>
-<li>Disable audio ducking</li>
-<li>Disable auto captions</li>
-<li>Disable dislike redirection</li>
-<li>Disable DRC audio</li>
-<li>Disable QUIC protocol</li>
-<li>Disable swipe to change track</li>
-<li>Discord Rich Presence</li>
-<li>Downloads</li>
-<li>Enable audio/video switch</li>
-<li>Enable debugging</li>
-<li>Enable exclusive audio playback</li>
-<li>Enable forced miniplayer</li>
-<li>Enable swipe to dismiss miniplayer</li>
-<li>Force original audio</li>
-<li>Force portrait orientation</li>
-<li>Glass menus</li>
-<li>GmsCore support <code>module omit</code></li>
-<li>Gradient effects</li>
-<li>Hide ads</li>
-<li>Hide flyout menu components</li>
-<li>Hide layout components</li>
-<li>Hide music action buttons</li>
-<li>Jam queue sharing</li>
-<li>Media notification controls</li>
-<li>Miniplayer previous and next buttons</li>
-<li>Navigation bar</li>
-<li>No automatic mix</li>
-<li>Open system share sheet</li>
-<li>Pause when muted</li>
-<li>Play album songs</li>
-<li>Playback speed</li>
-<li>Playlist tags</li>
-<li>Playlist track tap action</li>
-<li>PoToken provider</li>
-<li>Queue likes filter</li>
-<li>Remember repeat state</li>
-<li>Remember shuffle state</li>
-<li>Remember video quality</li>
-<li>Remove background playback restrictions</li>
-<li>Remove viewer discretion dialog</li>
-<li>Return YouTube Dislike</li>
-<li>Sanitize sharing links</li>
-<li>Scrobbling</li>
-<li>Settings assistant</li>
-<li>Settings menu filter</li>
-<li>Skip silence</li>
-<li>Smart downloads</li>
-<li>SoundProof</li>
-<li>SponsorBlock</li>
-<li>Spoof app version</li>
-<li>Spoof video streams</li>
-<li>Theme</li>
-<li>Third-party lyrics</li>
-<li>Video effects</li>
-</ul>
-</details>
-
-| Build | Date | Version | Download |
-|---|---|---|---|
-| [260725](https://github.com/nullcpy/archive/releases/tag/260725) 🧪 | 2026-12-11 | `9.35.54` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260725/youtube-music-morphe-v9.35.54-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260725/youtube-music-morphe-v9.35.54-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260725/youtube-music-morphe-module-v9.35.54-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260725/youtube-music-morphe-module-v9.35.54-arm-v7a.zip) |
-| [260718](https://github.com/nullcpy/archive/releases/tag/260718) 🧪 | 2026-12-10 | `9.35.54` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260718/youtube-music-morphe-v9.35.54-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260718/youtube-music-morphe-v9.35.54-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260718/youtube-music-morphe-module-v9.35.54-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260718/youtube-music-morphe-module-v9.35.54-arm-v7a.zip) |
-
-<details><summary><b>Applied patches: 67</b> . 1 build(s)</summary>
-<ul>
-<li>A-B loop</li>
-<li>Android Auto</li>
-<li>Android Auto third-party apps</li>
-<li>Animated artwork</li>
-<li>App refresh rate</li>
-<li>Change header</li>
-<li>Change miniplayer color</li>
-<li>Change start page</li>
-<li>Check watch history domain name resolution</li>
-<li>Crossfade</li>
-<li>Custom branding</li>
-<li>Custom font</li>
-<li>Disable audio ducking</li>
-<li>Disable auto captions</li>
-<li>Disable dislike redirection</li>
-<li>Disable DRC audio</li>
-<li>Disable QUIC protocol</li>
-<li>Disable swipe to change track</li>
-<li>Discord Rich Presence</li>
-<li>Downloads</li>
-<li>Enable audio/video switch</li>
-<li>Enable debugging</li>
-<li>Enable exclusive audio playback</li>
-<li>Enable forced miniplayer</li>
-<li>Enable swipe to dismiss miniplayer</li>
-<li>Force original audio</li>
-<li>Force portrait orientation</li>
-<li>Glass menus</li>
-<li>GmsCore support <code>module omit</code></li>
-<li>Gradient effects</li>
-<li>Hide ads</li>
-<li>Hide flyout menu components</li>
-<li>Hide layout components</li>
-<li>Hide music action buttons</li>
-<li>Jam queue sharing</li>
-<li>Media notification controls</li>
-<li>Miniplayer previous and next buttons</li>
-<li>Navigation bar</li>
-<li>No automatic mix</li>
-<li>Open system share sheet</li>
-<li>Pause when muted</li>
-<li>Play album songs</li>
-<li>Playback speed</li>
-<li>Playlist tags</li>
-<li>Playlist track tap action</li>
-<li>PoToken provider</li>
-<li>Queue likes filter</li>
-<li>Remember repeat state</li>
-<li>Remember shuffle state</li>
-<li>Remember video quality</li>
-<li>Remove background playback restrictions</li>
-<li>Remove viewer discretion dialog</li>
-<li>Return YouTube Dislike</li>
-<li>Sanitize sharing links</li>
-<li>Scrobbling</li>
-<li>Settings assistant</li>
-<li>Settings menu filter</li>
-<li>Skip silence</li>
-<li>Smart downloads</li>
-<li>Sonos Cast</li>
-<li>SoundProof</li>
-<li>SponsorBlock</li>
-<li>Spoof app version</li>
-<li>Spoof video streams</li>
-<li>Theme</li>
-<li>Third-party lyrics</li>
-<li>Video effects</li>
-</ul>
-</details>
-
-| Build | Date | Version | Download |
-|---|---|---|---|
-| [260713](https://github.com/nullcpy/archive/releases/tag/260713) 🧪 | 2026-12-09 | `9.35.54` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260713/youtube-music-morphe-v9.35.54-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260713/youtube-music-morphe-v9.35.54-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260713/youtube-music-morphe-module-v9.35.54-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260713/youtube-music-morphe-module-v9.35.54-arm-v7a.zip) |
-
-<details><summary><b>Applied patches: 66</b> . 4 build(s)</summary>
-<ul>
-<li>A-B loop</li>
-<li>Android Auto</li>
-<li>Android Auto third-party apps</li>
-<li>Animated artwork</li>
-<li>App refresh rate</li>
-<li>Change header</li>
-<li>Change miniplayer color</li>
-<li>Change start page</li>
-<li>Check watch history domain name resolution</li>
-<li>Crossfade</li>
-<li>Custom branding</li>
-<li>Custom font</li>
-<li>Disable audio ducking</li>
-<li>Disable auto captions</li>
-<li>Disable dislike redirection</li>
-<li>Disable DRC audio</li>
-<li>Disable QUIC protocol</li>
-<li>Disable swipe to change track</li>
-<li>Discord Rich Presence</li>
-<li>Downloads</li>
-<li>Enable audio/video switch</li>
-<li>Enable debugging</li>
-<li>Enable exclusive audio playback</li>
-<li>Enable forced miniplayer</li>
-<li>Enable swipe to dismiss miniplayer</li>
-<li>Force original audio</li>
-<li>Force portrait orientation</li>
-<li>Glass menus</li>
-<li>GmsCore support <code>module omit</code></li>
-<li>Hide ads</li>
-<li>Hide flyout menu components</li>
-<li>Hide layout components</li>
-<li>Hide music action buttons</li>
-<li>Jam queue sharing</li>
-<li>Media notification controls</li>
-<li>Miniplayer previous and next buttons</li>
-<li>Navigation bar</li>
-<li>No automatic mix</li>
-<li>Open system share sheet</li>
-<li>Pause when muted</li>
-<li>Play album songs</li>
-<li>Playback speed</li>
-<li>Playlist tags</li>
-<li>Playlist track tap action</li>
-<li>PoToken provider</li>
-<li>Queue likes filter</li>
-<li>Remember repeat state</li>
-<li>Remember shuffle state</li>
-<li>Remember video quality</li>
-<li>Remove background playback restrictions</li>
-<li>Remove viewer discretion dialog</li>
-<li>Return YouTube Dislike</li>
-<li>Sanitize sharing links</li>
-<li>Scrobbling</li>
-<li>Settings assistant</li>
-<li>Settings menu filter</li>
-<li>Skip silence</li>
-<li>Smart downloads</li>
-<li>Sonos Cast</li>
-<li>SoundProof</li>
-<li>SponsorBlock</li>
-<li>Spoof app version</li>
-<li>Spoof video streams</li>
-<li>Theme</li>
-<li>Third-party lyrics</li>
-<li>Video effects</li>
-</ul>
-</details>
-
-| Build | Date | Version | Download |
-|---|---|---|---|
-| [260705](https://github.com/nullcpy/archive/releases/tag/260705) 🧪 | 2026-12-08 | `9.35.54` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260705/youtube-music-morphe-v9.35.54-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260705/youtube-music-morphe-v9.35.54-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260705/youtube-music-morphe-module-v9.35.54-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260705/youtube-music-morphe-module-v9.35.54-arm-v7a.zip) |
-| [260704](https://github.com/nullcpy/archive/releases/tag/260704) 🧪 | 2026-12-08 | `9.35.54` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260704/youtube-music-morphe-v9.35.54-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260704/youtube-music-morphe-v9.35.54-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260704/youtube-music-morphe-module-v9.35.54-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260704/youtube-music-morphe-module-v9.35.54-arm-v7a.zip) |
-| [260695](https://github.com/nullcpy/archive/releases/tag/260695) 🧪 | 2026-12-07 | `9.35.54` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260695/youtube-music-morphe-v9.35.54-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260695/youtube-music-morphe-v9.35.54-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260695/youtube-music-morphe-module-v9.35.54-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260695/youtube-music-morphe-module-v9.35.54-arm-v7a.zip) |
-| [260686](https://github.com/nullcpy/archive/releases/tag/260686) 🧪 | 2026-12-06 | `9.35.54` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260686/youtube-music-morphe-v9.35.54-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260686/youtube-music-morphe-v9.35.54-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260686/youtube-music-morphe-module-v9.35.54-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260686/youtube-music-morphe-module-v9.35.54-arm-v7a.zip) |
-
-<details><summary><b>Applied patches: 65</b> . 1 build(s)</summary>
-<ul>
-<li>A-B loop</li>
-<li>Android Auto</li>
-<li>Android Auto third-party apps</li>
-<li>App refresh rate</li>
-<li>Apple Music animated artwork</li>
-<li>Change header</li>
-<li>Change miniplayer color</li>
-<li>Change start page</li>
-<li>Check watch history domain name resolution</li>
-<li>Crossfade</li>
-<li>Custom branding</li>
-<li>Custom font</li>
-<li>Disable audio ducking</li>
-<li>Disable auto captions</li>
-<li>Disable dislike redirection</li>
-<li>Disable DRC audio</li>
-<li>Disable QUIC protocol</li>
-<li>Disable swipe to change track</li>
-<li>Discord Rich Presence</li>
-<li>Downloads</li>
-<li>Enable audio/video switch</li>
-<li>Enable debugging</li>
-<li>Enable exclusive audio playback</li>
-<li>Enable forced miniplayer</li>
-<li>Enable swipe to dismiss miniplayer</li>
-<li>Force original audio</li>
-<li>Force portrait orientation</li>
-<li>Glass menus</li>
-<li>GmsCore support <code>module omit</code></li>
-<li>Hide ads</li>
-<li>Hide flyout menu components</li>
-<li>Hide layout components</li>
-<li>Hide music action buttons</li>
-<li>Jam queue sharing</li>
-<li>Media notification controls</li>
-<li>Miniplayer previous and next buttons</li>
-<li>Navigation bar</li>
-<li>No automatic mix</li>
-<li>Open system share sheet</li>
-<li>Pause when muted</li>
-<li>Play album songs</li>
-<li>Playback speed</li>
-<li>Playlist tags</li>
-<li>Playlist track tap action</li>
-<li>PoToken provider</li>
-<li>Queue likes filter</li>
-<li>Remember repeat state</li>
-<li>Remember shuffle state</li>
-<li>Remember video quality</li>
-<li>Remove background playback restrictions</li>
-<li>Remove viewer discretion dialog</li>
-<li>Return YouTube Dislike</li>
-<li>Sanitize sharing links</li>
-<li>Scrobbling</li>
-<li>Settings menu filter</li>
-<li>Skip silence</li>
-<li>Smart downloads</li>
-<li>Sonos Cast</li>
-<li>SoundProof</li>
-<li>SponsorBlock</li>
-<li>Spoof app version</li>
-<li>Spoof video streams</li>
-<li>Theme</li>
-<li>Third-party lyrics</li>
-<li>Video effects</li>
-</ul>
-</details>
-
-| Build | Date | Version | Download |
-|---|---|---|---|
-| [260678](https://github.com/nullcpy/archive/releases/tag/260678) 🧪 | 2026-12-05 | `9.35.54` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260678/youtube-music-morphe-v9.35.54-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260678/youtube-music-morphe-v9.35.54-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260678/youtube-music-morphe-module-v9.35.54-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260678/youtube-music-morphe-module-v9.35.54-arm-v7a.zip) |
-
-<details><summary><b>Applied patches: 64</b> . 3 build(s)</summary>
-<ul>
-<li>A-B loop</li>
-<li>Android Auto</li>
-<li>Android Auto third-party apps</li>
-<li>App refresh rate</li>
-<li>Apple Music animated artwork</li>
-<li>Change header</li>
-<li>Change miniplayer color</li>
-<li>Change start page</li>
-<li>Check watch history domain name resolution</li>
-<li>Crossfade</li>
-<li>Custom branding</li>
-<li>Custom font</li>
-<li>Disable audio ducking</li>
-<li>Disable auto captions</li>
-<li>Disable dislike redirection</li>
-<li>Disable DRC audio</li>
-<li>Disable QUIC protocol</li>
-<li>Disable swipe to change track</li>
-<li>Discord Rich Presence</li>
-<li>Downloads</li>
-<li>Enable audio/video switch</li>
-<li>Enable debugging</li>
-<li>Enable exclusive audio playback</li>
-<li>Enable forced miniplayer</li>
-<li>Enable swipe to dismiss miniplayer</li>
-<li>Force original audio</li>
-<li>Force portrait orientation</li>
-<li>Glass menus</li>
-<li>GmsCore support <code>module omit</code></li>
-<li>Hide ads</li>
-<li>Hide flyout menu components</li>
-<li>Hide layout components</li>
-<li>Hide music action buttons</li>
-<li>Jam queue sharing</li>
-<li>Media notification controls</li>
-<li>Miniplayer previous and next buttons</li>
-<li>Navigation bar</li>
-<li>No automatic mix</li>
-<li>Open system share sheet</li>
-<li>Pause when muted</li>
-<li>Play album songs</li>
-<li>Playback speed</li>
-<li>Playlist tags</li>
-<li>Playlist track tap action</li>
-<li>PoToken provider</li>
-<li>Queue likes filter</li>
-<li>Remember repeat state</li>
-<li>Remember shuffle state</li>
-<li>Remember video quality</li>
-<li>Remove background playback restrictions</li>
-<li>Remove viewer discretion dialog</li>
-<li>Return YouTube Dislike</li>
-<li>Sanitize sharing links</li>
-<li>Scrobbling</li>
-<li>Settings menu filter</li>
-<li>Skip silence</li>
-<li>Sonos Cast</li>
-<li>SoundProof</li>
-<li>SponsorBlock</li>
-<li>Spoof app version</li>
-<li>Spoof video streams</li>
-<li>Theme</li>
-<li>Third-party lyrics</li>
-<li>Video effects</li>
-</ul>
-</details>
-
-| Build | Date | Version | Download |
-|---|---|---|---|
-| [260673](https://github.com/nullcpy/archive/releases/tag/260673) | 2026-12-04 | `9.35.54` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260673/youtube-music-morphe-v9.35.54-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260673/youtube-music-morphe-v9.35.54-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260673/youtube-music-morphe-module-v9.35.54-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260673/youtube-music-morphe-module-v9.35.54-arm-v7a.zip) |
-| [260671](https://github.com/nullcpy/archive/releases/tag/260671) 🧪 | 2026-12-04 | `9.35.54` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260671/youtube-music-morphe-v9.35.54-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260671/youtube-music-morphe-v9.35.54-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260671/youtube-music-morphe-module-v9.35.54-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260671/youtube-music-morphe-module-v9.35.54-arm-v7a.zip) |
-| [260667](https://github.com/nullcpy/archive/releases/tag/260667) 🧪 | 2026-12-03 | `9.35.54` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260667/youtube-music-morphe-v9.35.54-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260667/youtube-music-morphe-v9.35.54-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260667/youtube-music-morphe-module-v9.35.54-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260667/youtube-music-morphe-module-v9.35.54-arm-v7a.zip) |
-
-<details><summary><b>Applied patches: 63</b> . 2 build(s)</summary>
-<ul>
-<li>A-B loop</li>
-<li>Android Auto</li>
-<li>Android Auto third-party apps</li>
-<li>App refresh rate</li>
-<li>Apple Music animated artwork</li>
-<li>Change header</li>
-<li>Change miniplayer color</li>
-<li>Change start page</li>
-<li>Check watch history domain name resolution</li>
-<li>Crossfade</li>
-<li>Custom branding</li>
-<li>Custom font</li>
-<li>Disable audio ducking</li>
-<li>Disable auto captions</li>
-<li>Disable dislike redirection</li>
-<li>Disable DRC audio</li>
-<li>Disable QUIC protocol</li>
-<li>Disable swipe to change track</li>
-<li>Discord Rich Presence</li>
-<li>Downloads</li>
-<li>Enable audio/video switch</li>
-<li>Enable debugging</li>
-<li>Enable exclusive audio playback</li>
-<li>Enable forced miniplayer</li>
-<li>Enable swipe to dismiss miniplayer</li>
-<li>Force original audio</li>
-<li>Force portrait orientation</li>
-<li>Glass menus</li>
-<li>GmsCore support <code>module omit</code></li>
-<li>Hide ads</li>
-<li>Hide flyout menu components</li>
-<li>Hide layout components</li>
-<li>Hide music action buttons</li>
-<li>Jam queue sharing</li>
-<li>Media notification controls</li>
-<li>Miniplayer previous and next buttons</li>
-<li>Navigation bar</li>
-<li>Open system share sheet</li>
-<li>Pause when muted</li>
-<li>Play album songs</li>
-<li>Playback speed</li>
-<li>Playlist tags</li>
-<li>Playlist track tap action</li>
-<li>PoToken provider</li>
-<li>Queue likes filter</li>
-<li>Remember repeat state</li>
-<li>Remember shuffle state</li>
-<li>Remember video quality</li>
-<li>Remove background playback restrictions</li>
-<li>Remove viewer discretion dialog</li>
-<li>Return YouTube Dislike</li>
-<li>Sanitize sharing links</li>
-<li>Scrobbling</li>
-<li>Settings menu filter</li>
-<li>Skip silence</li>
-<li>Sonos Cast</li>
-<li>SoundProof</li>
-<li>SponsorBlock</li>
-<li>Spoof app version</li>
-<li>Spoof video streams</li>
-<li>Theme</li>
-<li>Third-party lyrics</li>
-<li>Video effects</li>
-</ul>
-</details>
-
-| Build | Date | Version | Download |
-|---|---|---|---|
-| [260661](https://github.com/nullcpy/archive/releases/tag/260661) 🧪 | 2026-12-02 | `9.30.53` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260661/youtube-music-morphe-v9.30.53-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260661/youtube-music-morphe-v9.30.53-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260661/youtube-music-morphe-module-v9.30.53-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260661/youtube-music-morphe-module-v9.30.53-arm-v7a.zip) |
-| [260655](https://github.com/nullcpy/archive/releases/tag/260655) 🧪 | 2026-12-01 | `9.30.53` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260655/youtube-music-morphe-v9.30.53-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260655/youtube-music-morphe-v9.30.53-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260655/youtube-music-morphe-module-v9.30.53-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260655/youtube-music-morphe-module-v9.30.53-arm-v7a.zip) |
-
 <details><summary><b>Applied patches: 62</b> . 8 build(s)</summary>
 <ul>
 <li>A-B loop</li>
@@ -1234,6 +618,76 @@ title: "YouTube Music"
 |---|---|---|---|
 | [260507](https://github.com/nullcpy/archive/releases/tag/260507) 🧪 | 2026-11-11 | `9.43.51` | APK: [arm](https://github.com/nullcpy/archive/releases/download/260507/youtube-music-morphe-v9.43.51-arm-v7a.apk) · Module: [arm](https://github.com/nullcpy/archive/releases/download/260507/youtube-music-morphe-module-v9.43.51-arm-v7a.zip) |
 | [260507](https://github.com/nullcpy/archive/releases/tag/260507) 🧪 | 2026-11-11 | `9.30.53` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260507/youtube-music-morphe-v9.30.53-arm64-v8a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260507/youtube-music-morphe-module-v9.30.53-arm64-v8a.zip) |
+
+<details><summary><b>Applied patches: 50</b> . 6 build(s)</summary>
+<ul>
+<li>Android Auto</li>
+<li>App refresh rate</li>
+<li>Change header</li>
+<li>Change miniplayer color</li>
+<li>Change start page</li>
+<li>Check watch history domain name resolution</li>
+<li>Crossfade</li>
+<li>Custom branding</li>
+<li>Custom font</li>
+<li>Disable dislike redirection</li>
+<li>Disable DRC audio</li>
+<li>Disable QUIC protocol</li>
+<li>Downloads</li>
+<li>Enable audio/video switch</li>
+<li>Enable debugging</li>
+<li>Enable exclusive audio playback</li>
+<li>Enable forced miniplayer</li>
+<li>Enable swipe to dismiss miniplayer</li>
+<li>Force original audio</li>
+<li>Force portrait orientation</li>
+<li>GmsCore support <code>module omit</code></li>
+<li>Hide ads</li>
+<li>Hide buttons</li>
+<li>Hide flyout menu components</li>
+<li>Hide layout components</li>
+<li>Hide music action buttons</li>
+<li>Jam queue sharing</li>
+<li>Media notification controls</li>
+<li>Miniplayer previous and next buttons</li>
+<li>Navigation bar</li>
+<li>Play albums songs</li>
+<li>Playback speed</li>
+<li>Playlist tags</li>
+<li>Playlist track tap action</li>
+<li>PoToken provider</li>
+<li>Remember repeat state</li>
+<li>Remember shuffle state</li>
+<li>Remove background playback restrictions</li>
+<li>Remove viewer discretion dialog</li>
+<li>Return YouTube Dislike</li>
+<li>Sanitize sharing links</li>
+<li>Scrobbling</li>
+<li>Settings menu filter</li>
+<li>Skip silence</li>
+<li>SoundProof</li>
+<li>SponsorBlock</li>
+<li>Spoof app version</li>
+<li>Spoof video streams</li>
+<li>Theme</li>
+<li>Third-party lyrics</li>
+</ul>
+</details>
+
+| Build | Date | Version | Download |
+|---|---|---|---|
+| [260503](https://github.com/nullcpy/archive/releases/tag/260503) | 2026-11-10 | `9.43.51` | APK: [arm](https://github.com/nullcpy/archive/releases/download/260503/youtube-music-morphe-v9.43.51-arm-v7a.apk) · Module: [arm](https://github.com/nullcpy/archive/releases/download/260503/youtube-music-morphe-module-v9.43.51-arm-v7a.zip) |
+| [260503](https://github.com/nullcpy/archive/releases/tag/260503) | 2026-11-10 | `9.30.53` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260503/youtube-music-morphe-v9.30.53-arm64-v8a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260503/youtube-music-morphe-module-v9.30.53-arm64-v8a.zip) |
+| [260501](https://github.com/nullcpy/archive/releases/tag/260501) 🧪 | 2026-11-10 | `9.43.51` | APK: [arm](https://github.com/nullcpy/archive/releases/download/260501/youtube-music-morphe-v9.43.51-arm-v7a.apk) · Module: [arm](https://github.com/nullcpy/archive/releases/download/260501/youtube-music-morphe-module-v9.43.51-arm-v7a.zip) |
+| [260501](https://github.com/nullcpy/archive/releases/tag/260501) 🧪 | 2026-11-10 | `9.30.53` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260501/youtube-music-morphe-v9.30.53-arm64-v8a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260501/youtube-music-morphe-module-v9.30.53-arm64-v8a.zip) |
+| [260495](https://github.com/nullcpy/archive/releases/tag/260495) 🧪 | 2026-11-09 | `9.43.51` | APK: [arm](https://github.com/nullcpy/archive/releases/download/260495/youtube-music-morphe-v9.43.51-arm-v7a.apk) · Module: [arm](https://github.com/nullcpy/archive/releases/download/260495/youtube-music-morphe-module-v9.43.51-arm-v7a.zip) |
+| [260495](https://github.com/nullcpy/archive/releases/tag/260495) 🧪 | 2026-11-09 | `9.30.53` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260495/youtube-music-morphe-v9.30.53-arm64-v8a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260495/youtube-music-morphe-module-v9.30.53-arm64-v8a.zip) |
+| [260489](https://github.com/nullcpy/archive/releases/tag/260489) 🧪 | 2026-11-08 | `9.43.51` | APK: [arm](https://github.com/nullcpy/archive/releases/download/260489/youtube-music-morphe-v9.43.51-arm-v7a.apk) · Module: [arm](https://github.com/nullcpy/archive/releases/download/260489/youtube-music-morphe-module-v9.43.51-arm-v7a.zip) |
+| [260489](https://github.com/nullcpy/archive/releases/tag/260489) 🧪 | 2026-11-08 | `9.30.53` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260489/youtube-music-morphe-v9.30.53-arm64-v8a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260489/youtube-music-morphe-module-v9.30.53-arm64-v8a.zip) |
+| [260480](https://github.com/nullcpy/archive/releases/tag/260480) 🧪 | 2026-11-07 | `9.43.51` | APK: [arm](https://github.com/nullcpy/archive/releases/download/260480/youtube-music-morphe-v9.43.51-arm-v7a.apk) · Module: [arm](https://github.com/nullcpy/archive/releases/download/260480/youtube-music-morphe-module-v9.43.51-arm-v7a.zip) |
+| [260480](https://github.com/nullcpy/archive/releases/tag/260480) 🧪 | 2026-11-07 | `9.30.53` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260480/youtube-music-morphe-v9.30.53-arm64-v8a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260480/youtube-music-morphe-module-v9.30.53-arm64-v8a.zip) |
+| [260475](https://github.com/nullcpy/archive/releases/tag/260475) | 2026-11-06 | `9.43.51` | APK: [arm](https://github.com/nullcpy/archive/releases/download/260475/youtube-music-morphe-v9.43.51-arm-v7a.apk) · Module: [arm](https://github.com/nullcpy/archive/releases/download/260475/youtube-music-morphe-module-v9.43.51-arm-v7a.zip) |
+| [260475](https://github.com/nullcpy/archive/releases/tag/260475) | 2026-11-06 | `9.30.53` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260475/youtube-music-morphe-v9.30.53-arm64-v8a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260475/youtube-music-morphe-module-v9.30.53-arm64-v8a.zip) |
 
 [← newer builds](https://nullcpy.github.io/archive/apps/youtubemusic/) . [older builds →](https://nullcpy.github.io/archive/apps/youtubemusic/page-3.html)
 
