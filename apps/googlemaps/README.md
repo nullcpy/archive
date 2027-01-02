@@ -4,7 +4,7 @@
 
 ### Standard
 
-<details><summary><b>Applied patches: 37</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 37</b> . 2 build(s)</summary>
 <ul>
 <li>120 refresh rate</li>
 <li>Account sheet cleanup</li>
@@ -48,6 +48,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [270011](https://github.com/nullcpy/archive/releases/tag/270011) | 2027-01-02 | `26.44.06.1006895251` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/270011/google-maps-bearinmindcat-v26.44.06.1006895251-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/270011/google-maps-bearinmindcat-v26.44.06.1006895251-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/270011/google-maps-bearinmindcat-module-v26.44.06.1006895251-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/270011/google-maps-bearinmindcat-module-v26.44.06.1006895251-arm-v7a.zip) |
 | [260872](https://github.com/nullcpy/archive/releases/tag/260872) | 2026-12-28 | `26.44.06.1006895251` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260872/google-maps-bearinmindcat-v26.44.06.1006895251-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260872/google-maps-bearinmindcat-v26.44.06.1006895251-arm-v7a.apk) · Module: [arm64](https://github.com/nullcpy/archive/releases/download/260872/google-maps-bearinmindcat-module-v26.44.06.1006895251-arm64-v8a.zip) • [arm](https://github.com/nullcpy/archive/releases/download/260872/google-maps-bearinmindcat-module-v26.44.06.1006895251-arm-v7a.zip) |
 
 <details><summary><b>Applied patches: 36</b> . 1 build(s)</summary>
@@ -451,7 +452,7 @@
 
 ### UnGoogled
 
-<details><summary><b>Applied patches: 38</b> . 1 build(s)</summary>
+<details><summary><b>Applied patches: 38</b> . 2 build(s)</summary>
 <ul>
 <li>120 refresh rate</li>
 <li>Account sheet cleanup</li>
@@ -496,6 +497,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [270011](https://github.com/nullcpy/archive/releases/tag/270011) | 2027-01-02 | `26.44.06.1006895251` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/270011/google-maps-bearinmindcat-ungoogled-v26.44.06.1006895251-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/270011/google-maps-bearinmindcat-ungoogled-v26.44.06.1006895251-arm-v7a.apk) |
 | [260872](https://github.com/nullcpy/archive/releases/tag/260872) | 2026-12-28 | `26.44.06.1006895251` | APK: [arm64](https://github.com/nullcpy/archive/releases/download/260872/google-maps-bearinmindcat-ungoogled-v26.44.06.1006895251-arm64-v8a.apk) • [arm](https://github.com/nullcpy/archive/releases/download/260872/google-maps-bearinmindcat-ungoogled-v26.44.06.1006895251-arm-v7a.apk) |
 
 <details><summary><b>Applied patches: 37</b> . 1 build(s)</summary>
