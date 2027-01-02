@@ -128,7 +128,7 @@
 
 ### Clone
 
-<details><summary><b>Applied patches: 16</b> . 3 build(s)</summary>
+<details><summary><b>Applied patches: 16</b> . 4 build(s)</summary>
 <ul>
 <li>Add microG-RE support</li>
 <li>Black theme</li>
@@ -151,6 +151,7 @@
 
 | Build | Date | Version | Download |
 |---|---|---|---|
+| [270012](https://github.com/nullcpy/archive/releases/tag/270012) | 2027-01-02 | `2026.12.07.1044564123.Release` | APK: [all](https://github.com/nullcpy/archive/releases/download/270012/gmail-bearinmindcat-clone-v2026.12.07.1044564123.Release-all.apk) |
 | [270011](https://github.com/nullcpy/archive/releases/tag/270011) | 2027-01-02 | `2026.12.07.1044564123.Release` | APK: [all](https://github.com/nullcpy/archive/releases/download/270011/gmail-bearinmindcat-clone-v2026.12.07.1044564123.Release-all.apk) |
 | [260887](https://github.com/nullcpy/archive/releases/tag/260887) | 2026-12-30 | `2026.11.02.1012472355.Release` | APK: [all](https://github.com/nullcpy/archive/releases/download/260887/gmail-bearinmindcat-clone-v2026.11.02.1012472355.Release-all.apk) |
 | [260873](https://github.com/nullcpy/archive/releases/tag/260873) | 2026-12-28 | `2026.11.02.1012472355.Release` | APK: [all](https://github.com/nullcpy/archive/releases/download/260873/gmail-bearinmindcat-clone-v2026.11.02.1012472355.Release-all.apk) |
